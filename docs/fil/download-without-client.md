@@ -44,7 +44,7 @@ Kung isang file ang nasa share, iyon mismo ang makukuha mo. Kung ilang file, isa
 
 Maglaan ng bakanteng espasyo sa disk na mga dalawang beses ng laki ng archive: isa para sa ZIP, isa para sa laman nito.
 
-Higit pa sa PanPull blog: [Mag-download sa Baidu Pan nang walang client](https://panpull.com/fil/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Paano magbukas ng Baidu link sa Mac, Linux, iPhone o iPad nang walang app](https://panpull.com/fil/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+Higit pa sa PanPull blog: [Mag-download sa Baidu Pan nang walang client](https://panpull.com/fil/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Paano magbukas ng Baidu link sa Mac, Linux, iPhone o iPad nang walang app](https://panpull.com/fil/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Magulong pangalan ng file o .7z.001 file mula sa Baidu Pan download? Unpacking Q&A](https://panpull.com/fil/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

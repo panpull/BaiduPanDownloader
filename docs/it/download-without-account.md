@@ -27,7 +27,7 @@ Un amico, un post su un forum o la pagina di un progetto ti ha dato un link `pan
 - La password di Baidu e i cookie del browser non servono mai. Un sito o un programma che li chiede non merita fiducia.
 - Limitati ai file che ti appartengono o che il proprietario ha accettato di condividere con te.
 
-Altre informazioni sul blog di PanPull: [Come scaricare da Baidu Pan senza un account cinese](https://panpull.com/it/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Altre informazioni sul blog di PanPull: [Come scaricare da Baidu Pan senza un account cinese](https://panpull.com/it/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBox può aprire i link pan.baidu.com? Domande e risposte su TeraBox e Baidu Pan](https://panpull.com/it/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

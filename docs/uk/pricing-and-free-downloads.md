@@ -49,7 +49,7 @@
 - Ви платите один раз за замовлення. Підписки немає.
 - Якщо платне замовлення неможливо виконати, гроші вам повернуть. Див. [правила повернення коштів](https://panpull.com/uk/refund?utm_source=github&utm_medium=tutorial).
 
-Більше в блозі PanPull: [Ціни на завантаження з Baidu: як розраховується вартість](https://panpull.com/uk/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Завантаження великих файлів і папок за посиланням Baidu Pan у браузері](https://panpull.com/uk/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Більше в блозі PanPull: [Ціни на завантаження з Baidu: як розраховується вартість](https://panpull.com/uk/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Завантаження великих файлів і папок за посиланням Baidu Pan у браузері](https://panpull.com/uk/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Чи можна оплатити Baidu Pan за межами Китаю без WeChat Pay та Alipay? Запитання й відповіді](https://panpull.com/uk/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -44,7 +44,7 @@ Z udostępnienia z jednym plikiem dostajesz ten plik. Z udostępnienia z kilkoma
 
 Zadbaj o wolne miejsce na dysku równe mniej więcej dwukrotności rozmiaru archiwum: raz na ZIP, raz na jego zawartość.
 
-Więcej na blogu PanPull: [Pobieranie z Baidu Pan bez klienta: Mac, Linux i komputery służbowe](https://panpull.com/pl/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Jak otworzyć link Baidu na Macu, Linuksie, iPhonie lub iPadzie bez aplikacji](https://panpull.com/pl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Pobieranie z Baidu Pan bez klienta: Mac, Linux i komputery służbowe](https://panpull.com/pl/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Jak otworzyć link Baidu na Macu, Linuksie, iPhonie lub iPadzie bez aplikacji](https://panpull.com/pl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Zniekształcone nazwy plików lub pliki .7z.001 po pobraniu z Baidu Pan? Rozpakowywanie — pytania i odpowiedzi](https://panpull.com/pl/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

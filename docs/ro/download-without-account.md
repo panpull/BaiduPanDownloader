@@ -27,7 +27,7 @@ Un prieten, o postare pe un forum sau pagina unui proiect ți-a dat un link `pan
 - Parola Baidu și cookie-urile din browser nu sunt necesare niciodată. Un site sau un program care ți le cere nu merită încredere.
 - Rămâi la fișiere care îți aparțin sau pe care proprietarul a fost de acord să ți le dea.
 
-Mai mult context pe blogul PanPull: [Cum descarci de pe Baidu Pan fără cont chinezesc](https://panpull.com/ro/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Mai mult context pe blogul PanPull: [Cum descarci de pe Baidu Pan fără cont chinezesc](https://panpull.com/ro/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Poate TeraBox să deschidă linkuri pan.baidu.com? Întrebări despre TeraBox vs Baidu Pan](https://panpull.com/ro/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

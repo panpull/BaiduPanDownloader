@@ -32,7 +32,7 @@ Test de link in de [linkcontrole van PanPull](https://panpull.com/nl?utm_source=
 
 Geen enkele dienst kan een deellink terughalen die verwijderd, geannuleerd of geblokkeerd is. Mislukt een deellink op PanPull terwijl hij bij de eigenaar gewoon opent, probeer het dan iets later nog eens: de oorzaak kan tijdelijk zijn.
 
-Meer op de PanPull-blog: [Baidu-deellink werkt niet: wat je kunt controleren](https://panpull.com/nl/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/- en /share/init-links: waarom Baidu vraagt om in te loggen](https://panpull.com/nl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Meer op de PanPull-blog: [Baidu-deellink werkt niet: wat je kunt controleren](https://panpull.com/nl/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/- en /share/init-links: waarom Baidu vraagt om in te loggen](https://panpull.com/nl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Waarom blijft pan.baidu.com wit of werkt de link niet? Vraag & antwoord over dwz.cn en spaties](https://panpull.com/nl/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

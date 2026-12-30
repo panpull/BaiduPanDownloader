@@ -27,7 +27,7 @@ Seorang kawan, hantaran forum atau halaman projek memberikan anda pautan `pan.ba
 - Kata laluan Baidu dan kuki pelayar anda tidak pernah diperlukan. Laman atau program yang memintanya tidak patut dipercayai.
 - Hadkan kepada fail milik anda atau fail yang pemiliknya bersetuju untuk dikongsi dengan anda.
 
-Latar belakang lanjut di blog PanPull: [Cara muat turun dari Baidu Pan tanpa akaun China](https://panpull.com/ms/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Latar belakang lanjut di blog PanPull: [Cara muat turun dari Baidu Pan tanpa akaun China](https://panpull.com/ms/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Bolehkah TeraBox membuka pautan pan.baidu.com? Soal Jawab TeraBox lwn Baidu Pan](https://panpull.com/ms/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

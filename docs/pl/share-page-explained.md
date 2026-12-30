@@ -45,7 +45,7 @@ Strona pozwala więc patrzeć, ale nie brać. Jeśli chcesz założyć konto spo
 
 Możesz w ogóle nie zaglądać na chińską stronę. Skopiuj link do [PanPull](https://panpull.com/pl?utm_source=github&utm_medium=tutorial#link-checker): w twoim języku zobaczysz, ile plików zawiera udostępnienie, ile ważą razem i ile kosztuje pobranie. Potem pobierasz pliki w przeglądarce.
 
-Więcej szczegółów na blogu PanPull: [Baidu Netdisk po polsku lub angielsku? Jak działa strona udostępnienia](https://panpull.com/pl/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Linki pan.baidu.com/s/ oraz /share/init: dlaczego Baidu wymaga logowania](https://panpull.com/pl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Więcej szczegółów na blogu PanPull: [Baidu Netdisk po polsku lub angielsku? Jak działa strona udostępnienia](https://panpull.com/pl/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Linki pan.baidu.com/s/ oraz /share/init: dlaczego Baidu wymaga logowania](https://panpull.com/pl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Czy yun.baidu.com nadal działa? Linki Baidu Cloud i Baidu Wangpan — pytania i odpowiedzi](https://panpull.com/pl/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

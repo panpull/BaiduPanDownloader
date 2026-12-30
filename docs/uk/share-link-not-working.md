@@ -32,7 +32,7 @@
 
 Жоден сервіс не поверне посилання, яке видалили, скасували чи заблокували. Якщо на PanPull посилання не спрацьовує, а у власника відкривається без проблем, спробуйте ще раз трохи згодом: причина може бути тимчасовою.
 
-Більше в блозі PanPull: [Посилання Baidu не працює: що перевірити](https://panpull.com/uk/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Посилання pan.baidu.com/s/ та /share/init: чому Baidu просить увійти в обліковий запис](https://panpull.com/uk/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Більше в блозі PanPull: [Посилання Baidu не працює: що перевірити](https://panpull.com/uk/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Посилання pan.baidu.com/s/ та /share/init: чому Baidu просить увійти в обліковий запис](https://panpull.com/uk/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Чому pan.baidu.com відкриває порожню сторінку або не працює? Запитання про dwz.cn і пробіли](https://panpull.com/uk/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

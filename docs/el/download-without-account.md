@@ -27,7 +27,7 @@
 - Ο κωδικός πρόσβασης της Baidu και τα cookies του browser σας δεν χρειάζονται ποτέ. Ένας ιστότοπος ή ένα πρόγραμμα που τα ζητά δεν αξίζει εμπιστοσύνη.
 - Περιοριστείτε σε αρχεία που σας ανήκουν ή που ο κάτοχος συμφώνησε να μοιραστεί μαζί σας.
 
-Περισσότερο υπόβαθρο στο blog του PanPull: [Πώς να κατεβάσετε από το Baidu Pan χωρίς κινεζικό λογαριασμό](https://panpull.com/el/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Περισσότερο υπόβαθρο στο blog του PanPull: [Πώς να κατεβάσετε από το Baidu Pan χωρίς κινεζικό λογαριασμό](https://panpull.com/el/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Μπορεί το TeraBox να ανοίξει συνδέσμους pan.baidu.com; TeraBox vs Baidu Pan — Ερωτήσεις & απαντήσεις](https://panpull.com/el/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

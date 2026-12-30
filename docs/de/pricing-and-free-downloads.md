@@ -49,7 +49,7 @@ Geben Sie Ihren Freigabelink in die [Linkprüfung](https://panpull.com/de?utm_so
 - Sie zahlen einmal pro Bestellung. Es gibt kein Abo.
 - Kann eine bezahlte Bestellung nicht geliefert werden, bekommen Sie Ihr Geld zurück. Siehe die [Erstattungsrichtlinie](https://panpull.com/de/refund?utm_source=github&utm_medium=tutorial).
 
-Mehr im PanPull-Blog: [Baidu-Download-Preise: So wird Ihr Angebot berechnet](https://panpull.com/de/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Große Dateien und Ordner über einen Baidu-Pan-Link im Browser herunterladen](https://panpull.com/de/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Mehr im PanPull-Blog: [Baidu-Download-Preise: So wird Ihr Angebot berechnet](https://panpull.com/de/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Große Dateien und Ordner über einen Baidu-Pan-Link im Browser herunterladen](https://panpull.com/de/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Kann man Baidu Pan außerhalb Chinas ohne WeChat Pay oder Alipay bezahlen? Fragen & Antworten](https://panpull.com/de/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

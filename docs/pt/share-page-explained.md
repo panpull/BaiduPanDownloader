@@ -45,7 +45,7 @@ Ou seja, a página deixa você olhar, mas não levar. Para se cadastrar do exter
 
 Você pode deixar a página em chinês de lado. Cole o link no [PanPull](https://panpull.com/pt?utm_source=github&utm_medium=tutorial#link-checker): ele mostra, no seu idioma, quantos arquivos o compartilhamento tem, o tamanho total e quanto custa o download. Depois, você baixa pelo navegador.
 
-Mais detalhes no blog do PanPull: [Baidu Netdisk em português ou inglês? Como usar a página de compartilhamento](https://panpull.com/pt/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Links pan.baidu.com/s/ e /share/init: por que o Baidu pede para fazer login](https://panpull.com/pt/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Mais detalhes no blog do PanPull: [Baidu Netdisk em português ou inglês? Como usar a página de compartilhamento](https://panpull.com/pt/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Links pan.baidu.com/s/ e /share/init: por que o Baidu pede para fazer login](https://panpull.com/pt/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [O yun.baidu.com ainda funciona? Perguntas sobre links antigos do Baidu Cloud e Baidu Wangpan](https://panpull.com/pt/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

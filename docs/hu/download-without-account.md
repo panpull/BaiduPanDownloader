@@ -27,7 +27,7 @@ Egy barátjától, egy fórumbejegyzésből vagy egy projektoldalról kapott egy
 - Baidu-jelszavára és a böngésző sütijeire soha nincs szükség. Ne bízzon meg abban az oldalban vagy programban, amely elkéri őket.
 - Csak olyan fájlokat töltsön le, amelyek az Öné, vagy amelyeket a tulajdonos beleegyezésével kapott meg.
 
-További háttér a PanPull blogján: [Hogyan tölthet le a Baidu Panról kínai fiók nélkül?](https://panpull.com/hu/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial)
+További háttér a PanPull blogján: [Hogyan tölthet le a Baidu Panról kínai fiók nélkül?](https://panpull.com/hu/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Megnyithatók a pan.baidu.com-linkek TeraBoxszal? TeraBox vs. Baidu Pan — kérdések és válaszok](https://panpull.com/hu/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

@@ -32,7 +32,7 @@ Prueba el enlace en el [comprobador de enlaces de PanPull](https://panpull.com/e
 
 Ningún servicio puede recuperar un enlace compartido que se haya eliminado, cancelado o bloqueado. Si un enlace falla en PanPull pero al propietario se le abre sin problemas, vuelve a intentarlo un poco más tarde: puede que la causa sea temporal.
 
-Más en el blog de PanPull: [El enlace compartido de Baidu no funciona: qué revisar](https://panpull.com/es/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Enlaces pan.baidu.com/s/ y /share/init: por qué Baidu te pide iniciar sesión](https://panpull.com/es/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Más en el blog de PanPull: [El enlace compartido de Baidu no funciona: qué revisar](https://panpull.com/es/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Enlaces pan.baidu.com/s/ y /share/init: por qué Baidu te pide iniciar sesión](https://panpull.com/es/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [¿Por qué pan.baidu.com sale en blanco o da error? Preguntas sobre dwz.cn y espacios](https://panpull.com/es/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

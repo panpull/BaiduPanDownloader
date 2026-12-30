@@ -45,7 +45,7 @@ Es decir, la página te deja mirar, pero no llevarte nada. Para registrarte desd
 
 Puedes olvidarte de la página en chino. Copia el enlace en [PanPull](https://panpull.com/es?utm_source=github&utm_medium=tutorial#link-checker): te muestra, en tu idioma, cuántos archivos contiene el enlace, cuánto ocupan en total y cuánto cuesta la descarga. Después descargas en el navegador.
 
-Más detalles en el blog de PanPull: [¿Baidu Netdisk en español o en inglés? Cómo usar un enlace compartido](https://panpull.com/es/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Enlaces pan.baidu.com/s/ y /share/init: por qué Baidu te pide iniciar sesión](https://panpull.com/es/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Más detalles en el blog de PanPull: [¿Baidu Netdisk en español o en inglés? Cómo usar un enlace compartido](https://panpull.com/es/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Enlaces pan.baidu.com/s/ y /share/init: por qué Baidu te pide iniciar sesión](https://panpull.com/es/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [¿Sigue funcionando yun.baidu.com? Preguntas sobre enlaces de Baidu Cloud y Baidu Wangpan](https://panpull.com/es/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -27,7 +27,7 @@
 - आपके Baidu पासवर्ड या ब्राउज़र कुकीज़ की कभी ज़रूरत नहीं होती। जो साइट या प्रोग्राम इन्हें माँगे, उस पर भरोसा न करें।
 - सिर्फ़ वही फ़ाइलें लें जो आपकी हैं या जिन्हें मालिक ने आपके साथ शेयर करने की सहमति दी है।
 
-PanPull ब्लॉग पर और जानकारी: [चीनी खाते के बिना Baidu Pan से डाउनलोड कैसे करें](https://panpull.com/hi/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [चीनी खाते के बिना Baidu Pan से डाउनलोड कैसे करें](https://panpull.com/hi/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [क्या TeraBox से pan.baidu.com लिंक खुल सकते हैं? TeraBox बनाम Baidu Pan प्रश्नोत्तर](https://panpull.com/hi/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial)।
 
 ---
 

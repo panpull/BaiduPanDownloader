@@ -44,7 +44,7 @@
 
 השאירו בדיסק מקום פנוי של בערך פי שניים מגודל הארכיון: פעם אחת לקובץ ה־ZIP, ופעם לתוכן שלו.
 
-עוד בבלוג של PanPull: [הורדה מ־Baidu Pan בלי התוכנה: Mac, Linux ומחשבי עבודה](https://panpull.com/he/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [איך לפתוח קישור Baidu ב־Mac, ב־Linux, ב־iPhone או ב־iPad בלי האפליקציה](https://panpull.com/he/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+עוד בבלוג של PanPull: [הורדה מ־Baidu Pan בלי התוכנה: Mac, Linux ומחשבי עבודה](https://panpull.com/he/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [איך לפתוח קישור Baidu ב־Mac, ב־Linux, ב־iPhone או ב־iPad בלי האפליקציה](https://panpull.com/he/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [שמות קבצים משובשים או קובצי .7z.001 מהורדת Baidu Pan? שאלות ותשובות על חילוץ](https://panpull.com/he/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

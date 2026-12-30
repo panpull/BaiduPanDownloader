@@ -44,7 +44,7 @@ Baidu की वेबसाइट सिर्फ़ छोटी, अकेल
 
 डिस्क में आर्काइव के साइज़ से लगभग दोगुनी जगह खाली रखें: एक बार ZIP के लिए, एक बार उसकी फ़ाइलों के लिए।
 
-PanPull ब्लॉग पर और जानकारी: [क्लाइंट के बिना Baidu Pan से डाउनलोड](https://panpull.com/hi/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [बिना ऐप के Mac, Linux, iPhone या iPad पर Baidu लिंक कैसे खोलें](https://panpull.com/hi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [क्लाइंट के बिना Baidu Pan से डाउनलोड](https://panpull.com/hi/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [बिना ऐप के Mac, Linux, iPhone या iPad पर Baidu लिंक कैसे खोलें](https://panpull.com/hi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Baidu Pan डाउनलोड से बिगड़े फ़ाइल नाम या .7z.001 फ़ाइलें मिलीं? अनपैकिंग प्रश्नोत्तर](https://panpull.com/hi/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial)।
 
 ---
 

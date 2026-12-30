@@ -45,7 +45,7 @@
 
 中国語のページは触らずに済ませられます。リンクを [PanPull](https://panpull.com/ja?utm_source=github&utm_medium=tutorial#link-checker) にコピーすれば、共有に含まれるファイル数、合計サイズ、ダウンロードの料金が日本語で表示されます。あとはブラウザでダウンロードするだけです。
 
-PanPull ブログの詳しい解説：[百度網盤の共有ページの使い方を日本語で解説](https://panpull.com/ja/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ と /share/init リンクの違い：百度がログインを求める理由](https://panpull.com/ja/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+PanPull ブログの詳しい解説：[百度網盤の共有ページの使い方を日本語で解説](https://panpull.com/ja/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ と /share/init リンクの違い：百度がログインを求める理由](https://panpull.com/ja/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [yun.baidu.com の古いリンクは今も使える？Baidu Cloud・百度網盤リンクQ&A](https://panpull.com/ja/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

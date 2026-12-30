@@ -32,7 +32,7 @@ Vyzkoušejte odkaz v [kontrole odkazu na PanPull](https://panpull.com/cs?utm_sou
 
 Žádná služba nedokáže obnovit sdílení, které bylo smazáno, zrušeno nebo zablokováno. Pokud sdílení na PanPull selže, ale vlastníkovi se otevírá bez problémů, zkuste to o něco později znovu: příčina může být dočasná.
 
-Více na blogu PanPull: [Sdílený odkaz Baidu nefunguje: co zkontrolovat](https://panpull.com/cs/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Odkazy pan.baidu.com/s/ a /share/init: proč Baidu vyžaduje přihlášení](https://panpull.com/cs/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Více na blogu PanPull: [Sdílený odkaz Baidu nefunguje: co zkontrolovat](https://panpull.com/cs/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Odkazy pan.baidu.com/s/ a /share/init: proč Baidu vyžaduje přihlášení](https://panpull.com/cs/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Proč je pan.baidu.com prázdný nebo nefunkční? dwz.cn, mezery a chyby odkazů — otázky a odpovědi](https://panpull.com/cs/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

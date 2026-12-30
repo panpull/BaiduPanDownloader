@@ -45,7 +45,7 @@ Stránka vás tedy nechá dívat se, ale ne si nic odnést. Pokud se chcete zare
 
 Čínskou stránku můžete nechat být. Zkopírujte odkaz do [PanPull](https://panpull.com/cs?utm_source=github&utm_medium=tutorial#link-checker): ve vašem jazyce uvidíte, kolik souborů sdílení obsahuje, jakou mají dohromady velikost a kolik stažení stojí. Pak soubory stáhnete v prohlížeči.
 
-Podrobnosti na blogu PanPull: [Baidu Netdisk česky: jak se vyznat na stránce sdílení](https://panpull.com/cs/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Odkazy pan.baidu.com/s/ a /share/init: proč Baidu vyžaduje přihlášení](https://panpull.com/cs/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Podrobnosti na blogu PanPull: [Baidu Netdisk česky: jak se vyznat na stránce sdílení](https://panpull.com/cs/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Odkazy pan.baidu.com/s/ a /share/init: proč Baidu vyžaduje přihlášení](https://panpull.com/cs/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Funguje ještě yun.baidu.com? Odkazy Baidu Cloud a Baidu Wangpan — otázky a odpovědi](https://panpull.com/cs/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

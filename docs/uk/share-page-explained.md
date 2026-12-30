@@ -45,7 +45,7 @@
 
 Китайську сторінку можна взагалі не чіпати. Скопіюйте посилання в [PanPull](https://panpull.com/uk?utm_source=github&utm_medium=tutorial#link-checker): він покаже вашою мовою, скільки файлів за посиланням, який їхній загальний розмір і скільки коштуватиме завантаження. Далі ви завантажуєте файли в браузері.
 
-Докладніше в блозі PanPull: [Baidu Netdisk українською: як користуватися сторінкою спільного доступу](https://panpull.com/uk/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Посилання pan.baidu.com/s/ та /share/init: чому Baidu просить увійти в обліковий запис](https://panpull.com/uk/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Докладніше в блозі PanPull: [Baidu Netdisk українською: як користуватися сторінкою спільного доступу](https://panpull.com/uk/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Посилання pan.baidu.com/s/ та /share/init: чому Baidu просить увійти в обліковий запис](https://panpull.com/uk/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Чи досі працює yun.baidu.com? Запитання й відповіді про старі посилання Baidu Cloud і Baidu Wangpan](https://panpull.com/uk/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

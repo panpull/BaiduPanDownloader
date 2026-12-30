@@ -45,7 +45,7 @@
 
 Μπορείτε να αφήσετε εντελώς την κινεζική σελίδα. Αντιγράψτε τον σύνδεσμο στο [PanPull](https://panpull.com/el?utm_source=github&utm_medium=tutorial#link-checker): σας δείχνει, στη γλώσσα σας, πόσα αρχεία έχει ο σύνδεσμος, πόσο μεγάλα είναι συνολικά και πόσο κοστίζει η λήψη. Μετά κατεβάζετε στον browser σας.
 
-Περισσότερες λεπτομέρειες στο blog του PanPull: [Baidu Netdisk χωρίς κινεζικά: οδηγός για τη σελίδα κοινής χρήσης](https://panpull.com/el/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Σύνδεσμοι pan.baidu.com/s/ και /share/init: γιατί η Baidu ζητά σύνδεση](https://panpull.com/el/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Περισσότερες λεπτομέρειες στο blog του PanPull: [Baidu Netdisk χωρίς κινεζικά: οδηγός για τη σελίδα κοινής χρήσης](https://panpull.com/el/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Σύνδεσμοι pan.baidu.com/s/ και /share/init: γιατί η Baidu ζητά σύνδεση](https://panpull.com/el/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Λειτουργεί ακόμη το yun.baidu.com; Σύνδεσμοι Baidu Cloud & Baidu Wangpan — Ερωτήσεις & απαντήσεις](https://panpull.com/el/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -27,7 +27,7 @@ Een vriend, een forumbericht of een projectpagina heeft je een `pan.baidu.com`-l
 - Je Baidu-wachtwoord en je browsercookies zijn nooit nodig. Een site of programma dat erom vraagt, verdient geen vertrouwen.
 - Houd het bij bestanden die van jou zijn of die de eigenaar met je wilde delen.
 
-Meer achtergrond op de PanPull-blog: [Zo download je van Baidu Pan zonder Chinees account](https://panpull.com/nl/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Meer achtergrond op de PanPull-blog: [Zo download je van Baidu Pan zonder Chinees account](https://panpull.com/nl/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Kan TeraBox pan.baidu.com-links openen? Vraag & antwoord over TeraBox vs. Baidu Pan](https://panpull.com/nl/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

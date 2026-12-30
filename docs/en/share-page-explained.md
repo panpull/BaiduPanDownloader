@@ -45,7 +45,7 @@ So the page lets you look, but not take. To sign up from abroad, see [No Chinese
 
 You can leave the Chinese page alone. Copy the link into [PanPull](https://panpull.com/?utm_source=github&utm_medium=tutorial#link-checker): it shows you, in your language, how many files the share holds, how big they are together and what the download costs. Then you download in your browser.
 
-More detail on the PanPull blog: [Baidu Netdisk in English: how to use a share page](https://panpull.com/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ and /share/init links: why Baidu asks you to log in](https://panpull.com/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+More detail on the PanPull blog: [Baidu Netdisk in English: how to use a share page](https://panpull.com/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ and /share/init links: why Baidu asks you to log in](https://panpull.com/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Does yun.baidu.com still work? Baidu Cloud & Baidu Wangpan links Q&A](https://panpull.com/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

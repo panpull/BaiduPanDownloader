@@ -45,7 +45,7 @@
 
 يمكنك أن تترك الصفحة الصينية جانبًا. انسخ الرابط إلى [PanPull](https://panpull.com/ar?utm_source=github&utm_medium=tutorial#link-checker): سيعرض لك بلغتك عدد الملفات في المشاركة، وحجمها الإجمالي، وتكلفة تنزيلها. ثم تنزّلها في متصفحك.
 
-تفاصيل أكثر في مدونة PanPull: [شرح Baidu Netdisk بالعربية: كيف تستخدم صفحة المشاركة](https://panpull.com/ar/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [روابط pan.baidu.com/s/ و/share/init: لماذا يطلب منك Baidu تسجيل الدخول](https://panpull.com/ar/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+تفاصيل أكثر في مدونة PanPull: [شرح Baidu Netdisk بالعربية: كيف تستخدم صفحة المشاركة](https://panpull.com/ar/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [روابط pan.baidu.com/s/ و/share/init: لماذا يطلب منك Baidu تسجيل الدخول](https://panpull.com/ar/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [هل ما زال yun.baidu.com يعمل؟ أسئلة وأجوبة حول روابط Baidu Cloud وBaidu Wangpan](https://panpull.com/ar/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

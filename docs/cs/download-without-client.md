@@ -44,7 +44,7 @@ Ze sdílení s jedním souborem dostanete ten soubor. Ze sdílení s více soubo
 
 Mějte na disku volné místo zhruba dvojnásobku velikosti archivu: jednou pro ZIP, jednou pro jeho obsah.
 
-Více na blogu PanPull: [Stahování z Baidu Pan bez klienta: Mac, Linux a pracovní počítače](https://panpull.com/cs/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Jak otevřít odkaz Baidu na Macu, Linuxu, iPhonu nebo iPadu bez aplikace](https://panpull.com/cs/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+Více na blogu PanPull: [Stahování z Baidu Pan bez klienta: Mac, Linux a pracovní počítače](https://panpull.com/cs/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Jak otevřít odkaz Baidu na Macu, Linuxu, iPhonu nebo iPadu bez aplikace](https://panpull.com/cs/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Zkomolené názvy souborů nebo soubory .7z.001 ze stažení Baidu Pan? Otázky a odpovědi k rozbalování](https://panpull.com/cs/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -32,7 +32,7 @@
 
 ไม่มีบริการใดกู้คืนลิงก์แชร์ที่ถูกลบ ยกเลิก หรือบล็อกไปแล้วได้ ถ้าลิงก์แชร์ใช้กับ PanPull ไม่ได้ แต่เจ้าของเปิดได้ตามปกติ ให้ลองใหม่อีกครั้งในภายหลัง เพราะสาเหตุอาจเป็นแค่ชั่วคราว
 
-อ่านเพิ่มเติมในบล็อก PanPull: [ลิงก์แชร์ Baidu เปิดไม่ได้: ควรตรวจสอบอะไรบ้าง](https://panpull.com/th/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [ลิงก์ pan.baidu.com/s/ และ /share/init ต่างกันอย่างไร: ทำไม Baidu จึงให้เข้าสู่ระบบ](https://panpull.com/th/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+อ่านเพิ่มเติมในบล็อก PanPull: [ลิงก์แชร์ Baidu เปิดไม่ได้: ควรตรวจสอบอะไรบ้าง](https://panpull.com/th/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [ลิงก์ pan.baidu.com/s/ และ /share/init ต่างกันอย่างไร: ทำไม Baidu จึงให้เข้าสู่ระบบ](https://panpull.com/th/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [ทำไม pan.baidu.com หน้าขาวหรือลิงก์เสีย? ถาม-ตอบ dwz.cn เว้นวรรค และลิงก์ผิดพลาด](https://panpull.com/th/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial)
 
 ---
 

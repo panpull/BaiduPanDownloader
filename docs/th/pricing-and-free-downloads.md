@@ -49,7 +49,7 @@
 - จ่ายครั้งเดียวต่อคำสั่งซื้อ ไม่ต้องสมัครแพ็กเกจใดๆ
 - หากคำสั่งซื้อแบบชำระเงินส่งมอบไม่ได้ คุณจะได้รับเงินคืน ดู [นโยบายการคืนเงิน](https://panpull.com/th/refund?utm_source=github&utm_medium=tutorial)
 
-อ่านเพิ่มเติมในบล็อก PanPull: [ค่าดาวน์โหลด Baidu: คำนวณใบเสนอราคาอย่างไร](https://panpull.com/th/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [ดาวน์โหลดไฟล์ขนาดใหญ่และโฟลเดอร์จากลิงก์ Baidu Pan ผ่านเบราว์เซอร์](https://panpull.com/th/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
+อ่านเพิ่มเติมในบล็อก PanPull: [ค่าดาวน์โหลด Baidu: คำนวณใบเสนอราคาอย่างไร](https://panpull.com/th/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [ดาวน์โหลดไฟล์ขนาดใหญ่และโฟลเดอร์จากลิงก์ Baidu Pan ผ่านเบราว์เซอร์](https://panpull.com/th/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [จ่ายค่าดาวน์โหลด Baidu Pan นอกจีนโดยไม่ใช้ WeChat Pay หรือ Alipay ได้ไหม? Q&A](https://panpull.com/th/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial)
 
 ---
 

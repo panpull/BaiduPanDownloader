@@ -27,7 +27,7 @@ Znajomy, wpis na forum albo strona projektu podsunęły ci link `pan.baidu.com`.
 - Hasło do Baidu i pliki cookie z przeglądarki nigdy nie są potrzebne. Nie ufaj stronie ani programowi, które o nie proszą.
 - Pobieraj tylko pliki, które należą do ciebie albo którymi właściciel zgodził się z tobą podzielić.
 
-Więcej na blogu PanPull: [Jak pobierać z Baidu Pan bez chińskiego konta](https://panpull.com/pl/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Jak pobierać z Baidu Pan bez chińskiego konta](https://panpull.com/pl/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Czy TeraBox otwiera linki pan.baidu.com? TeraBox a Baidu Pan — pytania i odpowiedzi](https://panpull.com/pl/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

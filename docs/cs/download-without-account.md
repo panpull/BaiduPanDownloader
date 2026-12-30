@@ -27,7 +27,7 @@ Kamarád, příspěvek na fóru nebo stránka projektu vám dala odkaz `pan.baid
 - Heslo k Baidu ani soubory cookie z prohlížeče nikdy nejsou potřeba. Webu nebo programu, který o ně žádá, nevěřte.
 - Stahujte jen soubory, které patří vám, nebo které s vámi vlastník souhlasil sdílet.
 
-Více souvislostí na blogu PanPull: [Jak stahovat z Baidu Pan bez čínského účtu](https://panpull.com/cs/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Více souvislostí na blogu PanPull: [Jak stahovat z Baidu Pan bez čínského účtu](https://panpull.com/cs/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Dokáže TeraBox otevřít odkazy pan.baidu.com? TeraBox vs. Baidu Pan — otázky a odpovědi](https://panpull.com/cs/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -27,7 +27,7 @@ Ein Freund, ein Forenbeitrag oder eine Projektseite hat Ihnen einen `pan.baidu.c
 - Ihr Baidu-Passwort und Ihre Browser-Cookies werden nie gebraucht. Einer Website oder einem Programm, das danach fragt, sollten Sie nicht trauen.
 - Bleiben Sie bei Dateien, die Ihnen gehören oder die der Eigentümer mit Ihnen teilen wollte.
 
-Mehr Hintergrund im PanPull-Blog: [So laden Sie von Baidu Pan ohne chinesisches Konto herunter](https://panpull.com/de/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Mehr Hintergrund im PanPull-Blog: [So laden Sie von Baidu Pan ohne chinesisches Konto herunter](https://panpull.com/de/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Kann TeraBox pan.baidu.com-Links öffnen? Fragen & Antworten zu TeraBox vs. Baidu Pan](https://panpull.com/de/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

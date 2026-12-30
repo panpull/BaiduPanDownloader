@@ -44,7 +44,7 @@ Liên kết chia sẻ có một tệp thì bạn nhận đúng tệp đó. Liên
 
 Hãy để trống khoảng gấp đôi dung lượng tệp nén: một phần cho tệp ZIP, một phần cho nội dung bên trong.
 
-Đọc thêm trên blog PanPull: [Tải file Baidu Pan không cần cài phần mềm: Mac, Linux, máy tính công ty](https://panpull.com/vi/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cách mở liên kết Baidu trên Mac, Linux, iPhone hoặc iPad không cần cài ứng dụng](https://panpull.com/vi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+Đọc thêm trên blog PanPull: [Tải file Baidu Pan không cần cài phần mềm: Mac, Linux, máy tính công ty](https://panpull.com/vi/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cách mở liên kết Baidu trên Mac, Linux, iPhone hoặc iPad không cần cài ứng dụng](https://panpull.com/vi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Lỗi font tên tệp hoặc tệp .7z.001 khi tải từ Baidu Pan? Hỏi đáp cách giải nén](https://panpull.com/vi/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

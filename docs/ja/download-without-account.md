@@ -27,7 +27,7 @@
 - 百度のパスワードやブラウザの Cookie は一切必要ありません。それを求めるサイトやプログラムは信用しないでください。
 - 扱うのは、自分のファイルか、所有者が共有に同意したファイルだけにしてください。
 
-PanPull ブログの詳しい解説：[中国のアカウントなしで百度網盤からダウンロードする方法](https://panpull.com/ja/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial)
+PanPull ブログの詳しい解説：[中国のアカウントなしで百度網盤からダウンロードする方法](https://panpull.com/ja/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBoxで pan.baidu.com のリンクは開ける？TeraBoxと百度網盤（Baidu Pan）の違いQ&A](https://panpull.com/ja/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

@@ -27,7 +27,7 @@ A friend, a forum post or a project page gave you a Baidu Pan (Baidu Netdisk) li
 - Your Baidu password and your browser cookies are never needed. A site or program that asks for them deserves no trust.
 - Stay with files that belong to you or that the owner agreed to share with you.
 
-More background on the PanPull blog: [How to download from Baidu Pan without a Chinese account](https://panpull.com/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+More background on the PanPull blog: [How to download from Baidu Pan without a Chinese account](https://panpull.com/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Can TeraBox open pan.baidu.com links? TeraBox vs Baidu Pan Q&A](https://panpull.com/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

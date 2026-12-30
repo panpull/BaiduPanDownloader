@@ -49,7 +49,7 @@ Semak pautan perkongsian anda dalam [penyemak pautan](https://panpull.com/ms?utm
 - Anda membayar sekali bagi setiap pesanan. Tiada langganan.
 - Wang anda dikembalikan jika pesanan berbayar tidak dapat dihantar. Lihat [dasar bayaran balik](https://panpull.com/ms/refund?utm_source=github&utm_medium=tutorial).
 
-Lebih lanjut di blog PanPull: [Harga muat turun Baidu: bagaimana sebut harga anda dikira](https://panpull.com/ms/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Muat turun fail dan folder besar daripada pautan Baidu Pan dalam pelayar](https://panpull.com/ms/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Lebih lanjut di blog PanPull: [Harga muat turun Baidu: bagaimana sebut harga anda dikira](https://panpull.com/ms/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Muat turun fail dan folder besar daripada pautan Baidu Pan dalam pelayar](https://panpull.com/ms/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Bolehkah anda membayar Baidu Pan di luar China tanpa WeChat Pay atau Alipay? Soal Jawab](https://panpull.com/ms/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

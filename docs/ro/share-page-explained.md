@@ -45,7 +45,7 @@ Așadar pagina te lasă să te uiți, dar nu să iei. Ca să te înregistrezi di
 
 Poți ocoli complet pagina în chineză. Copiază linkul în [PanPull](https://panpull.com/ro?utm_source=github&utm_medium=tutorial#link-checker): îți arată, în limba ta, câte fișiere are partajarea, ce dimensiune au împreună și cât costă descărcarea. Apoi descarci în browser.
 
-Mai multe detalii pe blogul PanPull: [Baidu Netdisk fără chineză: cum folosești pagina de partajare](https://panpull.com/ro/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Linkurile pan.baidu.com/s/ și /share/init: de ce îți cere Baidu să te autentifici](https://panpull.com/ro/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Mai multe detalii pe blogul PanPull: [Baidu Netdisk fără chineză: cum folosești pagina de partajare](https://panpull.com/ro/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Linkurile pan.baidu.com/s/ și /share/init: de ce îți cere Baidu să te autentifici](https://panpull.com/ro/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Mai funcționează yun.baidu.com? Întrebări despre linkurile Baidu Cloud și Baidu Wangpan](https://panpull.com/ro/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

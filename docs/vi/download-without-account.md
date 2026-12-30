@@ -27,7 +27,7 @@ Một người bạn, một bài đăng trên diễn đàn hay trang của một
 - Bạn không bao giờ cần đưa mật khẩu Baidu hay cookie trình duyệt. Trang web hoặc chương trình nào đòi những thứ này thì không đáng tin.
 - Chỉ tải tệp thuộc về bạn hoặc tệp mà chủ sở hữu đồng ý chia sẻ với bạn.
 
-Tìm hiểu thêm trên blog PanPull: [Cách tải file Baidu Pan không cần tài khoản Trung Quốc](https://panpull.com/vi/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Tìm hiểu thêm trên blog PanPull: [Cách tải file Baidu Pan không cần tài khoản Trung Quốc](https://panpull.com/vi/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBox có mở được liên kết pan.baidu.com không? Hỏi đáp TeraBox & Baidu Pan](https://panpull.com/vi/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

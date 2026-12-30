@@ -45,7 +45,7 @@ Yani sayfa bakmanıza izin verir ama almanıza izin vermez. Yurt dışından kay
 
 Çince sayfayla hiç uğraşmayabilirsiniz. Bağlantıyı [PanPull](https://panpull.com/tr?utm_source=github&utm_medium=tutorial#link-checker)’a kopyalayın: paylaşımda kaç dosya olduğunu, toplamda ne kadar büyük olduklarını ve indirmenin ne kadar tutacağını size kendi dilinizde gösterir. Sonra tarayıcınızda indirirsiniz.
 
-PanPull blogunda daha fazla ayrıntı: [Baidu Netdisk Türkçe rehber: paylaşım sayfası nasıl kullanılır](https://panpull.com/tr/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ ve /share/init bağlantıları: Baidu neden giriş yapmanızı ister](https://panpull.com/tr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazla ayrıntı: [Baidu Netdisk Türkçe rehber: paylaşım sayfası nasıl kullanılır](https://panpull.com/tr/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ ve /share/init bağlantıları: Baidu neden giriş yapmanızı ister](https://panpull.com/tr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [yun.baidu.com hâlâ çalışıyor mu? Baidu Cloud ve Baidu Wangpan bağlantıları — Soru & Cevap](https://panpull.com/tr/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

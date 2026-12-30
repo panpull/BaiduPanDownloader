@@ -49,7 +49,7 @@
 - Плаћате једном по поруџбини. Нема претплате.
 - Новац добијате назад ако плаћена поруџбина не може да се испоручи. Погледајте [политику повраћаја новца](https://panpull.com/sr/refund?utm_source=github&utm_medium=tutorial).
 
-Више на PanPull блогу: [Цене за Baidu преузимање: како се рачуна понуда](https://panpull.com/sr/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Преузимање великих датотека и фасцикли са Baidu Pan везе у прегледачу](https://panpull.com/sr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Цене за Baidu преузимање: како се рачуна понуда](https://panpull.com/sr/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Преузимање великих датотека и фасцикли са Baidu Pan везе у прегледачу](https://panpull.com/sr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Можете ли платити Baidu Pan ван Кине без услуга WeChat Pay или Alipay? Питања и одговори](https://panpull.com/sr/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

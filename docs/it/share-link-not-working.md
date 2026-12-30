@@ -32,7 +32,7 @@ Prova il link nella [verifica del link di PanPull](https://panpull.com/it?utm_so
 
 Nessun servizio può recuperare una condivisione eliminata, annullata o bloccata. Se una condivisione non funziona su PanPull ma al proprietario si apre senza problemi, riprova un po’ più tardi: la causa può essere temporanea.
 
-Per saperne di più sul blog di PanPull: [Il link condiviso di Baidu non funziona: cosa controllare](https://panpull.com/it/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Link pan.baidu.com/s/ e /share/init: perché Baidu ti chiede di accedere](https://panpull.com/it/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Per saperne di più sul blog di PanPull: [Il link condiviso di Baidu non funziona: cosa controllare](https://panpull.com/it/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Link pan.baidu.com/s/ e /share/init: perché Baidu ti chiede di accedere](https://panpull.com/it/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Perché pan.baidu.com è bianco o non si apre? Domande su dwz.cn, spazi ed errori dei link](https://panpull.com/it/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

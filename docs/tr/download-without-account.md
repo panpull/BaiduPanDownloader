@@ -27,7 +27,7 @@ Bir arkadaşınız, bir forum gönderisi ya da bir proje sayfası size `pan.baid
 - Baidu parolanız ve tarayıcı çerezleriniz asla gerekmez. Bunları isteyen bir siteye veya programa güvenmeyin.
 - Yalnızca size ait dosyaları ya da sahibinin sizinle paylaşmayı kabul ettiği dosyaları indirin.
 
-PanPull blogunda daha fazla bilgi: [Baidu Pan’dan Çin hesabı olmadan dosya nasıl indirilir](https://panpull.com/tr/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazla bilgi: [Baidu Pan’dan Çin hesabı olmadan dosya nasıl indirilir](https://panpull.com/tr/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBox ile pan.baidu.com bağlantıları açılır mı? TeraBox ve Baidu Pan — Soru & Cevap](https://panpull.com/tr/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

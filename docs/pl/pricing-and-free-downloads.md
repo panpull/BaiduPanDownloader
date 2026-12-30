@@ -49,7 +49,7 @@ Sprawdź udostępniony link w [narzędziu do sprawdzania linków](https://panpul
 - Płacisz raz za zamówienie. Nie ma abonamentu.
 - Jeśli płatnego zamówienia nie da się zrealizować, dostajesz zwrot pieniędzy. Zobacz [zasady zwrotów](https://panpull.com/pl/refund?utm_source=github&utm_medium=tutorial).
 
-Więcej na blogu PanPull: [Cennik pobierania z Baidu: jak liczymy wycenę](https://panpull.com/pl/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Pobieranie dużych plików i folderów z linku Baidu Pan w przeglądarce](https://panpull.com/pl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Cennik pobierania z Baidu: jak liczymy wycenę](https://panpull.com/pl/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Pobieranie dużych plików i folderów z linku Baidu Pan w przeglądarce](https://panpull.com/pl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Czy można zapłacić za Baidu Pan poza Chinami bez WeChat Pay i Alipay? Pytania i odpowiedzi](https://panpull.com/pl/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

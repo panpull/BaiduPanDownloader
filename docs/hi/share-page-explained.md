@@ -45,7 +45,7 @@
 
 आप चीनी पेज को छोड़ सकते हैं। लिंक को [PanPull](https://panpull.com/hi?utm_source=github&utm_medium=tutorial#link-checker) में कॉपी करें: यह आपकी भाषा में दिखाता है कि शेयर में कितनी फ़ाइलें हैं, उनका कुल साइज़ कितना है और डाउनलोड की कीमत क्या है। फिर आप अपने ब्राउज़र में डाउनलोड करते हैं।
 
-PanPull ब्लॉग पर विस्तार से: [Baidu Netdisk हिंदी में: शेयर पेज कैसे इस्तेमाल करें](https://panpull.com/hi/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ और /share/init लिंक: Baidu आपसे लॉग इन करने को क्यों कहता है](https://panpull.com/hi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर विस्तार से: [Baidu Netdisk हिंदी में: शेयर पेज कैसे इस्तेमाल करें](https://panpull.com/hi/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ और /share/init लिंक: Baidu आपसे लॉग इन करने को क्यों कहता है](https://panpull.com/hi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [क्या yun.baidu.com अभी भी काम करता है? Baidu Cloud और Baidu Wangpan लिंक प्रश्नोत्तर](https://panpull.com/hi/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial)।
 
 ---
 

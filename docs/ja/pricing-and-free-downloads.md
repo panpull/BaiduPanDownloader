@@ -49,7 +49,7 @@
 - 支払いは注文ごとに 1 回だけです。定期購入はありません。
 - 有料の注文をお届けできなかった場合は返金されます。[返金ポリシー](https://panpull.com/ja/refund?utm_source=github&utm_medium=tutorial)をご覧ください。
 
-PanPull ブログの関連記事：[百度網盤ダウンロードの料金：見積もりの計算方法](https://panpull.com/ja/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [百度網盤（Baidu Pan）のリンクから大容量ファイルやフォルダをブラウザでダウンロード](https://panpull.com/ja/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
+PanPull ブログの関連記事：[百度網盤ダウンロードの料金：見積もりの計算方法](https://panpull.com/ja/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [百度網盤（Baidu Pan）のリンクから大容量ファイルやフォルダをブラウザでダウンロード](https://panpull.com/ja/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [WeChat Pay・Alipayなしで海外から百度網盤（Baidu Pan）の決済はできる？Q&A](https://panpull.com/ja/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial)
 
 ---
 

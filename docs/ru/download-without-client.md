@@ -44,7 +44,7 @@
 
 Держите на диске свободное место примерно вдвое больше размера архива: для самого ZIP и для его содержимого.
 
-Подробнее в блоге PanPull: [Как скачать с Baidu Pan без клиента: Mac, Linux, рабочий ПК](https://panpull.com/ru/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Как открыть ссылку Baidu на Mac, Linux, iPhone или iPad без приложения](https://panpull.com/ru/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+Подробнее в блоге PanPull: [Как скачать с Baidu Pan без клиента: Mac, Linux, рабочий ПК](https://panpull.com/ru/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Как открыть ссылку Baidu на Mac, Linux, iPhone или iPad без приложения](https://panpull.com/ru/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Искажённые имена файлов или части .7z.001 после скачивания с Baidu Pan? Вопросы о распаковке](https://panpull.com/ru/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

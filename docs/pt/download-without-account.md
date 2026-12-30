@@ -27,7 +27,7 @@ Um amigo, um post de fórum ou a página de um projeto passou para você um link
 - Sua senha do Baidu e os cookies do seu navegador nunca são necessários. Não confie em site ou programa que peça isso.
 - Fique com arquivos que são seus ou que o dono concordou em compartilhar com você.
 
-Mais contexto no blog do PanPull: [Como baixar do Baidu Pan sem uma conta chinesa](https://panpull.com/pt/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Mais contexto no blog do PanPull: [Como baixar do Baidu Pan sem uma conta chinesa](https://panpull.com/pt/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [O TeraBox abre links pan.baidu.com? Perguntas e respostas sobre TeraBox vs Baidu Pan](https://panpull.com/pt/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

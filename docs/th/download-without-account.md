@@ -27,7 +27,7 @@
 - ไม่จำเป็นต้องใช้รหัสผ่าน Baidu หรือคุกกี้เบราว์เซอร์ของคุณเลย เว็บไซต์หรือโปรแกรมที่ขอข้อมูลเหล่านี้ไม่น่าไว้ใจ
 - ดาวน์โหลดเฉพาะไฟล์ที่เป็นของคุณ หรือไฟล์ที่เจ้าของยินยอมแชร์ให้คุณ
 
-อ่านข้อมูลเพิ่มเติมในบล็อก PanPull: [วิธีดาวน์โหลดจาก Baidu Pan โดยไม่ต้องมีบัญชีจีน](https://panpull.com/th/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial)
+อ่านข้อมูลเพิ่มเติมในบล็อก PanPull: [วิธีดาวน์โหลดจาก Baidu Pan โดยไม่ต้องมีบัญชีจีน](https://panpull.com/th/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBox เปิดลิงก์ pan.baidu.com ได้ไหม? ถาม-ตอบ TeraBox กับ Baidu Pan](https://panpull.com/th/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

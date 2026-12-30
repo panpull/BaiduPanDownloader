@@ -32,7 +32,7 @@
 
 삭제, 취소, 차단된 공유를 되살릴 수 있는 서비스는 없습니다. PanPull에서는 실패하는데 소유자 쪽에서는 잘 열린다면 잠시 뒤에 다시 시도해 보세요. 일시적인 문제일 수 있습니다.
 
-PanPull 블로그에서 더 보기: [바이두 넷디스크 공유 링크가 안 열릴 때 확인할 것](https://panpull.com/ko/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ 및 /share/init 링크 차이: 바이두가 로그인을 요구하는 이유](https://panpull.com/ko/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 보기: [바이두 넷디스크 공유 링크가 안 열릴 때 확인할 것](https://panpull.com/ko/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ 및 /share/init 링크 차이: 바이두가 로그인을 요구하는 이유](https://panpull.com/ko/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [pan.baidu.com 흰 화면·깨진 링크 원인은? dwz.cn, 공백 및 링크 오류 Q&A](https://panpull.com/ko/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial)
 
 ---
 

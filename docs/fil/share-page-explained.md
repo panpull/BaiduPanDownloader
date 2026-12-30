@@ -45,7 +45,7 @@ Kaya hinahayaan ka ng page na tumingin, pero hindi kumuha. Para mag-sign up mula
 
 Puwede mong iwan ang Chinese na page. Kopyahin ang link sa [PanPull](https://panpull.com/fil?utm_source=github&utm_medium=tutorial#link-checker): ipapakita nito sa wika mo kung ilang file ang nasa share, gaano kalaki ang pinagsama-samang laki nila at magkano ang download. Pagkatapos, mag-download ka sa browser mo.
 
-Higit pang detalye sa PanPull blog: [Baidu Netdisk nang walang Chinese: paano gamitin ang share page](https://panpull.com/fil/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Mga pan.baidu.com/s/ at /share/init link: bakit pinagla-log in ka ng Baidu](https://panpull.com/fil/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Higit pang detalye sa PanPull blog: [Baidu Netdisk nang walang Chinese: paano gamitin ang share page](https://panpull.com/fil/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Mga pan.baidu.com/s/ at /share/init link: bakit pinagla-log in ka ng Baidu](https://panpull.com/fil/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Gumagana pa ba ang yun.baidu.com? Baidu Cloud at Baidu Wangpan links Q&A](https://panpull.com/fil/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

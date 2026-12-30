@@ -27,7 +27,7 @@
 - Пароль від Baidu і cookies браузера ніколи не потрібні. Сайту чи програмі, які їх просять, довіряти не варто.
 - Завантажуйте лише власні файли або ті, якими власник погодився з вами поділитися.
 
-Докладніше в блозі PanPull: [Як завантажити з Baidu Pan без китайського облікового запису](https://panpull.com/uk/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Докладніше в блозі PanPull: [Як завантажити з Baidu Pan без китайського облікового запису](https://panpull.com/uk/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Чи може TeraBox відкривати посилання pan.baidu.com? Запитання й відповіді про TeraBox і Baidu Pan](https://panpull.com/uk/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

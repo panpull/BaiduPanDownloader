@@ -32,7 +32,7 @@ Testen Sie den Link mit der [Linkprüfung von PanPull](https://panpull.com/de?ut
 
 Kein Dienst kann eine gelöschte, aufgehobene oder gesperrte Freigabe zurückholen. Scheitert eine Freigabe bei PanPull, öffnet sich beim Eigentümer aber problemlos, versuchen Sie es etwas später noch einmal: Die Ursache ist vielleicht nur vorübergehend.
 
-Mehr im PanPull-Blog: [Baidu-Freigabelink funktioniert nicht: was Sie prüfen sollten](https://panpull.com/de/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Links mit pan.baidu.com/s/ und /share/init: Warum Baidu eine Anmeldung verlangt](https://panpull.com/de/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Mehr im PanPull-Blog: [Baidu-Freigabelink funktioniert nicht: was Sie prüfen sollten](https://panpull.com/de/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Links mit pan.baidu.com/s/ und /share/init: Warum Baidu eine Anmeldung verlangt](https://panpull.com/de/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Warum bleibt pan.baidu.com weiß oder lädt nicht? Fragen & Antworten zu dwz.cn, Leerzeichen und Linkfehlern](https://panpull.com/de/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 

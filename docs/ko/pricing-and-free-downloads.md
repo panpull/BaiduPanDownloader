@@ -49,7 +49,7 @@
 - 주문마다 한 번만 결제합니다. 구독은 없습니다.
 - 유료 주문을 전달하지 못하면 환불해 드립니다. [환불 정책](https://panpull.com/ko/refund?utm_source=github&utm_medium=tutorial)을 참고하세요.
 
-PanPull 블로그에서 더 보기: [바이두 넷디스크 다운로드 요금: 견적은 이렇게 계산됩니다](https://panpull.com/ko/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [바이두 판(Baidu Pan) 링크의 대용량 파일과 폴더를 브라우저에서 다운로드하기](https://panpull.com/ko/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 보기: [바이두 넷디스크 다운로드 요금: 견적은 이렇게 계산됩니다](https://panpull.com/ko/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [바이두 판(Baidu Pan) 링크의 대용량 파일과 폴더를 브라우저에서 다운로드하기](https://panpull.com/ko/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [해외에서 WeChat Pay·Alipay 없이 바이두 판(Baidu Pan) 결제하는 법 Q&A](https://panpull.com/ko/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial)
 
 ---
 

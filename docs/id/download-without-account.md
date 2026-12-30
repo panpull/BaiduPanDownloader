@@ -27,7 +27,7 @@ Teman, postingan forum, atau halaman proyek memberi Anda tautan `pan.baidu.com`.
 - Kata sandi Baidu dan cookie browser Anda tidak pernah dibutuhkan. Situs atau program yang memintanya tidak layak dipercaya.
 - Batasi diri pada file milik Anda atau file yang pemiliknya memang mau membagikannya kepada Anda.
 
-Latar belakang lebih lengkap di blog PanPull: [Cara download dari Baidu Pan tanpa akun China](https://panpull.com/id/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Latar belakang lebih lengkap di blog PanPull: [Cara download dari Baidu Pan tanpa akun China](https://panpull.com/id/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Bisakah TeraBox membuka tautan pan.baidu.com? Tanya Jawab TeraBox vs Baidu Pan](https://panpull.com/id/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

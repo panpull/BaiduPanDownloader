@@ -45,7 +45,7 @@ Die Seite lässt Sie also schauen, aber nichts mitnehmen. Wie Sie sich aus dem A
 
 Sie können die chinesische Seite links liegen lassen. Kopieren Sie den Link in [PanPull](https://panpull.com/de?utm_source=github&utm_medium=tutorial#link-checker): Dort sehen Sie in Ihrer Sprache, wie viele Dateien die Freigabe enthält, wie groß sie zusammen sind und was der Download kostet. Danach laden Sie im Browser herunter.
 
-Mehr Details im PanPull-Blog: [Baidu Netdisk auf Deutsch oder Englisch? So nutzen Sie die Freigabeseite](https://panpull.com/de/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Links mit pan.baidu.com/s/ und /share/init: Warum Baidu eine Anmeldung verlangt](https://panpull.com/de/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Mehr Details im PanPull-Blog: [Baidu Netdisk auf Deutsch oder Englisch? So nutzen Sie die Freigabeseite](https://panpull.com/de/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Links mit pan.baidu.com/s/ und /share/init: Warum Baidu eine Anmeldung verlangt](https://panpull.com/de/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Funktioniert yun.baidu.com noch? Fragen & Antworten zu Baidu-Cloud- und Baidu-Wangpan-Links](https://panpull.com/de/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

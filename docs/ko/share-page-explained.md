@@ -45,7 +45,7 @@
 
 중국어 페이지는 건드리지 않아도 됩니다. 링크를 [PanPull](https://panpull.com/ko?utm_source=github&utm_medium=tutorial#link-checker)에 붙여 넣으면 공유에 든 파일 수, 총용량, 다운로드 요금을 한국어로 보여 줍니다. 그다음 브라우저에서 다운로드하면 됩니다.
 
-PanPull 블로그에서 자세히 보기: [바이두 넷디스크 공유 페이지 사용법: 중국어 없이 따라 하기](https://panpull.com/ko/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ 및 /share/init 링크 차이: 바이두가 로그인을 요구하는 이유](https://panpull.com/ko/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 자세히 보기: [바이두 넷디스크 공유 페이지 사용법: 중국어 없이 따라 하기](https://panpull.com/ko/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ 및 /share/init 링크 차이: 바이두가 로그인을 요구하는 이유](https://panpull.com/ko/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [오래된 yun.baidu.com 링크도 아직 작동하나요? Baidu Cloud·바이두 왕판 Q&A](https://panpull.com/ko/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

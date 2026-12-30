@@ -49,7 +49,7 @@ Haal je deellink door de [linkcontrole](https://panpull.com/nl?utm_source=github
 - Je betaalt één keer per bestelling. Er is geen abonnement.
 - Kan een betaalde bestelling niet geleverd worden, dan krijg je je geld terug. Zie het [terugbetalingsbeleid](https://panpull.com/nl/refund?utm_source=github&utm_medium=tutorial).
 
-Meer op de PanPull-blog: [Prijzen voor downloaden van Baidu: zo wordt je offerte berekend](https://panpull.com/nl/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Grote bestanden en mappen van een Baidu Pan-link downloaden in je browser](https://panpull.com/nl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Meer op de PanPull-blog: [Prijzen voor downloaden van Baidu: zo wordt je offerte berekend](https://panpull.com/nl/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Grote bestanden en mappen van een Baidu Pan-link downloaden in je browser](https://panpull.com/nl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Kun je buiten China voor Baidu Pan betalen zonder WeChat Pay of Alipay? Vraag & antwoord](https://panpull.com/nl/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

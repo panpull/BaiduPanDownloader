@@ -49,7 +49,7 @@ Projeďte sdílený odkaz [kontrolou odkazu](https://panpull.com/cs?utm_source=g
 - Platíte jednou za objednávku. Žádné předplatné.
 - Pokud placenou objednávku nelze doručit, dostanete peníze zpět. Viz [zásady vracení peněz](https://panpull.com/cs/refund?utm_source=github&utm_medium=tutorial).
 
-Více na blogu PanPull: [Ceník stahování z Baidu: jak se počítá cenová nabídka](https://panpull.com/cs/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Stahování velkých souborů a složek z odkazu Baidu Pan v prohlížeči](https://panpull.com/cs/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Více na blogu PanPull: [Ceník stahování z Baidu: jak se počítá cenová nabídka](https://panpull.com/cs/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Stahování velkých souborů a složek z odkazu Baidu Pan v prohlížeči](https://panpull.com/cs/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Lze za Baidu Pan mimo Čínu zaplatit bez WeChat Pay nebo Alipay? Otázky a odpovědi](https://panpull.com/cs/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

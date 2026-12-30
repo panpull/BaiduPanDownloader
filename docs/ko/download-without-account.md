@@ -27,7 +27,7 @@
 - 바이두 비밀번호나 브라우저 쿠키는 전혀 필요 없습니다. 이를 요구하는 사이트나 프로그램은 믿지 마세요.
 - 본인 파일이나 소유자가 공유에 동의한 파일만 받으세요.
 
-PanPull 블로그에서 더 알아보기: [중국 계정 없이 바이두 넷디스크에서 다운로드하는 방법](https://panpull.com/ko/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 알아보기: [중국 계정 없이 바이두 넷디스크에서 다운로드하는 방법](https://panpull.com/ko/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [TeraBox로 pan.baidu.com 링크를 열 수 있나요? TeraBox vs 바이두 판 Q&A](https://panpull.com/ko/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial)
 
 ---
 

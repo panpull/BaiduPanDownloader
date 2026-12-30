@@ -27,7 +27,7 @@
 - لا حاجة أبدًا إلى كلمة مرور Baidu ولا إلى ملفات تعريف الارتباط في متصفحك. أي موقع أو برنامج يطلبها لا يستحق الثقة.
 - اقتصر على ملفاتك أنت، أو على الملفات التي وافق صاحبها على مشاركتها معك.
 
-مزيد من التفاصيل في مدونة PanPull: [كيفية التحميل من Baidu Pan (بايدو) بدون حساب صيني](https://panpull.com/ar/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+مزيد من التفاصيل في مدونة PanPull: [كيفية التحميل من Baidu Pan (بايدو) بدون حساب صيني](https://panpull.com/ar/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [هل يفتح TeraBox روابط pan.baidu.com؟ أسئلة وأجوبة حول TeraBox وBaidu Pan](https://panpull.com/ar/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

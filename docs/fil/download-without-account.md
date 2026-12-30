@@ -27,7 +27,7 @@ May nagbigay sa iyo ng `pan.baidu.com` link: isang kaibigan, isang post sa forum
 - Hindi kailanman kailangan ang Baidu password mo o ang cookies ng browser mo. Huwag pagkatiwalaan ang site o program na humihingi ng mga ito.
 - Gamitin lang ito para sa mga file na sa iyo o na pumayag ang may-ari na i-share sa iyo.
 
-Higit pang paliwanag sa PanPull blog: [Paano mag-download sa Baidu Pan nang walang Chinese account](https://panpull.com/fil/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Higit pang paliwanag sa PanPull blog: [Paano mag-download sa Baidu Pan nang walang Chinese account](https://panpull.com/fil/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Mabubuksan ba ng TeraBox ang mga pan.baidu.com link? TeraBox vs Baidu Pan Q&A](https://panpull.com/fil/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -49,7 +49,7 @@ Ilagay ang share link mo sa [link checker](https://panpull.com/fil?utm_source=gi
 - Isang beses ka lang magbabayad bawat order. Walang subscription.
 - Ibabalik ang pera mo kapag hindi maihatid ang bayad na order. Tingnan ang [patakaran sa refund](https://panpull.com/fil/refund?utm_source=github&utm_medium=tutorial).
 
-Higit pa sa PanPull blog: [Presyo ng Baidu download: paano kinukuwenta ang quote mo](https://panpull.com/fil/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Mag-download ng malalaking file at folder mula sa Baidu Pan link sa browser mo](https://panpull.com/fil/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Higit pa sa PanPull blog: [Presyo ng Baidu download: paano kinukuwenta ang quote mo](https://panpull.com/fil/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Mag-download ng malalaking file at folder mula sa Baidu Pan link sa browser mo](https://panpull.com/fil/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Puwede bang magbayad sa Baidu Pan sa labas ng China nang walang WeChat Pay o Alipay? Q&A](https://panpull.com/fil/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

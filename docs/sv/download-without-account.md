@@ -27,7 +27,7 @@ En vän, ett foruminlägg eller en projektsida har gett dig en `pan.baidu.com`-l
 - Ditt Baidu-lösenord och webbläsarens cookies behövs aldrig. En webbplats eller ett program som ber om dem ska du inte lita på.
 - Håll dig till filer som är dina eller som ägaren har gått med på att dela med dig.
 
-Mer bakgrund på PanPulls blogg: [Så laddar du ner från Baidu Pan utan kinesiskt konto](https://panpull.com/sv/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Mer bakgrund på PanPulls blogg: [Så laddar du ner från Baidu Pan utan kinesiskt konto](https://panpull.com/sv/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Kan TeraBox öppna pan.baidu.com-länkar? Frågor & svar om TeraBox och Baidu Pan](https://panpull.com/sv/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

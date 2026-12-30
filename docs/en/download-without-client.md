@@ -44,7 +44,7 @@ A share with one file gives you that file. A share with several files gives you 
 
 Keep free disk space of about twice the archive size: once for the ZIP, once for its contents.
 
-More on the PanPull blog: [Download from Baidu Pan without the client](https://panpull.com/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [How to open a Baidu link on Mac, Linux, iPhone or iPad without the app](https://panpull.com/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+More on the PanPull blog: [Download from Baidu Pan without the client](https://panpull.com/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [How to open a Baidu link on Mac, Linux, iPhone or iPad without the app](https://panpull.com/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Garbled filenames or .7z.001 files from a Baidu Pan download? Unpacking Q&A](https://panpull.com/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

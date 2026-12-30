@@ -33,6 +33,11 @@
 - [百度網盤（Baidu Pan）のリンクから大容量ファイルやフォルダをブラウザでダウンロード](https://panpull.com/ja/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — pan.baidu.com が大容量ファイルやフォルダでデスクトップ版を要求する理由、単一ファイルとZIP配信の違い、上限料金の仕組みを解説します。
 - [Mac・Linux・iPhone・iPadで専用アプリなしに百度リンクを開く方法](https://panpull.com/ja/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — 中国語専用の百度デスクトップ版・モバイル版アプリは不要。macOS、Linux、iOS の Safari・Chrome・Firefox で pan.baidu.com からダウンロードする方法。
 - [pan.baidu.com/s/ と /share/init リンクの違い：百度がログインを求める理由](https://panpull.com/ja/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — pan.baidu.com/s/1... と pan.baidu.com/share/init?surl=... の意味、有効なリンクと期限切れリンクの見分け方、ログインせずにダウンロードする方法。
+- [TeraBoxで pan.baidu.com のリンクは開ける？TeraBoxと百度網盤（Baidu Pan）の違いQ&A](https://panpull.com/ja/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial) — いいえ — TeraBoxのアカウントやアプリでは pan.baidu.com のリンクを開けません。TeraBoxと百度網盤（Baidu Pan）の違いや、ブラウザでダウンロードする方法をQ&A形式で解説します。
+- [yun.baidu.com の古いリンクは今も使える？Baidu Cloud・百度網盤リンクQ&A](https://panpull.com/ja/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial) — はい — 有効な yun.baidu.com リンクは pan.baidu.com へ転送されます。古い Baidu Cloud や Baidu Wangpan リンクの仕組み、ファイルの生存確認とダウンロード方法を解説します。
+- [pan.baidu.com が真っ白・開けない原因は？dwz.cn・空白入りURLの対処法Q&A](https://panpull.com/ja/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial) — 空白や括弧が入った pan.baidu().com の整形方法、短縮URL dwz.cn の展開手順、海外から pan.baidu.com が白い画面になる時のダウンロード方法を解説。
+- [WeChat Pay・Alipayなしで海外から百度網盤（Baidu Pan）の決済はできる？Q&A](https://panpull.com/ja/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial) — 百度のSVIP決済で海外カードが使えない理由、購入・使い回しアカウントがロックされる危険性、PayPalやカードで1回だけ支払ってダウンロードする方法。
+- [百度網盤（Baidu Pan）のZIP文字化けや .7z.001 分割ファイルの展開Q&A](https://panpull.com/ja/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial) — 中国のPCで作られた圧縮ファイルがWindowsやMacで文字化けする理由、.7z.001 や .z01 分割アーカイブの結合・展開手順、パスワードの違いを解説。
 
 ## ご注意
 

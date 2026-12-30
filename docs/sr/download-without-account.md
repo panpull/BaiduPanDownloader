@@ -27,7 +27,7 @@
 - Baidu лозинка и колачићи из прегледача никада нису потребни. Сајт или програм који их тражи не заслужује поверење.
 - Преузимајте само своје датотеке или оне које је власник пристао да подели са вама.
 
-Више на PanPull блогу: [Како да преузмете са Baidu Pan без кинеског налога](https://panpull.com/sr/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Како да преузмете са Baidu Pan без кинеског налога](https://panpull.com/sr/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [Може ли TeraBox да отвори pan.baidu.com везе? Питања и одговори за TeraBox и Baidu Pan](https://panpull.com/sr/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

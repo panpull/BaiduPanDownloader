@@ -44,7 +44,7 @@ Tek dosyalık bir paylaşımda o dosyayı alırsınız. Birden fazla dosya içer
 
 Diskte arşiv boyutunun yaklaşık iki katı boş alan bırakın: bir kez ZIP için, bir kez de içeriği için.
 
-PanPull blogunda daha fazlası: [Baidu Pan’dan program kurmadan indirme: Mac, Linux ve iş bilgisayarları](https://panpull.com/tr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Mac, Linux, iPhone veya iPad’de uygulama olmadan Baidu bağlantısı açma](https://panpull.com/tr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazlası: [Baidu Pan’dan program kurmadan indirme: Mac, Linux ve iş bilgisayarları](https://panpull.com/tr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Mac, Linux, iPhone veya iPad’de uygulama olmadan Baidu bağlantısı açma](https://panpull.com/tr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [Baidu Pan indirmesinde bozuk dosya adları veya .7z.001 dosyaları mı var? Arşiv açma Soru & Cevap](https://panpull.com/tr/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

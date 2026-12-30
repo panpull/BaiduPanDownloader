@@ -45,7 +45,7 @@ Jadi halaman itu membenarkan anda melihat, tetapi bukan mengambil. Untuk mendaft
 
 Anda tidak perlu berurusan dengan halaman berbahasa Cina itu. Salin pautan ke dalam [PanPull](https://panpull.com/ms?utm_source=github&utm_medium=tutorial#link-checker): ia menunjukkan kepada anda, dalam bahasa anda, berapa banyak fail dalam perkongsian itu, berapa jumlah saiznya dan berapa kos muat turunnya. Kemudian anda muat turun dalam pelayar.
 
-Butiran lanjut di blog PanPull: [Baidu Netdisk tanpa tahu bahasa Cina: cara menggunakan halaman perkongsian](https://panpull.com/ms/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Pautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta log masuk](https://panpull.com/ms/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+Butiran lanjut di blog PanPull: [Baidu Netdisk tanpa tahu bahasa Cina: cara menggunakan halaman perkongsian](https://panpull.com/ms/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Pautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta log masuk](https://panpull.com/ms/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [Adakah yun.baidu.com masih berfungsi? Soal Jawab pautan Baidu Cloud & Baidu Wangpan](https://panpull.com/ms/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

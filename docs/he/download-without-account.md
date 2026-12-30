@@ -27,7 +27,7 @@
 - אין צורך אף פעם בסיסמת Baidu או בקובצי ה־cookie של הדפדפן. אתר או תוכנה שמבקשים אותם לא ראויים לאמון.
 - הסתפקו בקבצים ששייכים לכם או שהבעלים הסכימו לשתף איתכם.
 
-עוד רקע בבלוג של PanPull: [איך להוריד מ־Baidu Pan (באידו) בלי חשבון סיני](https://panpull.com/he/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial).
+עוד רקע בבלוג של PanPull: [איך להוריד מ־Baidu Pan (באידו) בלי חשבון סיני](https://panpull.com/he/blog/download-baidu-files-without-an-account?utm_source=github&utm_medium=tutorial) · [האם TeraBox יכול לפתוח קישורי pan.baidu.com? שאלות ותשובות על TeraBox מול Baidu Pan](https://panpull.com/he/blog/can-terabox-open-pan-baidu-com-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

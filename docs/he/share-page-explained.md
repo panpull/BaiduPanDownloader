@@ -45,7 +45,7 @@
 
 אפשר לוותר על העמוד הסיני. העתיקו את הקישור ל־[PanPull](https://panpull.com/he?utm_source=github&utm_medium=tutorial#link-checker): הוא יראה לכם, בשפה שלכם, כמה קבצים יש בשיתוף, מה הנפח הכולל שלהם וכמה תעלה ההורדה. אחר כך מורידים בדפדפן.
 
-פרטים נוספים בבלוג של PanPull: [Baidu Netdisk בלי לדעת סינית: איך משתמשים בעמוד השיתוף](https://panpull.com/he/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [קישורי pan.baidu.com/s/ ו־/share/init: למה Baidu מבקש להתחבר](https://panpull.com/he/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+פרטים נוספים בבלוג של PanPull: [Baidu Netdisk בלי לדעת סינית: איך משתמשים בעמוד השיתוף](https://panpull.com/he/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [קישורי pan.baidu.com/s/ ו־/share/init: למה Baidu מבקש להתחבר](https://panpull.com/he/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [האם yun.baidu.com עדיין עובד? שאלות ותשובות על קישורי Baidu Cloud ו־Baidu Wangpan](https://panpull.com/he/blog/yun-baidu-com-baidu-cloud-old-links?utm_source=github&utm_medium=tutorial).
 
 ---
 

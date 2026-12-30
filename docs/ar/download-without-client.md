@@ -44,7 +44,7 @@
 
 احرص على أن تكون المساحة الفارغة على القرص نحو ضعف حجم الأرشيف: مرة لملف ZIP، ومرة لمحتوياته.
 
-المزيد في مدونة PanPull: [تحميل ملفات Baidu Pan بدون برنامج: على Mac وLinux وأجهزة العمل](https://panpull.com/ar/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [كيفية فتح رابط Baidu على Mac أو Linux أو iPhone أو iPad بدون التطبيق](https://panpull.com/ar/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
+المزيد في مدونة PanPull: [تحميل ملفات Baidu Pan بدون برنامج: على Mac وLinux وأجهزة العمل](https://panpull.com/ar/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [كيفية فتح رابط Baidu على Mac أو Linux أو iPhone أو iPad بدون التطبيق](https://panpull.com/ar/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) · [أسماء ملفات مشوهة أو ملفات .7z.001 من تنزيل Baidu Pan؟ أسئلة وأجوبة حول فك الضغط](https://panpull.com/ar/blog/unpack-baidu-pan-zip-garbled-chinese-filenames-7z-001?utm_source=github&utm_medium=tutorial).
 
 ---
 

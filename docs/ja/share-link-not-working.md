@@ -32,7 +32,7 @@
 
 削除された共有、取り消された共有、ブロックされた共有を元に戻せるサービスはありません。PanPull では失敗するのに所有者の側では問題なく開ける場合は、少し時間をおいて再試行してください。原因が一時的なものかもしれません。
 
-PanPull ブログの関連記事：[百度網盤の共有リンクが開けないときに確認すること](https://panpull.com/ja/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ と /share/init リンクの違い：百度がログインを求める理由](https://panpull.com/ja/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+PanPull ブログの関連記事：[百度網盤の共有リンクが開けないときに確認すること](https://panpull.com/ja/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ と /share/init リンクの違い：百度がログインを求める理由](https://panpull.com/ja/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [pan.baidu.com が真っ白・開けない原因は？dwz.cn・空白入りURLの対処法Q&A](https://panpull.com/ja/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial)
 
 ---
 

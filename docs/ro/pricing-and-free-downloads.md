@@ -49,7 +49,7 @@ Trece linkul de partajare prin [verificatorul de linkuri](https://panpull.com/ro
 - Plătești o singură dată pe comandă. Nu există abonament.
 - Îți primești banii înapoi dacă o comandă plătită nu poate fi livrată. Vezi [politica de rambursare](https://panpull.com/ro/refund?utm_source=github&utm_medium=tutorial).
 
-Mai multe pe blogul PanPull: [Prețul descărcărilor de pe Baidu: cum se calculează oferta](https://panpull.com/ro/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Descarcă fișiere mari și dosare dintr-un link Baidu Pan direct în browser](https://panpull.com/ro/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
+Mai multe pe blogul PanPull: [Prețul descărcărilor de pe Baidu: cum se calculează oferta](https://panpull.com/ro/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Descarcă fișiere mari și dosare dintr-un link Baidu Pan direct în browser](https://panpull.com/ro/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) · [Poți plăti pentru Baidu Pan în afara Chinei fără WeChat Pay sau Alipay? Întrebări și răspunsuri](https://panpull.com/ro/blog/pay-for-baidu-pan-download-without-wechat-alipay?utm_source=github&utm_medium=tutorial).
 
 ---
 

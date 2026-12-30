@@ -32,7 +32,7 @@
 
 אף שירות לא יכול להחזיר שיתוף שנמחק, בוטל או נחסם. אם השיתוף נכשל ב־PanPull אבל נפתח בלי בעיה אצל הבעלים, נסו שוב קצת יותר מאוחר: ייתכן שהסיבה זמנית.
 
-עוד בבלוג של PanPull: [קישור שיתוף של Baidu לא עובד: מה לבדוק](https://panpull.com/he/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [קישורי pan.baidu.com/s/ ו־/share/init: למה Baidu מבקש להתחבר](https://panpull.com/he/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
+עוד בבלוג של PanPull: [קישור שיתוף של Baidu לא עובד: מה לבדוק](https://panpull.com/he/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [קישורי pan.baidu.com/s/ ו־/share/init: למה Baidu מבקש להתחבר](https://panpull.com/he/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) · [למה pan.baidu.com ריק או שבור? שאלות ותשובות על dwz.cn, רווחים ושגיאות קישור](https://panpull.com/he/blog/fix-broken-pan-baidu-com-links-dwz-cn-blank-page?utm_source=github&utm_medium=tutorial).
 
 ---
 
