@@ -34,7 +34,7 @@
 | --- | --- |
 | تحتاج إلى ملفات رابط واحد، مرة واحدة | استغنِ عن الحساب. اتبع الخطوات في [كيفية التنزيل بدون حساب Baidu](download-without-account.md) |
 | رمز دولتك غير متاح | استغنِ عن الحساب |
-| ستستخدم Baidu Pan بانتظام ورمز دولتك متاح | سجّل حسابًا. تترجم مدونة PanPull النموذج الصيني خانةً خانة: [إنشاء حساب Baidu Netdisk من خارج الصين: أي أرقام الهاتف تُقبل](https://panpull.com/ar/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| ستستخدم Baidu Pan بانتظام ورمز دولتك متاح | سجّل حسابًا. تترجم مدونة PanPull النموذج الصيني خانةً خانة: [إنشاء حساب Baidu Netdisk من خارج الصين: أي أرقام الهاتف تُقبل](https://panpull.com/ar/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [كيفية التنزيل من رابط pan.baidu.com في أوروبا (الاتحاد الأوروبي والمملكة المتحدة)](https://panpull.com/ar/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## الاستغناء عن الحساب
 

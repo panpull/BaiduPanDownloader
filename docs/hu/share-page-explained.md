@@ -45,7 +45,7 @@ Az oldal tehát engedi nézni a fájlokat, de elvinni nem. Ha külföldről regi
 
 A kínai oldallal nem is kell foglalkoznia. Másolja be a linket a [PanPullba](https://panpull.com/hu?utm_source=github&utm_medium=tutorial#link-checker): az Ön nyelvén mutatja meg, hány fájl van a megosztásban, mekkora az összméretük, és mennyibe kerül a letöltés. Ezután a böngészőben letöltheti őket.
 
-Részletesebben a PanPull blogján: [Baidu Netdisk kínai nyelvtudás nélkül: így használja a megosztási oldalt](https://panpull.com/hu/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Részletesebben a PanPull blogján: [Baidu Netdisk kínai nyelvtudás nélkül: így használja a megosztási oldalt](https://panpull.com/hu/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ és /share/init linkek: miért kér bejelentkezést a Baidu](https://panpull.com/hu/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

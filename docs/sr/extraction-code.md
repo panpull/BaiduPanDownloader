@@ -34,7 +34,7 @@ Baidu Pan веза је често само пола онога што вам т
 
 Код отвара само страницу дељења. За преузимање и даље треба Baidu пријава или услуга која дељење преузима уместо вас. PanPull не може да отвори заштићено дељење без кода и не може да врати дељење које је власник обрисао.
 
-Више на PanPull блогу: [Baidu приступни код: где да га нађете и зашто не ради](https://panpull.com/sr/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Baidu приступни код: где да га нађете и зашто не ради](https://panpull.com/sr/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Шта је ?pwd= у pan.baidu.com вези? Објашњење лозинки за Baidu везе](https://panpull.com/sr/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

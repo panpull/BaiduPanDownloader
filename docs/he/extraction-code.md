@@ -34,7 +34,7 @@
 
 קוד רק פותח את עמוד השיתוף. כדי להוריד עדיין צריך כניסה ל־Baidu, או שירות שמוריד את השיתוף בשבילכם. גם PanPull לא יכול לפתוח שיתוף מוגן בלי הקוד שלו, וגם לא להחזיר שיתוף שהבעלים מחקו.
 
-עוד בבלוג של PanPull: [קוד הגישה של Baidu: איפה מוצאים אותו ולמה הוא נדחה](https://panpull.com/he/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+עוד בבלוג של PanPull: [קוד הגישה של Baidu: איפה מוצאים אותו ולמה הוא נדחה](https://panpull.com/he/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [מה זה ?pwd= בקישור pan.baidu.com? הסבר על סיסמאות לקישורי Baidu](https://panpull.com/he/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

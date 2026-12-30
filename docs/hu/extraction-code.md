@@ -34,7 +34,7 @@ Ne próbálgasson kódokat találomra. Kérje meg a tulajdonost, hogy küldje el
 
 A kód csak a megosztási oldalt nyitja meg. A letöltéshez továbbra is Baidu-bejelentkezés kell, vagy egy szolgáltatás, amely letölti Ön helyett a megosztást. A PanPull a kódja nélkül nem tud megnyitni egy védett megosztást, és azt a megosztást sem tudja visszahozni, amelyet a tulajdonos törölt.
 
-Bővebben a PanPull blogján: [A Baidu hozzáférési kódja: hol találja, és miért nem működik](https://panpull.com/hu/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Bővebben a PanPull blogján: [A Baidu hozzáférési kódja: hol találja, és miért nem működik](https://panpull.com/hu/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Mit jelent a ?pwd= egy pan.baidu.com-linkben? A Baidu-linkek jelszavai](https://panpull.com/hu/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

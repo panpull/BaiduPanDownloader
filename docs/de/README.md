@@ -26,6 +26,14 @@ Die Anleitungen nutzen [PanPull](https://panpull.com/de?utm_source=github&utm_me
 | [Preise und kostenlose Downloads](pricing-and-free-downloads.md) | Was es kostet, mit Beispielen |
 | [FAQ](faq.md) | Kurze Antworten auf häufige Fragen |
 
+## Artikel rund um Baidu Pan
+
+- [So laden Sie Dateien über einen pan.baidu.com-Link in Europa (EU & UK) herunter](https://panpull.com/de/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Baidus Registrierungsformular akzeptiert keine EU-Ländervorwahlen. Warum pan.baidu.com Besucher in Europa blockiert und wie Sie über einen Baidu-Link im Browser herunterladen.
+- [Was bedeutet ?pwd= in einem pan.baidu.com-Link? Baidu-Link-Passwörter erklärt](https://panpull.com/de/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Wie das 4-stellige Passwort eines pan.baidu.com-Links funktioniert, was ?pwd= am Ende der URL bedeutet und wie Sie Passwortfehler beheben.
+- [Große Dateien und Ordner über einen Baidu-Pan-Link im Browser herunterladen](https://panpull.com/de/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Warum pan.baidu.com bei großen Dateien und Ordnern den Desktop-Client verlangt, wie Einzeldatei- und ZIP-Bereitstellung funktionieren und wie Preisobergrenzen große Transfers günstig halten.
+- [Baidu-Link auf Mac, Linux, iPhone oder iPad ohne App öffnen](https://panpull.com/de/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Verzichten Sie auf Baidus chinesische Desktop- und Mobil-Apps. Prüfen Sie einen pan.baidu.com-Link und laden Sie Dateien in Safari, Chrome oder Firefox unter macOS, Linux und iOS herunter.
+- [Links mit pan.baidu.com/s/ und /share/init: Warum Baidu eine Anmeldung verlangt](https://panpull.com/de/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Was pan.baidu.com/s/1... und pan.baidu.com/share/init?surl=... bedeuten, wie Sie gültige von abgelaufenen Links unterscheiden und wie Sie ohne Anmeldung herunterladen.
+
 ## Bitte beachten
 
 Nutzen Sie diese Anleitungen für Ihre eigenen Dateien und für Dateien, deren Eigentümer Ihnen die Weitergabe erlaubt hat. Behalten Sie Ihr Baidu-Passwort und Ihre Cookies für sich: Keine Website und kein Programm braucht sie.

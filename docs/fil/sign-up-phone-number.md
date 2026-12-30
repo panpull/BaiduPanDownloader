@@ -34,7 +34,7 @@ Dalawa pang dapat malaman bago ka sumubok:
 | --- | --- |
 | Kailangan mo ang mga file mula sa iisang link, isang beses lang | Laktawan ang account. Sundin ang mga hakbang sa [Paano mag-download nang walang Baidu account](download-without-account.md) |
 | Wala ang country code mo | Laktawan ang account |
-| Regular mong gagamitin ang Baidu Pan at nasa listahan ang code mo | Mag-sign up. Isinasalin ng PanPull blog ang Chinese na form nang isa-isang field: [Pag-sign up sa Baidu Netdisk sa labas ng China: aling phone number ang gumagana](https://panpull.com/fil/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Regular mong gagamitin ang Baidu Pan at nasa listahan ang code mo | Mag-sign up. Isinasalin ng PanPull blog ang Chinese na form nang isa-isang field: [Pag-sign up sa Baidu Netdisk sa labas ng China: aling phone number ang gumagana](https://panpull.com/fil/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Paano mag-download mula sa pan.baidu.com link sa Europe (EU at UK)](https://panpull.com/fil/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Paglaktaw sa account
 

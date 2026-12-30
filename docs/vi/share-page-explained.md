@@ -45,7 +45,7 @@ Tóm lại, trang này cho bạn xem nhưng không cho bạn lấy. Để đăng
 
 Bạn có thể bỏ qua trang tiếng Trung. Sao chép liên kết vào [PanPull](https://panpull.com/vi?utm_source=github&utm_medium=tutorial#link-checker): trang này cho bạn biết, bằng ngôn ngữ của bạn, liên kết chia sẻ có bao nhiêu tệp, tổng dung lượng bao nhiêu và tải về tốn bao nhiêu. Sau đó bạn tải về ngay trong trình duyệt.
 
-Chi tiết hơn trên blog PanPull: [Dùng Baidu Netdisk khi không biết tiếng Trung: hướng dẫn trang chia sẻ](https://panpull.com/vi/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Chi tiết hơn trên blog PanPull: [Dùng Baidu Netdisk khi không biết tiếng Trung: hướng dẫn trang chia sẻ](https://panpull.com/vi/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Liên kết pan.baidu.com/s/ và /share/init: vì sao Baidu yêu cầu đăng nhập](https://panpull.com/vi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

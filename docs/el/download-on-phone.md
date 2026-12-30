@@ -34,7 +34,7 @@
 - **Η λήψη διακόπτεται.** Ελέγξτε τον χώρο αποθήκευσης και το σήμα και πατήστε ξανά τον σύνδεσμο στο email. Ισχύει 24 ώρες για παραγγελία επί πληρωμή και 1 ώρα για δωρεάν παραγγελία.
 - **Το αρχείο είναι πολύ μεγάλο για το κινητό.** Ανοίξτε το ίδιο email σε υπολογιστή. Ο σύνδεσμος δεν είναι δεμένος με μία συσκευή.
 
-Περισσότερα στο blog του PanPull: [Πώς να κατεβάσετε αρχεία από σύνδεσμο Baidu στο κινητό σας](https://panpull.com/el/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Περισσότερα στο blog του PanPull: [Πώς να κατεβάσετε αρχεία από σύνδεσμο Baidu στο κινητό σας](https://panpull.com/el/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Πώς να ανοίξετε σύνδεσμο Baidu σε Mac, Linux, iPhone ή iPad χωρίς την εφαρμογή](https://panpull.com/el/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

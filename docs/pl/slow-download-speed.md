@@ -39,7 +39,7 @@ Poza Chinami licz się z tym, że w kolumnie darmowego konta będzie gorzej: ruc
 
 Ceny wyjaśniamy w poradniku [Ceny i darmowe pobieranie](pricing-and-free-downloads.md).
 
-Więcej na blogu PanPull: [Dlaczego Baidu Pan jest tak wolny? Co naprawdę wpływa na prędkość](https://panpull.com/pl/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Więcej na blogu PanPull: [Dlaczego Baidu Pan jest tak wolny? Co naprawdę wpływa na prędkość](https://panpull.com/pl/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Pobieranie dużych plików i folderów z linku Baidu Pan w przeglądarce](https://panpull.com/pl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

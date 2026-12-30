@@ -32,7 +32,7 @@ Thử liên kết trong [công cụ kiểm tra liên kết của PanPull](https:
 
 Không dịch vụ nào khôi phục được liên kết chia sẻ đã bị xóa, hủy hoặc chặn. Nếu liên kết không chạy trên PanPull nhưng chủ sở hữu vẫn mở được bình thường, hãy thử lại sau một lúc: nguyên nhân có thể chỉ là tạm thời.
 
-Đọc thêm trên blog PanPull: [Link chia sẻ Baidu không mở được: cần kiểm tra gì](https://panpull.com/vi/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Đọc thêm trên blog PanPull: [Link chia sẻ Baidu không mở được: cần kiểm tra gì](https://panpull.com/vi/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Liên kết pan.baidu.com/s/ và /share/init: vì sao Baidu yêu cầu đăng nhập](https://panpull.com/vi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

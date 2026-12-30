@@ -34,7 +34,7 @@ Baidu има страницу за регистрацију корисника �
 | --- | --- |
 | Требају вам датотеке са једне везе, једном | Прескочите налог. Пратите кораке у упутству [Како преузети без Baidu налога](download-without-account.md) |
 | Позивни број ваше земље недостаје | Прескочите налог |
-| Baidu Pan ћете користити редовно, а ваш број се нуди | Региструјте се. PanPull блог преводи кинески формулар поље по поље: [Регистрација на Baidu Netdisk ван Кине: који бројеви телефона раде](https://panpull.com/sr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Baidu Pan ћете користити редовно, а ваш број се нуди | Региструјте се. PanPull блог преводи кинески формулар поље по поље: [Регистрација на Baidu Netdisk ван Кине: који бројеви телефона раде](https://panpull.com/sr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Како преузети датотеке са pan.baidu.com везе у Европи (ЕУ и УК)](https://panpull.com/sr/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Без налога
 

@@ -26,6 +26,14 @@ Poradniki korzystają z [PanPull](https://panpull.com/pl?utm_source=github&utm_m
 | [Ceny i darmowe pobieranie](pricing-and-free-downloads.md) | Ile to kosztuje, z przykładami |
 | [FAQ](faq.md) | Krótkie odpowiedzi na częste pytania |
 
+## Artykuły o Baidu Pan i pobieraniu plików
+
+- [Jak pobrać pliki z linku pan.baidu.com w Europie (UE i Wielka Brytania)](https://panpull.com/pl/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Formularz rejestracji Baidu nie przyjmuje numerów kierunkowych z UE. Dlaczego pan.baidu.com blokuje użytkowników z Europy i jak pobierać z linku Baidu w przeglądarce.
+- [Co oznacza ?pwd= w linku pan.baidu.com? Hasła do linków Baidu](https://panpull.com/pl/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Jak działa 4-znakowe hasło w linku pan.baidu.com, co oznacza ?pwd= na końcu adresu URL i jak naprawić błędy hasła.
+- [Pobieranie dużych plików i folderów z linku Baidu Pan w przeglądarce](https://panpull.com/pl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Dlaczego pan.baidu.com wymusza instalację klienta komputerowego przy dużych plikach i folderach, jak działa pobieranie pojedynczego pliku oraz ZIP i jak limity cen obniżają koszt dużych zamówień.
+- [Jak otworzyć link Baidu na Macu, Linuksie, iPhonie lub iPadzie bez aplikacji](https://panpull.com/pl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Pomiń chińskie aplikacje Baidu na komputer i telefon. Sprawdź link pan.baidu.com i pobierz pliki w Safari, Chrome lub Firefoksie w systemach macOS, Linux i iOS.
+- [Linki pan.baidu.com/s/ oraz /share/init: dlaczego Baidu wymaga logowania](https://panpull.com/pl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Co oznaczają adresy pan.baidu.com/s/1... i pan.baidu.com/share/init?surl=..., jak odróżnić aktywny link od wygasłego oraz jak pobierać bez logowania.
+
 ## Ważne
 
 Korzystaj z tych poradników tylko w przypadku własnych plików i plików, na których pobranie zgodził się ich właściciel. Nie podawaj nikomu hasła do Baidu ani plików cookie: żadna strona ani żaden program ich nie potrzebuje.

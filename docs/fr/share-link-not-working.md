@@ -32,7 +32,7 @@ Testez le lien dans le [vérificateur de lien PanPull](https://panpull.com/fr?ut
 
 Aucun service ne peut faire revenir un partage supprimé, annulé ou bloqué. Si un partage échoue sur PanPull alors qu’il s’ouvre sans problème chez le propriétaire, réessayez un peu plus tard : la cause peut être passagère.
 
-Pour aller plus loin, sur le blog PanPull : [Lien de partage Baidu qui ne fonctionne pas : que vérifier](https://panpull.com/fr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Pour aller plus loin, sur le blog PanPull : [Lien de partage Baidu qui ne fonctionne pas : que vérifier](https://panpull.com/fr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Liens pan.baidu.com/s/ et /share/init : pourquoi Baidu demande de se connecter](https://panpull.com/fr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

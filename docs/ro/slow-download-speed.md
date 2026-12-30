@@ -39,7 +39,7 @@ Vitezele măsurate provin dintr-un test făcut în martie 2025 de site-ul de șt
 
 Prețurile sunt explicate în [Prețuri și descărcări gratuite](pricing-and-free-downloads.md).
 
-Context pe blogul PanPull: [De ce e Baidu Pan atât de lent? Ce schimbă cu adevărat viteza](https://panpull.com/ro/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Context pe blogul PanPull: [De ce e Baidu Pan atât de lent? Ce schimbă cu adevărat viteza](https://panpull.com/ro/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Descarcă fișiere mari și dosare dintr-un link Baidu Pan direct în browser](https://panpull.com/ro/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

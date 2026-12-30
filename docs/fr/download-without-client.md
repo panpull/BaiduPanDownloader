@@ -44,7 +44,7 @@ Un partage d’un seul fichier vous donne ce fichier. Un partage de plusieurs fi
 
 Prévoyez un espace disque libre d’environ deux fois la taille de l’archive : une fois pour le ZIP, une fois pour son contenu.
 
-Pour aller plus loin, sur le blog PanPull : [Télécharger depuis Baidu Pan sans le client : Mac, Linux, PC du travail](https://panpull.com/fr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Pour aller plus loin, sur le blog PanPull : [Télécharger depuis Baidu Pan sans le client : Mac, Linux, PC du travail](https://panpull.com/fr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Comment ouvrir un lien Baidu sur Mac, Linux, iPhone ou iPad sans l'application](https://panpull.com/fr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

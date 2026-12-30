@@ -34,7 +34,7 @@ Rastgele kod denemeyin. Sahibinden bağlantıyı ve kodu yeniden göndermesini i
 
 Kod yalnızca paylaşım sayfasını açar. İndirmek için yine bir Baidu girişi ya da paylaşımı sizin yerinize indiren bir hizmet gerekir. PanPull korumalı bir paylaşımı kodu olmadan açamaz ve sahibinin sildiği bir paylaşımı geri getiremez.
 
-PanPull blogunda daha fazlası: [Baidu erişim kodu (çıkarma kodu): nerede bulunur, neden kabul edilmez](https://panpull.com/tr/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazlası: [Baidu erişim kodu (çıkarma kodu): nerede bulunur, neden kabul edilmez](https://panpull.com/tr/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com bağlantısındaki ?pwd= nedir? Baidu bağlantı parolaları](https://panpull.com/tr/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

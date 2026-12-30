@@ -34,7 +34,7 @@ No pruebes códigos al azar. Pide al propietario que te vuelva a enviar el enlac
 
 Un código solo abre la página compartida. Para descargar sigue haciendo falta iniciar sesión en Baidu, o un servicio que descargue el contenido por ti. PanPull no puede abrir un enlace protegido sin su código, ni recuperar un enlace que el propietario haya eliminado.
 
-Más en el blog de PanPull: [Código de acceso de Baidu: dónde encontrarlo y por qué falla](https://panpull.com/es/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Más en el blog de PanPull: [Código de acceso de Baidu: dónde encontrarlo y por qué falla](https://panpull.com/es/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [¿Qué es ?pwd= en un enlace de pan.baidu.com? Guía de contraseñas de enlaces de Baidu](https://panpull.com/es/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

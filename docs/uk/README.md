@@ -26,6 +26,14 @@
 | [Ціни й безкоштовні завантаження](pricing-and-free-downloads.md) | Скільки це коштує, з прикладами |
 | [Часті запитання](faq.md) | Короткі відповіді на поширені запитання |
 
+## Статті про Baidu Pan і завантаження файлів
+
+- [Як завантажити файли за посиланням pan.baidu.com у Європі (ЄС і Велика Британія)](https://panpull.com/uk/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Форма реєстрації Baidu не приймає телефонні коди країн ЄС. Чому pan.baidu.com блокує відвідувачів із Європи та як завантажити файли за посиланням Baidu у браузері.
+- [Що означає ?pwd= у посиланні pan.baidu.com? Пояснення паролів до посилань Baidu](https://panpull.com/uk/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Як працює пароль із 4 символів для посилання pan.baidu.com, що означає ?pwd= у кінці URL і як виправити помилки з паролем.
+- [Завантаження великих файлів і папок за посиланням Baidu Pan у браузері](https://panpull.com/uk/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Чому pan.baidu.com вимагає клієнт для ПК для великих файлів і папок, як працює отримання одного файлу чи ZIP-архіву та як граничні ціни стримують вартість.
+- [Як відкрити посилання Baidu на Mac, Linux, iPhone або iPad без застосунку](https://panpull.com/uk/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Обійдіться без китайських застосунків Baidu для комп’ютера й телефона. Перевірте посилання pan.baidu.com і завантажте файли в Safari, Chrome або Firefox на macOS, Linux та iOS.
+- [Посилання pan.baidu.com/s/ та /share/init: чому Baidu просить увійти в обліковий запис](https://panpull.com/uk/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Що означають адреси pan.baidu.com/s/1... і pan.baidu.com/share/init?surl=..., як відрізнити робоче посилання від простроченого та як завантажити файли без входу.
+
 ## Зверніть увагу
 
 Користуйтеся цими інструкціями для власних файлів і для файлів, власник яких погодився, що ви можете їх отримати. Нікому не повідомляйте пароль і cookies від Baidu: жодному сайту чи програмі вони не потрібні.

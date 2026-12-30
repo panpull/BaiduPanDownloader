@@ -12,11 +12,12 @@ Downloading from Baidu Pan is free if you have a Baidu account, but it is slow. 
 
 ## PanPull prices
 
-Prices as of November 2026, in US dollars. The [pricing page](https://panpull.com/pricing?utm_source=github&utm_medium=tutorial) always shows the current ones.
+Prices as of December 2026, in US dollars. The [pricing page](https://panpull.com/pricing?utm_source=github&utm_medium=tutorial) always shows the current ones.
 
-- Up to 150 MB in total: **free**. Each account gets 5 free orders in any 30 days.
+- Up to 150 MB in total: **free** (or up to **500 MB free** when you share PanPull from the checkout page). Each account gets 5 free orders in any 30 days.
 - First GB: **$0.98**.
 - Each additional GB: **$0.48**.
+- Single-file shares are delivered in their original format; multi-file shares are packaged into one ZIP archive and billed on the files' total bytes before ZIP packaging.
 - Large shares have a maximum price:
 
 | Total size | Maximum price |
@@ -49,7 +50,7 @@ Run your share link through the [link checker](https://panpull.com/?utm_source=g
 - You pay once per order. There is no subscription.
 - You get your money back when a paid order cannot be delivered. See the [refund policy](https://panpull.com/refund?utm_source=github&utm_medium=tutorial).
 
-More on the PanPull blog: [Baidu download pricing: how your quote is calculated](https://panpull.com/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+More on the PanPull blog: [Baidu download pricing: how your quote is calculated](https://panpull.com/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Download large files and folders from a Baidu Pan link in your browser](https://panpull.com/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

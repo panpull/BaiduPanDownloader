@@ -26,6 +26,14 @@ Le guide usano [PanPull](https://panpull.com/it?utm_source=github&utm_medium=tut
 | [Prezzi e download gratuiti](pricing-and-free-downloads.md) | Quanto costa, con esempi |
 | [FAQ](faq.md) | Risposte brevi alle domande più comuni |
 
+## Articoli su Baidu Pan
+
+- [Come scaricare da un link pan.baidu.com in Europa (UE e Regno Unito)](https://panpull.com/it/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Il modulo di registrazione Baidu non accetta prefissi telefonici UE. Perché pan.baidu.com blocca gli utenti europei e come scaricare da un link Baidu nel browser.
+- [Cos'è ?pwd= in un link pan.baidu.com? Guida alle password dei link Baidu](https://panpull.com/it/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Come funziona la password di 4 caratteri di un link pan.baidu.com, cosa significa ?pwd= alla fine dell'URL e come risolvere gli errori di password.
+- [Scaricare file grandi e cartelle da un link Baidu Pan nel browser](https://panpull.com/it/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Perché pan.baidu.com impone il client desktop per file grandi e cartelle, come funziona la consegna in file singolo o ZIP e come i tetti di prezzo contengono i costi.
+- [Come aprire un link Baidu su Mac, Linux, iPhone o iPad senza l'app](https://panpull.com/it/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Evita le app desktop e mobili in cinese di Baidu. Controlla un link pan.baidu.com e scarica i file in Safari, Chrome o Firefox su macOS, Linux e iOS.
+- [Link pan.baidu.com/s/ e /share/init: perché Baidu ti chiede di accedere](https://panpull.com/it/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Cosa significano pan.baidu.com/s/1... e pan.baidu.com/share/init?surl=..., come distinguere un link valido da uno scaduto e come scaricare senza effettuare l'accesso.
+
 ## Da sapere
 
 Usa queste guide per i tuoi file e per i file che il proprietario ha accettato di darti. Non comunicare a nessuno la password di Baidu né i cookie: nessun sito o programma ne ha bisogno.

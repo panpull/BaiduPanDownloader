@@ -49,7 +49,7 @@ Kör din delningslänk genom [länkkontrollen](https://panpull.com/sv?utm_source
 - Du betalar en gång per beställning. Det finns ingen prenumeration.
 - Du får pengarna tillbaka om en betald beställning inte kan levereras. Se [återbetalningspolicyn](https://panpull.com/sv/refund?utm_source=github&utm_medium=tutorial).
 
-Mer på PanPulls blogg: [Pris för nedladdning från Baidu: så beräknas din offert](https://panpull.com/sv/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Mer på PanPulls blogg: [Pris för nedladdning från Baidu: så beräknas din offert](https://panpull.com/sv/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Ladda ner stora filer och mappar från en Baidu Pan-länk i webbläsaren](https://panpull.com/sv/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -34,7 +34,7 @@ Two more things to know before you try:
 | --- | --- |
 | You need the files from one link, once | Skip the account. Use the steps in [How to download without a Baidu account](download-without-account.md) |
 | Your country code is missing | Skip the account |
-| You will use Baidu Pan regularly and your code is offered | Sign up. The PanPull blog translates the Chinese form field by field: [Baidu Netdisk sign-up outside China](https://panpull.com/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| You will use Baidu Pan regularly and your code is offered | Sign up. The PanPull blog translates the Chinese form field by field: [Baidu Netdisk sign-up outside China](https://panpull.com/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [How to download from a pan.baidu.com link in Europe (EU & UK)](https://panpull.com/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Skipping the account
 

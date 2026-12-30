@@ -34,7 +34,7 @@
 - **ينقطع التنزيل.** تحقق من المساحة وقوة الإشارة، ثم اضغط على الرابط في بريدك مرة أخرى. يبقى الرابط صالحًا 24 ساعة للطلب المدفوع، وساعة واحدة للطلب المجاني.
 - **الملف أكبر من مساحة الهاتف.** افتح الرسالة نفسها على جهاز كمبيوتر، فالرابط غير مرتبط بجهاز واحد.
 
-المزيد في مدونة PanPull: [كيفية تحميل ملفات مشاركة Baidu على هاتفك](https://panpull.com/ar/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+المزيد في مدونة PanPull: [كيفية تحميل ملفات مشاركة Baidu على هاتفك](https://panpull.com/ar/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [كيفية فتح رابط Baidu على Mac أو Linux أو iPhone أو iPad بدون التطبيق](https://panpull.com/ar/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

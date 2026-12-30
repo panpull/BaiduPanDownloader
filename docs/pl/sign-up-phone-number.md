@@ -36,7 +36,7 @@ Dwie rzeczy, które warto wiedzieć przed próbą:
 | --- | --- |
 | Potrzebujesz plików z jednego linku, jednorazowo | Zrezygnuj z konta. Postępuj według kroków z poradnika [Jak pobrać pliki bez konta Baidu](download-without-account.md) |
 | Twojego numeru kierunkowego nie ma na liście | Zrezygnuj z konta |
-| Będziesz regularnie korzystać z Baidu Pan, a twój numer kierunkowy jest na liście | Zarejestruj się. Blog PanPull tłumaczy chiński formularz pole po polu: [Konto Baidu Netdisk poza Chinami: które numery telefonu działają](https://panpull.com/pl/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Będziesz regularnie korzystać z Baidu Pan, a twój numer kierunkowy jest na liście | Zarejestruj się. Blog PanPull tłumaczy chiński formularz pole po polu: [Konto Baidu Netdisk poza Chinami: które numery telefonu działają](https://panpull.com/pl/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Jak pobrać pliki z linku pan.baidu.com w Europie (UE i Wielka Brytania)](https://panpull.com/pl/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Bez konta
 

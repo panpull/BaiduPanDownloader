@@ -39,7 +39,7 @@
 
 요금은 [요금과 무료 다운로드](pricing-and-free-downloads.md)에서 설명합니다.
 
-PanPull 블로그의 배경 설명: [바이두 넷디스크는 왜 이렇게 느릴까? 속도를 실제로 바꾸는 것](https://panpull.com/ko/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+PanPull 블로그의 배경 설명: [바이두 넷디스크는 왜 이렇게 느릴까? 속도를 실제로 바꾸는 것](https://panpull.com/ko/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [바이두 판(Baidu Pan) 링크의 대용량 파일과 폴더를 브라우저에서 다운로드하기](https://panpull.com/ko/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

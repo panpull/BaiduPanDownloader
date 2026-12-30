@@ -34,7 +34,7 @@
 
 パスワードで開けるのは共有ページだけです。ダウンロードには、やはり百度へのログインか、代わりに共有をダウンロードしてくれるサービスが必要です。PanPull でも、パスワード付きの共有をパスワードなしで開くことはできず、所有者が削除した共有を元に戻すこともできません。
 
-PanPull ブログの関連記事：[百度網盤の共有パスワード（抽出コード）はどこ？通らないときの確認点](https://panpull.com/ja/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial)
+PanPull ブログの関連記事：[百度網盤の共有パスワード（抽出コード）はどこ？通らないときの確認点](https://panpull.com/ja/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com リンクの ?pwd= とは？百度リンクのパスワード解説](https://panpull.com/ja/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial)
 
 ---
 

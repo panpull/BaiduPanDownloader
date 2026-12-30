@@ -44,7 +44,7 @@ Una condivisione con un file ti dà quel file. Una condivisione con più file ti
 
 Tieni libero sul disco circa il doppio delle dimensioni dell’archivio: una volta per lo ZIP, una volta per il contenuto.
 
-Per saperne di più sul blog di PanPull: [Scaricare da Baidu Pan senza il client: Mac, Linux e PC di lavoro](https://panpull.com/it/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Per saperne di più sul blog di PanPull: [Scaricare da Baidu Pan senza il client: Mac, Linux e PC di lavoro](https://panpull.com/it/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Come aprire un link Baidu su Mac, Linux, iPhone o iPad senza l'app](https://panpull.com/it/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

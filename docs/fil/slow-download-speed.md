@@ -39,7 +39,7 @@ Sa labas ng China, asahang mas malala pa ang column ng libreng account: kailanga
 
 Ipinapaliwanag ang presyo sa [Presyo at libreng download](pricing-and-free-downloads.md).
 
-Higit pang paliwanag sa PanPull blog: [Bakit napakabagal ng Baidu Pan?](https://panpull.com/fil/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Higit pang paliwanag sa PanPull blog: [Bakit napakabagal ng Baidu Pan?](https://panpull.com/fil/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Mag-download ng malalaking file at folder mula sa Baidu Pan link sa browser mo](https://panpull.com/fil/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

@@ -32,7 +32,7 @@ Bağlantıyı [PanPull bağlantı kontrolünde](https://panpull.com/tr?utm_sourc
 
 Silinmiş, iptal edilmiş veya engellenmiş bir paylaşımı hiçbir hizmet geri getiremez. Bir paylaşım PanPull’da başarısız olurken sahibinde sorunsuz açılıyorsa biraz sonra yeniden deneyin: sebep geçici olabilir.
 
-PanPull blogunda daha fazlası: [Baidu paylaşım bağlantısı çalışmıyor: neleri kontrol etmeli](https://panpull.com/tr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazlası: [Baidu paylaşım bağlantısı çalışmıyor: neleri kontrol etmeli](https://panpull.com/tr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ ve /share/init bağlantıları: Baidu neden giriş yapmanızı ister](https://panpull.com/tr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

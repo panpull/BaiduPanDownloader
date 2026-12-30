@@ -26,6 +26,14 @@ Các hướng dẫn dùng [PanPull](https://panpull.com/vi?utm_source=github&utm
 | [Giá và lượt tải miễn phí](pricing-and-free-downloads.md) | Chi phí bao nhiêu, kèm ví dụ |
 | [Câu hỏi thường gặp](faq.md) | Câu trả lời ngắn cho các câu hỏi phổ biến |
 
+## Bài viết về tải tệp Baidu Pan
+
+- [Cách tải tệp từ liên kết pan.baidu.com tại châu Âu (EU & Vương quốc Anh)](https://panpull.com/vi/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Biểu mẫu đăng ký Baidu không hỗ trợ mã vùng điện thoại của các nước EU. Vì sao pan.baidu.com chặn người dùng châu Âu và cách tải từ liên kết Baidu trong trình duyệt.
+- [?pwd= trong liên kết pan.baidu.com là gì? Giải thích mật khẩu liên kết Baidu](https://panpull.com/vi/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Cách hoạt động của mật khẩu 4 ký tự trên liên kết pan.baidu.com, ý nghĩa của ?pwd= ở cuối URL và cách khắc phục lỗi sai mật khẩu.
+- [Tải tệp dung lượng lớn và thư mục từ liên kết Baidu Pan ngay trong trình duyệt](https://panpull.com/vi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Vì sao pan.baidu.com bắt cài phần mềm máy tính với tệp lớn và thư mục, cách giao tệp lẻ so với tệp ZIP và trần giá giúp đơn lớn tiết kiệm chi phí.
+- [Cách mở liên kết Baidu trên Mac, Linux, iPhone hoặc iPad không cần cài ứng dụng](https://panpull.com/vi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Bỏ qua ứng dụng máy tính và di động tiếng Trung của Baidu. Kiểm tra liên kết pan.baidu.com và tải tệp bằng Safari, Chrome hoặc Firefox trên macOS, Linux, iOS.
+- [Liên kết pan.baidu.com/s/ và /share/init: vì sao Baidu yêu cầu đăng nhập](https://panpull.com/vi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Ý nghĩa của pan.baidu.com/s/1... và pan.baidu.com/share/init?surl=..., cách phân biệt liên kết còn hiệu lực với liên kết hết hạn và cách tải không cần đăng nhập.
+
 ## Lưu ý
 
 Chỉ dùng các hướng dẫn này cho tệp của chính bạn và tệp mà chủ sở hữu đã đồng ý cho bạn lấy. Hãy giữ kín mật khẩu và cookie Baidu của bạn: không trang web hay chương trình nào cần đến chúng.

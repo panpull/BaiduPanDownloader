@@ -49,7 +49,7 @@ Paylaşım bağlantınızı [bağlantı kontrolünden](https://panpull.com/tr?ut
 - Her sipariş için bir kez ödersiniz. Abonelik yoktur.
 - Ücretli bir sipariş teslim edilemezse paranızı geri alırsınız. Bkz. [iade politikası](https://panpull.com/tr/refund?utm_source=github&utm_medium=tutorial).
 
-PanPull blogunda daha fazlası: [Baidu indirme ücretleri: fiyat teklifiniz nasıl hesaplanır](https://panpull.com/tr/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazlası: [Baidu indirme ücretleri: fiyat teklifiniz nasıl hesaplanır](https://panpull.com/tr/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Baidu Pan bağlantısından büyük dosya ve klasörleri tarayıcıda indirme](https://panpull.com/tr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

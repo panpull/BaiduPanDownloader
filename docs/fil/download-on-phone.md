@@ -34,7 +34,7 @@ Isang tap lang para buksan ang ZIP sa Files app (iPhone) o sa file manager (Andr
 - **Naputol ang download.** Suriin ang storage at signal, saka i-tap ulit ang link sa email mo. May bisa ito nang 24 oras para sa bayad na order at 1 oras para sa libre.
 - **Masyadong malaki ang file para sa phone.** Buksan ang parehong email sa computer. Hindi nakatali sa iisang device ang link.
 
-Higit pa sa PanPull blog: [Paano mag-download ng Baidu share sa cellphone](https://panpull.com/fil/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Higit pa sa PanPull blog: [Paano mag-download ng Baidu share sa cellphone](https://panpull.com/fil/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Paano magbukas ng Baidu link sa Mac, Linux, iPhone o iPad nang walang app](https://panpull.com/fil/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -36,7 +36,7 @@ Hai điều nữa nên biết trước khi thử:
 | --- | --- |
 | Bạn chỉ cần tệp từ một liên kết, một lần | Bỏ qua tài khoản. Làm theo các bước trong [Cách tải không cần tài khoản Baidu](download-without-account.md) |
 | Không có mã quốc gia của bạn | Bỏ qua tài khoản |
-| Bạn sẽ dùng Baidu Pan thường xuyên và mã của bạn có trong danh sách | Đăng ký. Blog PanPull dịch từng ô của biểu mẫu tiếng Trung: [Đăng ký Baidu Netdisk ở ngoài Trung Quốc: số điện thoại nào dùng được](https://panpull.com/vi/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Bạn sẽ dùng Baidu Pan thường xuyên và mã của bạn có trong danh sách | Đăng ký. Blog PanPull dịch từng ô của biểu mẫu tiếng Trung: [Đăng ký Baidu Netdisk ở ngoài Trung Quốc: số điện thoại nào dùng được](https://panpull.com/vi/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Cách tải tệp từ liên kết pan.baidu.com tại châu Âu (EU & Vương quốc Anh)](https://panpull.com/vi/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Bỏ qua tài khoản
 

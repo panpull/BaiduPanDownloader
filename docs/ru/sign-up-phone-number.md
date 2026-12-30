@@ -34,7 +34,7 @@ Baidu не создаст аккаунт без мобильного номер�
 | --- | --- |
 | Вам нужны файлы по одной ссылке, один раз | Обойдитесь без аккаунта. Следуйте шагам из инструкции [Как скачать без аккаунта Baidu](download-without-account.md) |
 | Кода вашей страны нет | Обойдитесь без аккаунта |
-| Вы будете пользоваться Baidu Pan регулярно, и ваш код есть в списке | Зарегистрируйтесь. В блоге PanPull китайская форма переведена поле за полем: [Регистрация в Baidu Netdisk за пределами Китая: какие номера подходят](https://panpull.com/ru/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Вы будете пользоваться Baidu Pan регулярно, и ваш код есть в списке | Зарегистрируйтесь. В блоге PanPull китайская форма переведена поле за полем: [Регистрация в Baidu Netdisk за пределами Китая: какие номера подходят](https://panpull.com/ru/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Как скачать файлы по ссылке pan.baidu.com в Европе (ЕС и Великобритания)](https://panpull.com/ru/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Без аккаунта
 

@@ -32,7 +32,7 @@ Uji pautan itu dalam [penyemak pautan PanPull](https://panpull.com/ms?utm_source
 
 Tiada perkhidmatan yang boleh mengembalikan perkongsian yang telah dipadam, dibatalkan atau disekat. Jika perkongsian gagal di PanPull tetapi terbuka dengan baik bagi pemiliknya, cuba lagi sebentar kemudian: puncanya mungkin sementara.
 
-Lebih lanjut di blog PanPull: [Pautan perkongsian Baidu tidak berfungsi: apa yang perlu disemak](https://panpull.com/ms/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Lebih lanjut di blog PanPull: [Pautan perkongsian Baidu tidak berfungsi: apa yang perlu disemak](https://panpull.com/ms/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Pautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta log masuk](https://panpull.com/ms/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

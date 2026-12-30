@@ -39,7 +39,7 @@
 
 ดูคำอธิบายราคาได้ที่ [ราคาและการดาวน์โหลดฟรี](pricing-and-free-downloads.md)
 
-ข้อมูลเบื้องหลังในบล็อก PanPull: [ทำไม Baidu Pan ดาวน์โหลดช้า อะไรที่เปลี่ยนความเร็วได้จริง](https://panpull.com/th/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+ข้อมูลเบื้องหลังในบล็อก PanPull: [ทำไม Baidu Pan ดาวน์โหลดช้า อะไรที่เปลี่ยนความเร็วได้จริง](https://panpull.com/th/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [ดาวน์โหลดไฟล์ขนาดใหญ่และโฟลเดอร์จากลิงก์ Baidu Pan ผ่านเบราว์เซอร์](https://panpull.com/th/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

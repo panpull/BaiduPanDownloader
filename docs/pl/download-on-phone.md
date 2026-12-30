@@ -34,7 +34,7 @@ ZIP otworzysz jednym stuknięciem w aplikacji Pliki (iPhone) lub w menedżerze p
 - **Pobieranie się przerywa.** Sprawdź wolne miejsce i zasięg, a potem jeszcze raz stuknij link w e-mailu. Link działa przez 24 godziny przy płatnym zamówieniu i przez 1 godzinę przy darmowym.
 - **Plik jest za duży na telefon.** Otwórz ten sam e-mail na komputerze. Link nie jest przypisany do jednego urządzenia.
 
-Więcej na blogu PanPull: [Jak pobrać udostępniony plik z Baidu na telefonie](https://panpull.com/pl/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Jak pobrać udostępniony plik z Baidu na telefonie](https://panpull.com/pl/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Jak otworzyć link Baidu na Macu, Linuksie, iPhonie lub iPadzie bez aplikacji](https://panpull.com/pl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

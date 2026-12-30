@@ -26,6 +26,14 @@ Las guías usan [PanPull](https://panpull.com/es?utm_source=github&utm_medium=tu
 | [Precios y descargas gratis](pricing-and-free-downloads.md) | Cuánto cuesta, con ejemplos |
 | [Preguntas frecuentes](faq.md) | Respuestas breves a las dudas más comunes |
 
+## Artículos sobre Baidu Pan
+
+- [Cómo descargar desde un enlace de pan.baidu.com en Europa (UE y Reino Unido)](https://panpull.com/es/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — El registro de Baidu no acepta prefijos telefónicos de la UE. Por qué pan.baidu.com bloquea a los usuarios en Europa y cómo descargar desde un enlace de Baidu en tu navegador.
+- [¿Qué es ?pwd= en un enlace de pan.baidu.com? Guía de contraseñas de enlaces de Baidu](https://panpull.com/es/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Cómo funciona la contraseña de 4 caracteres en un enlace de pan.baidu.com, qué significa ?pwd= al final de la URL y cómo corregir errores de contraseña.
+- [Descargar archivos grandes y carpetas desde un enlace de Baidu Pan en tu navegador](https://panpull.com/es/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Por qué pan.baidu.com exige su cliente de escritorio para archivos grandes y carpetas, cómo funciona la entrega en archivo único o ZIP y los topes de precio.
+- [Cómo abrir un enlace de Baidu en Mac, Linux, iPhone o iPad sin la aplicación](https://panpull.com/es/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Evita las aplicaciones en chino de Baidu para escritorio y móvil. Comprueba un enlace de pan.baidu.com y descarga archivos en Safari, Chrome o Firefox en macOS, Linux e iOS.
+- [Enlaces pan.baidu.com/s/ y /share/init: por qué Baidu te pide iniciar sesión](https://panpull.com/es/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Qué significan pan.baidu.com/s/1... y pan.baidu.com/share/init?surl=..., cómo distinguir un enlace activo de uno caducado y cómo descargar sin iniciar sesión.
+
 ## Ten en cuenta
 
 Usa estas guías para tus propios archivos y para archivos cuyo propietario esté de acuerdo en que los tengas. No compartas tu contraseña ni tus cookies de Baidu: ningún sitio web ni programa las necesita.

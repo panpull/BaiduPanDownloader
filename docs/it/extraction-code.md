@@ -34,7 +34,7 @@ Non provare codici a caso. Chiedi al proprietario di rimandarti link e codice.
 
 Un codice apre solo la pagina di condivisione. Per scaricare serve comunque l’accesso a Baidu, oppure un servizio che scarichi la condivisione per te. PanPull non può aprire una condivisione protetta senza il suo codice, né recuperare una condivisione che il proprietario ha eliminato.
 
-Per saperne di più sul blog di PanPull: [Codice di accesso Baidu: dove trovarlo e perché non funziona](https://panpull.com/it/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Per saperne di più sul blog di PanPull: [Codice di accesso Baidu: dove trovarlo e perché non funziona](https://panpull.com/it/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Cos'è ?pwd= in un link pan.baidu.com? Guida alle password dei link Baidu](https://panpull.com/it/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

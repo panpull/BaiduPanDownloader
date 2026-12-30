@@ -34,7 +34,7 @@ Jangan cuba kod secara rawak. Minta pemilik menghantar semula pautan dan kodnya.
 
 Kod hanya membuka halaman perkongsian. Untuk memuat turun, anda masih perlukan log masuk Baidu, atau perkhidmatan yang memuat turun perkongsian itu untuk anda. PanPull tidak dapat membuka perkongsian yang dilindungi tanpa kodnya, dan tidak dapat mengembalikan perkongsian yang telah dipadam oleh pemiliknya.
 
-Lebih lanjut di blog PanPull: [Kod akses Baidu (kod ekstrak): di mana mencarinya dan kenapa ia ditolak](https://panpull.com/ms/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Lebih lanjut di blog PanPull: [Kod akses Baidu (kod ekstrak): di mana mencarinya dan kenapa ia ditolak](https://panpull.com/ms/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Apakah ?pwd= dalam pautan pan.baidu.com? Penjelasan kata laluan pautan Baidu](https://panpull.com/ms/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -45,7 +45,7 @@
 
 Китайскую страницу можно вообще не трогать. Скопируйте ссылку в [PanPull](https://panpull.com/ru?utm_source=github&utm_medium=tutorial#link-checker): он покажет на вашем языке, сколько файлов по ссылке, какой у них общий размер и сколько будет стоить скачивание. Дальше вы скачиваете файлы в браузере.
 
-Подробнее в блоге PanPull: [Baidu Netdisk на русском: как пользоваться страницей общего доступа](https://panpull.com/ru/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Подробнее в блоге PanPull: [Baidu Netdisk на русском: как пользоваться страницей общего доступа](https://panpull.com/ru/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Ссылки pan.baidu.com/s/ и /share/init: почему Baidu требует войти в аккаунт](https://panpull.com/ru/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

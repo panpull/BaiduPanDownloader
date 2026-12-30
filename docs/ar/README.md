@@ -26,6 +26,14 @@
 | [الأسعار والتنزيلات المجانية](pricing-and-free-downloads.md) | كم يكلّف التنزيل، مع أمثلة |
 | [الأسئلة الشائعة](faq.md) | إجابات قصيرة عن الأسئلة المتكررة |
 
+## مقالات عن تنزيل ملفات Baidu Pan
+
+- [كيفية التنزيل من رابط pan.baidu.com في أوروبا (الاتحاد الأوروبي والمملكة المتحدة)](https://panpull.com/ar/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — لا يقبل نموذج التسجيل في Baidu أي رمز هاتف لدول الاتحاد الأوروبي. لماذا يحجب pan.baidu.com الزوار في أوروبا وكيف تنزّل الملفات من رابط Baidu في متصفحك.
+- [ما معنى ?pwd= في رابط pan.baidu.com؟ شرح كلمات مرور روابط Baidu](https://panpull.com/ar/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — كيف تعمل كلمة المرور المكوّنة من 4 أحرف في رابط pan.baidu.com، وما معنى ?pwd= في نهاية عنوان URL، وكيف تعالج أخطاء كلمة المرور.
+- [تنزيل الملفات والمجلدات الكبيرة من رابط Baidu Pan في متصفحك](https://panpull.com/ar/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — لماذا يفرض pan.baidu.com برنامج الكمبيوتر للملفات والمجلدات الكبيرة، وكيف يعمل التسليم كملف واحد أو ZIP، وكيف تحافظ سقوف الأسعار على تكلفة معقولة.
+- [كيفية فتح رابط Baidu على Mac أو Linux أو iPhone أو iPad بدون التطبيق](https://panpull.com/ar/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — تجاوز تطبيقات Baidu الصينية للكمبيوتر والجوال. افحص رابط pan.baidu.com ونزّل الملفات عبر Safari أو Chrome أو Firefox على macOS وLinux وiOS.
+- [روابط pan.baidu.com/s/ و/share/init: لماذا يطلب منك Baidu تسجيل الدخول](https://panpull.com/ar/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — ما معنى pan.baidu.com/s/1... وpan.baidu.com/share/init?surl=...، وكيف تميّز الرابط الصالح من المنتهي، وكيف تنزّل الملفات دون تسجيل الدخول.
+
 ## يُرجى الانتباه
 
 استخدم هذه الأدلة لملفاتك أنت، وللملفات التي وافق أصحابها على حصولك عليها. احتفظ بكلمة مرور Baidu وملفات تعريف الارتباط (cookies) لنفسك: لا يحتاج إليها أي موقع أو برنامج.

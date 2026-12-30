@@ -26,6 +26,14 @@ Az útmutatók a [PanPullt](https://panpull.com/hu?utm_source=github&utm_medium=
 | [Árak és ingyenes letöltések](pricing-and-free-downloads.md) | Mennyibe kerül, példákkal |
 | [GYIK](faq.md) | Rövid válaszok a gyakori kérdésekre |
 
+## Cikkek a Baidu Pan használatáról és a letöltésről
+
+- [Hogyan tölthet le pan.baidu.com-linkről Európában (EU és Egyesült Királyság)](https://panpull.com/hu/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — A Baidu regisztrációs űrlapja egyetlen EU-s országelőhívót sem fogad el. Miért blokkolja a pan.baidu.com az európai látogatókat, és hogyan tölthet le Baidu-linkről a böngészőjében.
+- [Mit jelent a ?pwd= egy pan.baidu.com-linkben? A Baidu-linkek jelszavai](https://panpull.com/hu/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Hogyan működik a 4 karakteres jelszó egy pan.baidu.com-linknél, mit jelent a ?pwd= az URL végén, és hogyan javíthatók a jelszóhibák.
+- [Nagy fájlok és mappák letöltése Baidu Pan-linkről a böngészőben](https://panpull.com/hu/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Miért kényszeríti ki a pan.baidu.com az asztali klienst nagy fájloknál és mappáknál, hogyan működik az egyfájlos és a ZIP-kézbesítés, és hogyan tartják kedvező áron a nagy rendeléseket az árplafonok.
+- [Baidu-link megnyitása Macen, Linuxon, iPhone-on vagy iPaden alkalmazás nélkül](https://panpull.com/hu/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Hagyja ki a Baidu kínai nyelvű asztali és mobilalkalmazásait. Ellenőrizze a pan.baidu.com-linket, és töltse le a fájlokat Safariban, Chrome-ban vagy Firefoxban macOS, Linux és iOS rendszeren.
+- [pan.baidu.com/s/ és /share/init linkek: miért kér bejelentkezést a Baidu](https://panpull.com/hu/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Mit jelent a pan.baidu.com/s/1... és a pan.baidu.com/share/init?surl=..., hogyan különböztethető meg az érvényes link a lejárttól, és hogyan tölthet le bejelentkezés nélkül.
+
 ## Fontos
 
 Az útmutatókat a saját fájljaihoz használja, és olyan fájlokhoz, amelyeket a tulajdonosuk Önnek szánt. Baidu-jelszavát és sütijeit tartsa meg magának: egyetlen weboldalnak vagy programnak sincs rájuk szüksége.

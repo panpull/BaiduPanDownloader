@@ -34,7 +34,7 @@
 
 코드는 공유 페이지를 열어 줄 뿐입니다. 다운로드하려면 여전히 바이두 로그인이나, 공유를 대신 다운로드해 주는 서비스가 필요합니다. PanPull도 코드 없이는 보호된 공유를 열 수 없고, 소유자가 삭제한 공유를 되살릴 수도 없습니다.
 
-PanPull 블로그에서 더 보기: [바이두 넷디스크 추출 코드: 어디서 찾고 왜 안 될까](https://panpull.com/ko/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 보기: [바이두 넷디스크 추출 코드: 어디서 찾고 왜 안 될까](https://panpull.com/ko/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com 링크의 ?pwd= 뜻은? 바이두 링크 비밀번호 완벽 정리](https://panpull.com/ko/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial)
 
 ---
 

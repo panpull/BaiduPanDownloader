@@ -32,7 +32,7 @@ Teste o link no [verificador de links do PanPull](https://panpull.com/pt?utm_sou
 
 Nenhum serviço consegue trazer de volta um compartilhamento apagado, cancelado ou bloqueado. Se um compartilhamento falhar no PanPull, mas abrir normalmente para o dono, tente de novo um pouco mais tarde: a causa pode ser temporária.
 
-Mais no blog do PanPull: [Link compartilhado do Baidu não funciona: o que verificar](https://panpull.com/pt/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Mais no blog do PanPull: [Link compartilhado do Baidu não funciona: o que verificar](https://panpull.com/pt/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Links pan.baidu.com/s/ e /share/init: por que o Baidu pede para fazer login](https://panpull.com/pt/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

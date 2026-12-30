@@ -39,7 +39,7 @@ Mimo Čínu počítejte s tím, že sloupec pro bezplatný účet bude ještě h
 
 Ceny vysvětluje návod [Ceny a stahování zdarma](pricing-and-free-downloads.md).
 
-Souvislosti na blogu PanPull: [Proč je Baidu Pan tak pomalý a co rychlost skutečně ovlivní](https://panpull.com/cs/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Souvislosti na blogu PanPull: [Proč je Baidu Pan tak pomalý a co rychlost skutečně ovlivní](https://panpull.com/cs/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Stahování velkých souborů a složek z odkazu Baidu Pan v prohlížeči](https://panpull.com/cs/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

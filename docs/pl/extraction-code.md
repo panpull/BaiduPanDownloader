@@ -34,7 +34,7 @@ Nie próbuj kodów na chybił trafił. Poproś właściciela, żeby wysłał lin
 
 Kod otwiera tylko stronę udostępnienia. Do pobrania nadal potrzebne jest logowanie do Baidu albo usługa, która pobierze udostępnione pliki za ciebie. PanPull nie otworzy chronionego udostępnienia bez kodu i nie przywróci udostępnienia, które właściciel usunął.
 
-Więcej na blogu PanPull: [Kod dostępu Baidu: gdzie go znaleźć i dlaczego nie działa](https://panpull.com/pl/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Kod dostępu Baidu: gdzie go znaleźć i dlaczego nie działa](https://panpull.com/pl/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Co oznacza ?pwd= w linku pan.baidu.com? Hasła do linków Baidu](https://panpull.com/pl/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

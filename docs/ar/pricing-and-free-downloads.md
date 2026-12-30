@@ -49,7 +49,7 @@
 - تدفع مرة واحدة لكل طلب. لا يوجد اشتراك.
 - يُعاد إليك مالك إذا تعذّر تسليم طلب مدفوع. راجع [سياسة الاسترداد](https://panpull.com/ar/refund?utm_source=github&utm_medium=tutorial).
 
-المزيد في مدونة PanPull: [أسعار التحميل من Baidu: كيف يُحسب عرض السعر](https://panpull.com/ar/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+المزيد في مدونة PanPull: [أسعار التحميل من Baidu: كيف يُحسب عرض السعر](https://panpull.com/ar/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [تنزيل الملفات والمجلدات الكبيرة من رابط Baidu Pan في متصفحك](https://panpull.com/ar/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

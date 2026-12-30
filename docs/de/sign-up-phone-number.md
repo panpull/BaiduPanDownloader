@@ -36,7 +36,7 @@ Zwei weitere Dinge, die Sie vor dem Versuch wissen sollten:
 | --- | --- |
 | Sie brauchen die Dateien aus einem Link, und das nur einmal | Verzichten Sie auf das Konto. Folgen Sie den Schritten in [Von Baidu Pan ohne Baidu-Konto herunterladen](download-without-account.md) |
 | Ihre Ländervorwahl fehlt | Verzichten Sie auf das Konto |
-| Sie werden Baidu Pan regelmäßig nutzen, und Ihre Vorwahl wird angeboten | Registrieren Sie sich. Der PanPull-Blog übersetzt das chinesische Formular Feld für Feld: [Baidu Netdisk außerhalb Chinas registrieren: welche Nummern funktionieren](https://panpull.com/de/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Sie werden Baidu Pan regelmäßig nutzen, und Ihre Vorwahl wird angeboten | Registrieren Sie sich. Der PanPull-Blog übersetzt das chinesische Formular Feld für Feld: [Baidu Netdisk außerhalb Chinas registrieren: welche Nummern funktionieren](https://panpull.com/de/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [So laden Sie Dateien über einen pan.baidu.com-Link in Europa (EU & UK) herunter](https://panpull.com/de/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Ohne Konto
 

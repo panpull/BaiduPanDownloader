@@ -39,7 +39,7 @@ Di luar China, jangkakan lajur akaun percuma lebih teruk: trafiknya juga perlu k
 
 Harga diterangkan dalam [Harga dan muat turun percuma](pricing-and-free-downloads.md).
 
-Latar belakang di blog PanPull: [Kenapa Baidu Pan sangat perlahan? Apa yang benar-benar mengubah kelajuan](https://panpull.com/ms/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Latar belakang di blog PanPull: [Kenapa Baidu Pan sangat perlahan? Apa yang benar-benar mengubah kelajuan](https://panpull.com/ms/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Muat turun fail dan folder besar daripada pautan Baidu Pan dalam pelayar](https://panpull.com/ms/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

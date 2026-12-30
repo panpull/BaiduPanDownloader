@@ -39,7 +39,7 @@ Di luar China, kolom akun gratis kemungkinan lebih buruk lagi: lalu lintas datan
 
 Penjelasan harga ada di [Harga dan unduhan gratis](pricing-and-free-downloads.md).
 
-Latar belakang di blog PanPull: [Kenapa download Baidu Pan lambat? Ini yang benar-benar berpengaruh](https://panpull.com/id/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Latar belakang di blog PanPull: [Kenapa download Baidu Pan lambat? Ini yang benar-benar berpengaruh](https://panpull.com/id/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Unduh file dan folder besar dari tautan Baidu Pan langsung di browser](https://panpull.com/id/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

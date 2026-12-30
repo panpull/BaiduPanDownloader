@@ -34,7 +34,7 @@ A ZIP-fájl egy koppintással megnyílik a Fájlok appban (iPhone) vagy a fájlk
 - **Megszakad a letöltés.** Ellenőrizze a tárhelyet és a térerőt, majd koppintson még egyszer az e-mailben lévő linkre. A link fizetős rendelésnél 24 óráig, ingyenesnél 1 óráig érvényes.
 - **A fájl túl nagy a telefonhoz.** Nyissa meg ugyanazt az e-mailt számítógépen. A link nincs egyetlen eszközhöz kötve.
 
-Bővebben a PanPull blogján: [Így tölthet le Baidu-megosztást a telefonjára](https://panpull.com/hu/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Bővebben a PanPull blogján: [Így tölthet le Baidu-megosztást a telefonjára](https://panpull.com/hu/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Baidu-link megnyitása Macen, Linuxon, iPhone-on vagy iPaden alkalmazás nélkül](https://panpull.com/hu/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

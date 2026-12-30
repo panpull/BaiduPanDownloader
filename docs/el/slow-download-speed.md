@@ -39,7 +39,7 @@
 
 Οι τιμές εξηγούνται στο [Τιμές και δωρεάν λήψεις](pricing-and-free-downloads.md).
 
-Υπόβαθρο στο blog του PanPull: [Γιατί το Baidu Pan είναι τόσο αργό; Τι αλλάζει πραγματικά την ταχύτητα](https://panpull.com/el/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Υπόβαθρο στο blog του PanPull: [Γιατί το Baidu Pan είναι τόσο αργό; Τι αλλάζει πραγματικά την ταχύτητα](https://panpull.com/el/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Λήψη μεγάλων αρχείων και φακέλων από σύνδεσμο Baidu Pan στον browser σας](https://panpull.com/el/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

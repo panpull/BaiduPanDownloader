@@ -36,7 +36,7 @@ Ca să verifici țara ta, deschide pagina și apasă pe **+86**, în stânga pri
 | --- | --- |
 | Ai nevoie o singură dată de fișierele dintr-un link | Renunță la cont. Urmează pașii din [Cum descarci fără cont Baidu](download-without-account.md) |
 | Prefixul țării tale lipsește | Renunță la cont |
-| Vei folosi Baidu Pan des și prefixul tău e disponibil | Înregistrează-te. Blogul PanPull traduce formularul în chineză câmp cu câmp: [Cont Baidu Netdisk din afara Chinei: ce numere de telefon funcționează](https://panpull.com/ro/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Vei folosi Baidu Pan des și prefixul tău e disponibil | Înregistrează-te. Blogul PanPull traduce formularul în chineză câmp cu câmp: [Cont Baidu Netdisk din afara Chinei: ce numere de telefon funcționează](https://panpull.com/ro/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Cum descarci dintr-un link pan.baidu.com în Europa (UE și Regatul Unit)](https://panpull.com/ro/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Fără cont
 

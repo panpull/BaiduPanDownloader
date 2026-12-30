@@ -34,7 +34,7 @@
 - **ההורדה נקטעת.** בדקו את המקום הפנוי ואת הקליטה, ואז הקישו שוב על הקישור באימייל. הוא תקף 24 שעות בהזמנה בתשלום ושעה אחת בהזמנה בחינם.
 - **הקובץ גדול מדי בשביל הטלפון.** פתחו את אותו אימייל במחשב. הקישור לא קשור למכשיר אחד.
 
-עוד בבלוג של PanPull: [איך מורידים שיתוף של Baidu בטלפון](https://panpull.com/he/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+עוד בבלוג של PanPull: [איך מורידים שיתוף של Baidu בטלפון](https://panpull.com/he/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [איך לפתוח קישור Baidu ב־Mac, ב־Linux, ב־iPhone או ב־iPad בלי האפליקציה](https://panpull.com/he/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -49,7 +49,7 @@
 - Πληρώνετε μία φορά ανά παραγγελία. Δεν υπάρχει συνδρομή.
 - Παίρνετε τα χρήματά σας πίσω όταν μια πληρωμένη παραγγελία δεν μπορεί να παραδοθεί. Δείτε την [πολιτική επιστροφής χρημάτων](https://panpull.com/el/refund?utm_source=github&utm_medium=tutorial).
 
-Περισσότερα στο blog του PanPull: [Τιμές λήψης από το Baidu: πώς υπολογίζεται η προσφορά σας](https://panpull.com/el/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Περισσότερα στο blog του PanPull: [Τιμές λήψης από το Baidu: πώς υπολογίζεται η προσφορά σας](https://panpull.com/el/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Λήψη μεγάλων αρχείων και φακέλων από σύνδεσμο Baidu Pan στον browser σας](https://panpull.com/el/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -34,7 +34,7 @@ Ein ZIP öffnen Sie mit einem Tippen in der App Dateien (iPhone) oder im Dateima
 - **Der Download bricht ab.** Prüfen Sie Speicher und Empfang und tippen Sie dann erneut auf den Link in Ihrer E-Mail. Er gilt bei einer bezahlten Bestellung 24 Stunden, bei einer kostenlosen 1 Stunde.
 - **Die Datei ist zu groß für das Handy.** Öffnen Sie dieselbe E-Mail am Computer. Der Link ist nicht an ein Gerät gebunden.
 
-Mehr im PanPull-Blog: [So laden Sie eine Baidu-Freigabe auf dem Handy herunter](https://panpull.com/de/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Mehr im PanPull-Blog: [So laden Sie eine Baidu-Freigabe auf dem Handy herunter](https://panpull.com/de/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Baidu-Link auf Mac, Linux, iPhone oder iPad ohne App öffnen](https://panpull.com/de/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

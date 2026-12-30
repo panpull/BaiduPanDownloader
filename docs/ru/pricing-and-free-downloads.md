@@ -49,7 +49,7 @@
 - Вы платите один раз за заказ. Подписки нет.
 - Если платный заказ невозможно выполнить, деньги вам вернут. См. [правила возврата](https://panpull.com/ru/refund?utm_source=github&utm_medium=tutorial).
 
-Подробнее в блоге PanPull: [Цены на скачивание с Baidu: как рассчитывается стоимость](https://panpull.com/ru/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Подробнее в блоге PanPull: [Цены на скачивание с Baidu: как рассчитывается стоимость](https://panpull.com/ru/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Скачивание больших файлов и папок по ссылке Baidu Pan в браузере](https://panpull.com/ru/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

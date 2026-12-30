@@ -34,7 +34,7 @@
 
 कोड सिर्फ़ शेयर पेज खोलता है। डाउनलोड के लिए फिर भी Baidu लॉगिन चाहिए, या कोई ऐसी सेवा जो शेयर आपके लिए डाउनलोड करे। PanPull सुरक्षित शेयर को उसके कोड के बिना नहीं खोल सकता, और मालिक का हटाया हुआ शेयर वापस नहीं ला सकता।
 
-PanPull ब्लॉग पर और जानकारी: [Baidu एक्सेस कोड: कहाँ मिलेगा और काम क्यों नहीं करता](https://panpull.com/hi/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [Baidu एक्सेस कोड: कहाँ मिलेगा और काम क्यों नहीं करता](https://panpull.com/hi/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com लिंक में ?pwd= क्या होता है? Baidu लिंक पासवर्ड की पूरी जानकारी](https://panpull.com/hi/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial)।
 
 ---
 

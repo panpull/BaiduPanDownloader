@@ -26,6 +26,14 @@ Panduan ini menggunakan [PanPull](https://panpull.com/ms?utm_source=github&utm_m
 | [Harga dan muat turun percuma](pricing-and-free-downloads.md) | Berapa kosnya, berserta contoh |
 | [Soalan lazim](faq.md) | Jawapan ringkas kepada soalan biasa |
 
+## Artikel tentang muat turun Baidu Pan
+
+- [Cara memuat turun daripada pautan pan.baidu.com di Eropah (EU & UK)](https://panpull.com/ms/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Borang pendaftaran Baidu tidak menerima kod telefon negara EU. Mengapa pan.baidu.com menyekat pelawat Eropah dan cara memuat turun daripada pautan Baidu dalam pelayar.
+- [Apakah ?pwd= dalam pautan pan.baidu.com? Penjelasan kata laluan pautan Baidu](https://panpull.com/ms/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Cara kata laluan 4 aksara pada pautan pan.baidu.com berfungsi, maksud ?pwd= di penghujung URL, dan cara membetulkan ralat kata laluan.
+- [Muat turun fail dan folder besar daripada pautan Baidu Pan dalam pelayar](https://panpull.com/ms/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Mengapa pan.baidu.com memaksa klien desktopnya untuk fail dan folder besar, cara penghantaran fail tunggal lawan ZIP berfungsi, dan had harga pemindahan data.
+- [Cara membuka pautan Baidu pada Mac, Linux, iPhone atau iPad tanpa aplikasi](https://panpull.com/ms/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Langkau aplikasi desktop dan mudah alih Baidu berbahasa Cina. Semak pautan pan.baidu.com dan muat turun fail dalam Safari, Chrome atau Firefox pada macOS, Linux dan iOS.
+- [Pautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta log masuk](https://panpull.com/ms/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Maksud pan.baidu.com/s/1... dan pan.baidu.com/share/init?surl=..., cara membezakan pautan sah daripada yang tamat tempoh, dan cara memuat turun tanpa log masuk.
+
 ## Sila ambil perhatian
 
 Gunakan panduan ini untuk fail anda sendiri dan fail yang pemiliknya bersetuju untuk anda miliki. Jangan dedahkan kata laluan dan kuki Baidu anda kepada sesiapa: tiada laman web atau program yang memerlukannya.

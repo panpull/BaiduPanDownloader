@@ -36,7 +36,7 @@
 | --- | --- |
 | Χρειάζεστε τα αρχεία ενός συνδέσμου, μία φορά | Χωρίς λογαριασμό. Ακολουθήστε τα βήματα στο [Πώς να κατεβάσετε χωρίς λογαριασμό Baidu](download-without-account.md) |
 | Ο κωδικός της χώρας σας λείπει | Χωρίς λογαριασμό |
-| Θα χρησιμοποιείτε το Baidu Pan τακτικά και ο κωδικός σας υπάρχει | Εγγραφείτε. Το blog του PanPull μεταφράζει την κινεζική φόρμα πεδίο προς πεδίο: [Εγγραφή στο Baidu Netdisk εκτός Κίνας: ποιοι αριθμοί τηλεφώνου δουλεύουν](https://panpull.com/el/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Θα χρησιμοποιείτε το Baidu Pan τακτικά και ο κωδικός σας υπάρχει | Εγγραφείτε. Το blog του PanPull μεταφράζει την κινεζική φόρμα πεδίο προς πεδίο: [Εγγραφή στο Baidu Netdisk εκτός Κίνας: ποιοι αριθμοί τηλεφώνου δουλεύουν](https://panpull.com/el/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Πώς να κατεβάσετε από σύνδεσμο pan.baidu.com στην Ευρώπη (ΕΕ & ΗΒ)](https://panpull.com/el/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Χωρίς λογαριασμό
 

@@ -39,7 +39,7 @@ Outside China, expect the free-account column to be worse: the traffic also has 
 
 Prices are explained in [Prices and free downloads](pricing-and-free-downloads.md).
 
-Background on the PanPull blog: [Why is Baidu Pan so slow?](https://panpull.com/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Background on the PanPull blog: [Why is Baidu Pan so slow?](https://panpull.com/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Download large files and folders from a Baidu Pan link in your browser](https://panpull.com/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

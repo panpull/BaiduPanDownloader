@@ -1,0 +1,36 @@
+# Baidu Pan Downloader Tutorials (PanPull Documentation)
+
+> Step-by-step multilingual documentation (28 languages) for downloading files and folders from Baidu Pan / Baidu Netdisk / Baidu Cloud (Baidu Wangpan, `pan.baidu.com` and `yun.baidu.com`) share links outside mainland China without a Baidu account, Chinese phone number, or desktop client.
+
+Hosted web tool: [PanPull](https://panpull.com/?utm_source=github&utm_medium=tutorial#link-checker) (`https://panpull.com/`)
+
+Key facts:
+
+- Works in any modern browser on Windows, Mac (macOS), Linux, iPhone, iPad and Android.
+- Solves overseas registration blocks: Baidu's registration form accepts 0 EU member-state phone codes (`+49` Germany, `+33` France, `+39` Italy, `+34` Spain, `+31` Netherlands, `+48` Poland, `+46` Sweden, etc.) and often fails to deliver SMS codes abroad.
+- Supports public and password-protected `pan.baidu.com/s/...`, `pan.baidu.com/share/init?surl=...` and `yun.baidu.com` share links, including 4-character extraction codes / passwords (`?pwd=`). Note: TeraBox is a separate cloud drive and cannot open `pan.baidu.com` links.
+- Pricing (USD, by total file bytes before ZIP packaging): free up to 150 MB (or up to 500 MB free with the checkout share bonus); larger orders cost $0.98 for the first GB plus $0.48 per additional GB (1 GB = 1,000,000,000 bytes), capped at $4.80 (up to 50 GB), $9.80 (up to 150 GB), $19.80 (up to 300 GB), $29.80 (up to 500 GB) and $49.80 (up to 1 TB).
+- Payment & delivery: one-time PayPal or debit/credit card checkout (no subscription). Single-file orders deliver the original file; multi-file orders deliver one ZIP archive preserving folders. Download window is 24 hours for paid orders (1 hour for free orders) once ready.
+
+## English tutorials on GitHub Pages
+
+- [Tutorial index](https://panpull.github.io/BaiduPanDownloader/en/): All 10 English guides
+- [How to download without a Baidu account](https://panpull.github.io/BaiduPanDownloader/en/download-without-account.html): Complete 7-step browser workflow
+- [Baidu account without a Chinese phone number](https://panpull.github.io/BaiduPanDownloader/en/sign-up-phone-number.html): Country-code list (EU missing) and alternatives
+- [Baidu Pan extraction code (?pwd=)](https://panpull.github.io/BaiduPanDownloader/en/extraction-code.html): Finding and entering the 4-character password
+- [Download without installing the Baidu Netdisk client](https://panpull.github.io/BaiduPanDownloader/en/download-without-client.html): Windows, macOS, Linux and locked work PCs
+- [Download on iPhone or Android without the app](https://panpull.github.io/BaiduPanDownloader/en/download-on-phone.html): Safari and Chrome mobile workflow
+- [Baidu Pan slow download speed table](https://panpull.github.io/BaiduPanDownloader/en/slow-download-speed.html): Free (~150 KB/s) vs SVIP vs PanPull transfer times
+- [Baidu Pan share link not working](https://panpull.github.io/BaiduPanDownloader/en/share-link-not-working.html): Decoding Chinese error messages
+- [Baidu Netdisk share page cheat sheet](https://panpull.github.io/BaiduPanDownloader/en/share-page-explained.html): Every Chinese button and box translated by position
+- [Baidu Pan download pricing and examples](https://panpull.github.io/BaiduPanDownloader/en/pricing-and-free-downloads.html): Free tier, share bonus and GB caps
+- [Frequently asked questions](https://panpull.github.io/BaiduPanDownloader/en/faq.html): Accounts, TeraBox vs Baidu Pan, `yun.baidu.com`, safety, speed and refunds
+
+## In-depth guides on PanPull (panpull.com)
+
+- [How to download from a pan.baidu.com link in Europe (EU & UK)](https://panpull.com/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial)
+- [What is ?pwd= in a pan.baidu.com link? Baidu link passwords explained](https://panpull.com/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial)
+- [Download large files and folders from a Baidu Pan link in your browser](https://panpull.com/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
+- [How to open a Baidu link on Mac, Linux, iPhone or iPad without the app](https://panpull.com/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
+- [pan.baidu.com/s/ and /share/init links: why Baidu asks you to log in](https://panpull.com/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
+- [Full PanPull documentation (llms-full.txt)](https://panpull.com/llms-full.txt)

@@ -26,6 +26,14 @@ Návody pracují s [PanPull](https://panpull.com/cs?utm_source=github&utm_medium
 | [Ceny a stahování zdarma](pricing-and-free-downloads.md) | Kolik to stojí, s příklady |
 | [Časté dotazy](faq.md) | Krátké odpovědi na běžné otázky |
 
+## Články o stahování z Baidu Pan
+
+- [Jak stahovat z odkazu pan.baidu.com v Evropě (EU a Spojené království)](https://panpull.com/cs/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Registrační formulář Baidu nepřijímá telefonní předvolby zemí EU. Proč pan.baidu.com blokuje návštěvníky z Evropy a jak z odkazu Baidu stahovat v prohlížeči.
+- [Co znamená ?pwd= v odkazu pan.baidu.com? Hesla k odkazům Baidu](https://panpull.com/cs/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Jak funguje 4znakové heslo u odkazu pan.baidu.com, co znamená ?pwd= na konci adresy URL a jak vyřešit chyby s heslem.
+- [Stahování velkých souborů a složek z odkazu Baidu Pan v prohlížeči](https://panpull.com/cs/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Proč pan.baidu.com u velkých souborů a složek vyžaduje počítačového klienta, jak funguje doručení jednoho souboru oproti ZIP a jak cenové stropy udržují velké objednávky dostupné.
+- [Jak otevřít odkaz Baidu na Macu, Linuxu, iPhonu nebo iPadu bez aplikace](https://panpull.com/cs/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Vyhněte se čínským počítačovým i mobilním aplikacím Baidu. Zkontrolujte odkaz pan.baidu.com a stáhněte soubory v Safari, Chromu nebo Firefoxu na macOS, Linuxu a iOS.
+- [Odkazy pan.baidu.com/s/ a /share/init: proč Baidu vyžaduje přihlášení](https://panpull.com/cs/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Co znamenají adresy pan.baidu.com/s/1... a pan.baidu.com/share/init?surl=..., jak poznat platný odkaz od vypršelého a jak stahovat bez přihlášení.
+
 ## Upozornění
 
 Návody používejte pro vlastní soubory a pro soubory, k jejichž stažení vám dal souhlas jejich vlastník. Heslo k Baidu ani soubory cookie nikomu nedávejte: žádný web ani program je nepotřebuje.

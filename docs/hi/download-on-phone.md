@@ -34,7 +34,7 @@ ZIP एक टैप में Files ऐप (iPhone) या फ़ाइल म�
 - **डाउनलोड बीच में टूट जाता है।** स्टोरेज और सिग्नल जाँचें, फिर ईमेल वाले लिंक पर एक बार और टैप करें। पेड ऑर्डर पर यह 24 घंटे और मुफ़्त ऑर्डर पर 1 घंटे तक मान्य रहता है।
 - **फ़ाइल फ़ोन के लिए बहुत बड़ी है।** वही ईमेल कंप्यूटर पर खोलें। लिंक किसी एक डिवाइस से बँधा नहीं है।
 
-PanPull ब्लॉग पर और जानकारी: [फ़ोन पर Baidu शेयर कैसे डाउनलोड करें](https://panpull.com/hi/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [फ़ोन पर Baidu शेयर कैसे डाउनलोड करें](https://panpull.com/hi/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [बिना ऐप के Mac, Linux, iPhone या iPad पर Baidu लिंक कैसे खोलें](https://panpull.com/hi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)।
 
 ---
 

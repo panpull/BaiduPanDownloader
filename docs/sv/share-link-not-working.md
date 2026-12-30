@@ -32,7 +32,7 @@ Testa länken i [PanPulls länkkontroll](https://panpull.com/sv?utm_source=githu
 
 Ingen tjänst kan få tillbaka en delning som har tagits bort, avbrutits eller blockerats. Om en delning misslyckas på PanPull men öppnas utan problem för ägaren, försök igen lite senare: orsaken kan vara tillfällig.
 
-Mer på PanPulls blogg: [Delningslänk från Baidu fungerar inte? Det här ska du kontrollera](https://panpull.com/sv/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Mer på PanPulls blogg: [Delningslänk från Baidu fungerar inte? Det här ska du kontrollera](https://panpull.com/sv/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Länkar med pan.baidu.com/s/ och /share/init: varför Baidu ber dig logga in](https://panpull.com/sv/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -34,7 +34,7 @@
 
 Ο κωδικός ανοίγει μόνο τη σελίδα κοινής χρήσης. Για τη λήψη χρειάζεστε και πάλι σύνδεση στη Baidu ή μια υπηρεσία που κατεβάζει τα αρχεία για εσάς. Το PanPull δεν μπορεί να ανοίξει προστατευμένο σύνδεσμο χωρίς τον κωδικό του, ούτε να επαναφέρει σύνδεσμο που διέγραψε ο κάτοχος.
 
-Περισσότερα στο blog του PanPull: [Κωδικός κοινής χρήσης Baidu: πού θα τον βρείτε και γιατί απορρίπτεται](https://panpull.com/el/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Περισσότερα στο blog του PanPull: [Κωδικός κοινής χρήσης Baidu: πού θα τον βρείτε και γιατί απορρίπτεται](https://panpull.com/el/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Τι είναι το ?pwd= σε έναν σύνδεσμο pan.baidu.com; Οι κωδικοί πρόσβασης Baidu](https://panpull.com/el/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

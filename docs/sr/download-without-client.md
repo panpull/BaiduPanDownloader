@@ -44,7 +44,7 @@ Baidu сајт даје само мале појединачне датотек�
 
 Оставите на диску око двоструко више слободног простора од величине архиве: једном за ZIP, једном за садржај.
 
-Више на PanPull блогу: [Преузимање са Baidu Pan без клијента: Mac, Linux и пословни рачунари](https://panpull.com/sr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Преузимање са Baidu Pan без клијента: Mac, Linux и пословни рачунари](https://panpull.com/sr/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Како отворити Baidu везу на Mac, Linux, iPhone или iPad уређају без апликације](https://panpull.com/sr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

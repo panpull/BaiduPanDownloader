@@ -26,6 +26,14 @@
 | [Τιμές και δωρεάν λήψεις](pricing-and-free-downloads.md) | Πόσο κοστίζει, με παραδείγματα |
 | [Συχνές ερωτήσεις](faq.md) | Σύντομες απαντήσεις σε συνηθισμένες ερωτήσεις |
 
+## Άρθρα για το Baidu Pan και τις λήψεις αρχείων
+
+- [Πώς να κατεβάσετε από σύνδεσμο pan.baidu.com στην Ευρώπη (ΕΕ & ΗΒ)](https://panpull.com/el/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Η φόρμα εγγραφής της Baidu δεν δέχεται κωδικούς τηλεφώνου χωρών της ΕΕ. Γιατί το pan.baidu.com μπλοκάρει τους Ευρωπαίους επισκέπτες και πώς να κατεβάσετε στον browser σας.
+- [Τι είναι το ?pwd= σε έναν σύνδεσμο pan.baidu.com; Οι κωδικοί πρόσβασης Baidu](https://panpull.com/el/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Πώς λειτουργεί ο κωδικός πρόσβασης 4 χαρακτήρων σε έναν σύνδεσμο pan.baidu.com, τι σημαίνει το ?pwd= στο τέλος του URL και πώς να διορθώσετε σφάλματα κωδικού.
+- [Λήψη μεγάλων αρχείων και φακέλων από σύνδεσμο Baidu Pan στον browser σας](https://panpull.com/el/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Γιατί το pan.baidu.com επιβάλλει την εφαρμογή υπολογιστή για μεγάλα αρχεία και φακέλους, πώς λειτουργεί η παράδοση μεμονωμένου αρχείου ή ZIP και πώς τα ανώτατα όρια τιμής συγκρατούν το κόστος.
+- [Πώς να ανοίξετε σύνδεσμο Baidu σε Mac, Linux, iPhone ή iPad χωρίς την εφαρμογή](https://panpull.com/el/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Παραλείψτε τις κινεζικές εφαρμογές της Baidu για υπολογιστή και κινητό. Ελέγξτε έναν σύνδεσμο pan.baidu.com και κατεβάστε αρχεία σε Safari, Chrome ή Firefox σε macOS, Linux και iOS.
+- [Σύνδεσμοι pan.baidu.com/s/ και /share/init: γιατί η Baidu ζητά σύνδεση](https://panpull.com/el/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Τι σημαίνουν τα pan.baidu.com/s/1... και pan.baidu.com/share/init?surl=..., πώς να ξεχωρίσετε έναν έγκυρο σύνδεσμο από έναν ληγμένο και πώς να κατεβάσετε χωρίς σύνδεση.
+
 ## Προσοχή
 
 Χρησιμοποιήστε αυτούς τους οδηγούς για δικά σας αρχεία και για αρχεία που ο κάτοχός τους συμφώνησε να τα έχετε. Μη δίνετε σε κανέναν τον κωδικό πρόσβασης και τα cookies της Baidu: κανένας ιστότοπος και κανένα πρόγραμμα δεν τα χρειάζεται.

@@ -34,7 +34,7 @@ Baidu не створить обліковий запис без мобільн�
 | --- | --- |
 | Вам потрібні файли з одного посилання, один раз | Обійдіться без облікового запису. Скористайтеся кроками з інструкції [Як завантажити без облікового запису Baidu](download-without-account.md) |
 | Коду вашої країни немає | Обійдіться без облікового запису |
-| Ви користуватиметеся Baidu Pan регулярно, і ваш код є в списку | Зареєструйтеся. У блозі PanPull китайську форму перекладено поле за полем: [Реєстрація в Baidu Netdisk за межами Китаю: які номери підходять](https://panpull.com/uk/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Ви користуватиметеся Baidu Pan регулярно, і ваш код є в списку | Зареєструйтеся. У блозі PanPull китайську форму перекладено поле за полем: [Реєстрація в Baidu Netdisk за межами Китаю: які номери підходять](https://panpull.com/uk/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Як завантажити файли за посиланням pan.baidu.com у Європі (ЄС і Велика Британія)](https://panpull.com/uk/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Без облікового запису
 

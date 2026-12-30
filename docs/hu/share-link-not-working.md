@@ -32,7 +32,7 @@ Próbálja ki a linket a [PanPull linkellenőrzőjében](https://panpull.com/hu?
 
 Egyetlen szolgáltatás sem tudja visszahozni a törölt, visszavont vagy letiltott megosztást. Ha egy megosztás a PanPullon nem sikerül, de a tulajdonosnál gond nélkül megnyílik, próbálja újra kicsit később: lehet, hogy átmeneti a hiba.
 
-Bővebben a PanPull blogján: [Nem működik a Baidu-megosztási link? Ezt ellenőrizze](https://panpull.com/hu/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Bővebben a PanPull blogján: [Nem működik a Baidu-megosztási link? Ezt ellenőrizze](https://panpull.com/hu/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ és /share/init linkek: miért kér bejelentkezést a Baidu](https://panpull.com/hu/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

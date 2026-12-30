@@ -32,7 +32,7 @@
 
 لا توجد خدمة تستطيع استعادة مشاركة حُذفت أو أُلغيت أو حُظرت. وإذا فشلت المشاركة على PanPull لكنها تُفتح بشكل طبيعي عند صاحبها، فحاول مجددًا بعد قليل: فقد يكون السبب مؤقتًا.
 
-المزيد في مدونة PanPull: [رابط مشاركة Baidu لا يعمل: ما الذي تتحقق منه](https://panpull.com/ar/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+المزيد في مدونة PanPull: [رابط مشاركة Baidu لا يعمل: ما الذي تتحقق منه](https://panpull.com/ar/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [روابط pan.baidu.com/s/ و/share/init: لماذا يطلب منك Baidu تسجيل الدخول](https://panpull.com/ar/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

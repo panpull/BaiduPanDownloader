@@ -34,7 +34,7 @@
 | --- | --- |
 | צריך את הקבצים מקישור אחד, פעם אחת | ותרו על החשבון. עקבו אחרי השלבים ב[איך מורידים בלי חשבון Baidu](download-without-account.md) |
 | הקידומת שלכם חסרה | ותרו על החשבון |
-| תשתמשו ב־Baidu Pan באופן קבוע והקידומת שלכם מופיעה | הירשמו. הבלוג של PanPull מתרגם את הטופס הסיני שדה אחר שדה: [הרשמה ל־Baidu Netdisk מחוץ לסין: אילו מספרי טלפון עובדים](https://panpull.com/he/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| תשתמשו ב־Baidu Pan באופן קבוע והקידומת שלכם מופיעה | הירשמו. הבלוג של PanPull מתרגם את הטופס הסיני שדה אחר שדה: [הרשמה ל־Baidu Netdisk מחוץ לסין: אילו מספרי טלפון עובדים](https://panpull.com/he/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [איך להוריד מקישור pan.baidu.com באירופה (האיחוד האירופי ובריטניה)](https://panpull.com/he/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## לוותר על החשבון
 

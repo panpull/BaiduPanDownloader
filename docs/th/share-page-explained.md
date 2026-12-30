@@ -45,7 +45,7 @@
 
 คุณไม่ต้องยุ่งกับหน้าภาษาจีนเลยก็ได้ คัดลอกลิงก์ไปวางใน [PanPull](https://panpull.com/th?utm_source=github&utm_medium=tutorial#link-checker) ซึ่งจะบอกคุณเป็นภาษาของคุณว่าลิงก์แชร์มีกี่ไฟล์ ขนาดรวมเท่าไร และค่าดาวน์โหลดเท่าไร จากนั้นคุณก็ดาวน์โหลดในเบราว์เซอร์ได้เลย
 
-รายละเอียดเพิ่มเติมในบล็อก PanPull: [ใช้ Baidu Netdisk แบบไม่รู้ภาษาจีน: วิธีใช้หน้าแชร์ไฟล์](https://panpull.com/th/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial)
+รายละเอียดเพิ่มเติมในบล็อก PanPull: [ใช้ Baidu Netdisk แบบไม่รู้ภาษาจีน: วิธีใช้หน้าแชร์ไฟล์](https://panpull.com/th/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [ลิงก์ pan.baidu.com/s/ และ /share/init ต่างกันอย่างไร: ทำไม Baidu จึงให้เข้าสู่ระบบ](https://panpull.com/th/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)
 
 ---
 

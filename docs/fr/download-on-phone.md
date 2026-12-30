@@ -34,7 +34,7 @@ Un ZIP s’ouvre d’une simple pression dans l’app Fichiers (iPhone) ou dans 
 - **Le téléchargement s’interrompt.** Vérifiez l’espace disponible et le réseau, puis touchez à nouveau le lien de votre e-mail. Il reste valable 24 heures pour une commande payante et 1 heure pour une commande gratuite.
 - **Le fichier est trop gros pour le téléphone.** Ouvrez le même e-mail sur un ordinateur. Le lien n’est pas lié à un appareil.
 
-Pour aller plus loin, sur le blog PanPull : [Télécharger un partage Baidu sur votre téléphone](https://panpull.com/fr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Pour aller plus loin, sur le blog PanPull : [Télécharger un partage Baidu sur votre téléphone](https://panpull.com/fr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Comment ouvrir un lien Baidu sur Mac, Linux, iPhone ou iPad sans l'application](https://panpull.com/fr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

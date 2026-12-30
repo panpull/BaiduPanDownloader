@@ -34,7 +34,7 @@ Gissa inte koder på måfå. Be ägaren skicka länken och koden igen.
 
 En kod öppnar bara delningssidan. För att ladda ner krävs fortfarande en inloggning hos Baidu, eller en tjänst som laddar ner delningen åt dig. PanPull kan inte öppna en skyddad delning utan dess kod, och kan inte få tillbaka en delning som ägaren har tagit bort.
 
-Mer på PanPulls blogg: [Åtkomstkod för Baidu: var du hittar den och varför den inte fungerar](https://panpull.com/sv/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Mer på PanPulls blogg: [Åtkomstkod för Baidu: var du hittar den och varför den inte fungerar](https://panpull.com/sv/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Vad är ?pwd= i en pan.baidu.com-länk? Lösenord för Baidu-länkar förklarade](https://panpull.com/sv/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

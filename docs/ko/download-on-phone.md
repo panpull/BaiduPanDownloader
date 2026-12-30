@@ -34,7 +34,7 @@ ZIP 파일은 파일 앱(iPhone)이나 파일 관리자(Android)에서 누르면
 - **다운로드가 중간에 끊긴다.** 저장 공간과 신호 상태를 확인한 뒤 이메일의 링크를 다시 누르세요. 링크는 유료 주문이면 24시간, 무료 주문이면 1시간 동안 유효합니다.
 - **파일이 휴대폰에 담기에는 너무 크다.** 같은 이메일을 컴퓨터에서 여세요. 링크는 특정 기기에 묶여 있지 않습니다.
 
-PanPull 블로그에서 더 보기: [휴대폰으로 바이두 넷디스크 공유 파일 다운로드하는 방법](https://panpull.com/ko/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 보기: [휴대폰으로 바이두 넷디스크 공유 파일 다운로드하는 방법](https://panpull.com/ko/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Mac, Linux, iPhone, iPad에서 앱 설치 없이 바이두 링크 여는 방법](https://panpull.com/ko/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

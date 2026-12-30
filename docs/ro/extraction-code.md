@@ -34,7 +34,7 @@ Nu încerca coduri la întâmplare. Roagă proprietarul să-ți trimită din nou
 
 Un cod deschide doar pagina de partajare. Pentru descărcare ai nevoie în continuare de un cont Baidu sau de un serviciu care descarcă partajarea pentru tine. PanPull nu poate deschide o partajare protejată fără codul ei și nu poate readuce o partajare ștearsă de proprietar.
 
-Mai multe pe blogul PanPull: [Codul de acces Baidu: unde îl găsești și de ce nu funcționează](https://panpull.com/ro/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Mai multe pe blogul PanPull: [Codul de acces Baidu: unde îl găsești și de ce nu funcționează](https://panpull.com/ro/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Ce înseamnă ?pwd= într-un link pan.baidu.com? Explicația parolelor pentru linkuri Baidu](https://panpull.com/ro/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

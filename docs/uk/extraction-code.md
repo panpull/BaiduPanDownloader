@@ -34,7 +34,7 @@
 
 Код лише відкриває сторінку з файлами. Для завантаження все одно потрібен вхід у Baidu або сервіс, який завантажить файли за вас. PanPull не відкриє захищене посилання без коду й не поверне посилання, яке власник видалив.
 
-Більше в блозі PanPull: [Код доступу Baidu: де його знайти і чому він не підходить](https://panpull.com/uk/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Більше в блозі PanPull: [Код доступу Baidu: де його знайти і чому він не підходить](https://panpull.com/uk/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Що означає ?pwd= у посиланні pan.baidu.com? Пояснення паролів до посилань Baidu](https://panpull.com/uk/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

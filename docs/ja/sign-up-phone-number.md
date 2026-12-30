@@ -36,7 +36,7 @@
 | --- | --- |
 | 1 つのリンクのファイルが、1 回だけ必要 | アカウントは作らない。[百度アカウントなしでダウンロードする方法](download-without-account.md)の手順を使う |
 | 国番号が一覧にない | アカウントは作らない |
-| 百度網盤を日常的に使う予定で、国番号も一覧にある | 登録する。PanPull ブログで中国語の登録フォームを 1 項目ずつ訳しています：[百度網盤を中国国外で登録する方法：使える電話番号は？](https://panpull.com/ja/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| 百度網盤を日常的に使う予定で、国番号も一覧にある | 登録する。PanPull ブログで中国語の登録フォームを 1 項目ずつ訳しています：[百度網盤を中国国外で登録する方法：使える電話番号は？](https://panpull.com/ja/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [ヨーロッパ（EU・英国）で pan.baidu.com の百度リンクからダウンロードする方法](https://panpull.com/ja/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## アカウントなしで済ませる
 

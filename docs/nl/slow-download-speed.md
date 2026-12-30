@@ -39,7 +39,7 @@ Buiten China kun je in de kolom voor gratis accounts slechtere tijden verwachten
 
 De prijzen worden uitgelegd in [Prijzen en gratis downloads](pricing-and-free-downloads.md).
 
-Achtergrond op de PanPull-blog: [Waarom is Baidu Pan zo traag? Wat echt invloed heeft op de snelheid](https://panpull.com/nl/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Achtergrond op de PanPull-blog: [Waarom is Baidu Pan zo traag? Wat echt invloed heeft op de snelheid](https://panpull.com/nl/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Grote bestanden en mappen van een Baidu Pan-link downloaden in je browser](https://panpull.com/nl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

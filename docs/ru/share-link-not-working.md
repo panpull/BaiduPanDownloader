@@ -32,7 +32,7 @@
 
 Ни один сервис не вернёт ссылку, которую удалили, отменили или заблокировали. Если на PanPull ссылка не проходит, а у владельца открывается нормально, попробуйте ещё раз чуть позже: причина может быть временной.
 
-Подробнее в блоге PanPull: [Ссылка Baidu не работает: что проверить](https://panpull.com/ru/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Подробнее в блоге PanPull: [Ссылка Baidu не работает: что проверить](https://panpull.com/ru/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Ссылки pan.baidu.com/s/ и /share/init: почему Baidu требует войти в аккаунт](https://panpull.com/ru/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

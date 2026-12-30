@@ -32,7 +32,7 @@ Testează linkul în [verificatorul de linkuri PanPull](https://panpull.com/ro?u
 
 Niciun serviciu nu poate readuce o partajare ștearsă, anulată sau blocată. Dacă o partajare eșuează pe PanPull, dar la proprietar se deschide fără probleme, încearcă din nou puțin mai târziu: cauza poate fi temporară.
 
-Mai multe pe blogul PanPull: [Linkul de partajare Baidu nu funcționează: ce să verifici](https://panpull.com/ro/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Mai multe pe blogul PanPull: [Linkul de partajare Baidu nu funcționează: ce să verifici](https://panpull.com/ro/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Linkurile pan.baidu.com/s/ și /share/init: de ce îți cere Baidu să te autentifici](https://panpull.com/ro/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

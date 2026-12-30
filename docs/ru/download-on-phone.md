@@ -34,7 +34,7 @@ ZIP открывается одним нажатием в приложении �
 - **Скачивание обрывается.** Проверьте свободное место и сигнал, затем ещё раз нажмите ссылку в письме. Она действует 24 часа для платного заказа и 1 час для бесплатного.
 - **Файл слишком велик для телефона.** Откройте то же письмо на компьютере. Ссылка не привязана к одному устройству.
 
-Подробнее в блоге PanPull: [Как скачать файлы Baidu по ссылке на телефон](https://panpull.com/ru/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Подробнее в блоге PanPull: [Как скачать файлы Baidu по ссылке на телефон](https://panpull.com/ru/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Как открыть ссылку Baidu на Mac, Linux, iPhone или iPad без приложения](https://panpull.com/ru/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

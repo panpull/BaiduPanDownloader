@@ -34,7 +34,7 @@
 - **ดาวน์โหลดขาดกลางทาง** ตรวจสอบพื้นที่ว่างและสัญญาณ แล้วแตะลิงก์ในอีเมลอีกครั้ง ลิงก์ใช้ได้ 24 ชั่วโมงสำหรับคำสั่งซื้อแบบชำระเงิน และ 1 ชั่วโมงสำหรับคำสั่งซื้อฟรี
 - **ไฟล์ใหญ่เกินกว่าที่มือถือจะรับไหว** เปิดอีเมลฉบับเดียวกันบนคอมพิวเตอร์ ลิงก์ไม่ได้ผูกกับอุปกรณ์เครื่องใดเครื่องหนึ่ง
 
-อ่านเพิ่มเติมในบล็อก PanPull: [วิธีดาวน์โหลดไฟล์ Baidu บนมือถือ](https://panpull.com/th/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial)
+อ่านเพิ่มเติมในบล็อก PanPull: [วิธีดาวน์โหลดไฟล์ Baidu บนมือถือ](https://panpull.com/th/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [วิธีเปิดลิงก์ Baidu บน Mac, Linux, iPhone หรือ iPad โดยไม่ต้องลงแอป](https://panpull.com/th/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

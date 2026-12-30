@@ -36,7 +36,7 @@ Nog twee dingen om te weten voordat je het probeert:
 | --- | --- |
 | Je hebt de bestanden uit één link nodig, één keer | Sla het account over. Volg de stappen in [Downloaden zonder Baidu-account](download-without-account.md) |
 | Je landcode ontbreekt | Sla het account over |
-| Je gaat Baidu Pan regelmatig gebruiken en je code wordt aangeboden | Registreer je. De PanPull-blog vertaalt het Chinese formulier veld voor veld: [Baidu Netdisk-account buiten China: welke telefoonnummers werken](https://panpull.com/nl/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Je gaat Baidu Pan regelmatig gebruiken en je code wordt aangeboden | Registreer je. De PanPull-blog vertaalt het Chinese formulier veld voor veld: [Baidu Netdisk-account buiten China: welke telefoonnummers werken](https://panpull.com/nl/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Bestanden downloaden via een pan.baidu.com-link in Europa (EU & VK)](https://panpull.com/nl/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Het account overslaan
 

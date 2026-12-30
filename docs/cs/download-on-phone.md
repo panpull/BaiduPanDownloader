@@ -34,7 +34,7 @@ ZIP otevřete klepnutím v aplikaci Soubory (iPhone) nebo ve správci souborů (
 - **Stahování se přeruší.** Zkontrolujte volné místo a signál a pak znovu klepněte na odkaz v e-mailu. Platí 24 hodin u placené objednávky a 1 hodinu u bezplatné.
 - **Soubor je na telefon příliš velký.** Otevřete stejný e-mail na počítači. Odkaz není vázaný na jedno zařízení.
 
-Více na blogu PanPull: [Jak stáhnout sdílené soubory z Baidu do mobilu](https://panpull.com/cs/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Více na blogu PanPull: [Jak stáhnout sdílené soubory z Baidu do mobilu](https://panpull.com/cs/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Jak otevřít odkaz Baidu na Macu, Linuxu, iPhonu nebo iPadu bez aplikace](https://panpull.com/cs/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

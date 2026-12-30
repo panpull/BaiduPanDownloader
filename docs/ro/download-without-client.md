@@ -44,7 +44,7 @@ O partajare cu un singur fișier îți dă acel fișier. O partajare cu mai mult
 
 Păstrează liber pe disc cam dublul dimensiunii arhivei: o dată pentru ZIP, o dată pentru conținutul ei.
 
-Mai multe pe blogul PanPull: [Descarcă de pe Baidu Pan fără client: Mac, Linux și PC-ul de la birou](https://panpull.com/ro/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Mai multe pe blogul PanPull: [Descarcă de pe Baidu Pan fără client: Mac, Linux și PC-ul de la birou](https://panpull.com/ro/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cum deschizi un link Baidu pe Mac, Linux, iPhone sau iPad fără aplicație](https://panpull.com/ro/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

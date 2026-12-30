@@ -26,6 +26,14 @@
 | [कीमतें और मुफ़्त डाउनलोड](pricing-and-free-downloads.md) | कितना खर्च आता है, उदाहरणों के साथ |
 | [अक्सर पूछे जाने वाले सवाल](faq.md) | आम सवालों के छोटे जवाब |
 
+## Baidu Pan डाउनलोड से जुड़े लेख
+
+- [यूरोप (EU और UK) में pan.baidu.com लिंक से डाउनलोड कैसे करें](https://panpull.com/hi/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Baidu का साइन-अप फ़ॉर्म किसी भी EU देश का फ़ोन कोड स्वीकार नहीं करता। जानें कि pan.baidu.com यूरोपीय यूज़र्स को क्यों रोकता है और ब्राउज़र में Baidu लिंक से कैसे डाउनलोड करें।
+- [pan.baidu.com लिंक में ?pwd= क्या होता है? Baidu लिंक पासवर्ड की पूरी जानकारी](https://panpull.com/hi/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — pan.baidu.com लिंक पर 4 अक्षरों का पासवर्ड कैसे काम करता है, URL के अंत में ?pwd= का क्या अर्थ है, और पासवर्ड से जुड़ी त्रुटियों को कैसे ठीक करें।
+- [अपने ब्राउज़र में Baidu Pan लिंक से बड़ी फ़ाइलें और फ़ोल्डर डाउनलोड करें](https://panpull.com/hi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — जानें कि pan.baidu.com बड़ी फ़ाइलों और फ़ोल्डरों के लिए डेस्कटॉप क्लाइंट क्यों अनिवार्य करता है, एकल फ़ाइल बनाम ZIP डिलीवरी कैसे काम करती है, और बड़े ऑर्डर पर कीमत सीमा कैसे लागू होती है।
+- [बिना ऐप के Mac, Linux, iPhone या iPad पर Baidu लिंक कैसे खोलें](https://panpull.com/hi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Baidu के चीनी डेस्कटॉप और मोबाइल ऐप छोड़ें। macOS, Linux और iOS पर Safari, Chrome या Firefox में pan.baidu.com लिंक जाँचें और फ़ाइलें डाउनलोड करें।
+- [pan.baidu.com/s/ और /share/init लिंक: Baidu आपसे लॉग इन करने को क्यों कहता है](https://panpull.com/hi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — pan.baidu.com/s/1... और pan.baidu.com/share/init?surl=... का क्या अर्थ है, चालू और समाप्त हो चुके लिंक की पहचान कैसे करें, और बिना लॉग इन किए कैसे डाउनलोड करें।
+
 ## ध्यान दें
 
 इन गाइड का इस्तेमाल अपनी फ़ाइलों के लिए करें, और उन फ़ाइलों के लिए जिन्हें लेने की अनुमति उनके मालिक ने दी है। अपना Baidu पासवर्ड और कुकीज़ अपने पास रखें: किसी वेबसाइट या प्रोग्राम को इनकी ज़रूरत नहीं होती।

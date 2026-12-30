@@ -34,7 +34,7 @@
 
 รหัสใช้เปิดได้แค่หน้าแชร์ การดาวน์โหลดยังต้องเข้าสู่ระบบ Baidu หรือใช้บริการที่ดาวน์โหลดลิงก์แชร์ให้คุณ PanPull เปิดลิงก์แชร์ที่ล็อกไว้โดยไม่มีรหัสไม่ได้ และกู้คืนลิงก์แชร์ที่เจ้าของลบไปแล้วไม่ได้
 
-อ่านเพิ่มเติมในบล็อก PanPull: [รหัสเข้าถึงลิงก์ Baidu: หาได้ที่ไหน และทำไมกรอกแล้วไม่ผ่าน](https://panpull.com/th/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial)
+อ่านเพิ่มเติมในบล็อก PanPull: [รหัสเข้าถึงลิงก์ Baidu: หาได้ที่ไหน และทำไมกรอกแล้วไม่ผ่าน](https://panpull.com/th/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [?pwd= ในลิงก์ pan.baidu.com คืออะไร? อธิบายรหัสผ่านลิงก์ Baidu](https://panpull.com/th/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial)
 
 ---
 

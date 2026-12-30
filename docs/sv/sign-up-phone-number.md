@@ -36,7 +36,7 @@ Två saker till att känna till innan du försöker:
 | --- | --- |
 | Du behöver filerna från en enda länk, en gång | Hoppa över kontot. Följ stegen i [Ladda ner utan Baidu-konto](download-without-account.md) |
 | Ditt landsnummer saknas | Hoppa över kontot |
-| Du kommer att använda Baidu Pan regelbundet och ditt nummer finns med | Registrera dig. PanPulls blogg översätter det kinesiska formuläret fält för fält: [Skapa Baidu Netdisk-konto utanför Kina: vilka telefonnummer fungerar](https://panpull.com/sv/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Du kommer att använda Baidu Pan regelbundet och ditt nummer finns med | Registrera dig. PanPulls blogg översätter det kinesiska formuläret fält för fält: [Skapa Baidu Netdisk-konto utanför Kina: vilka telefonnummer fungerar](https://panpull.com/sv/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Så laddar du ner från en pan.baidu.com-länk i Europa (EU och Storbritannien)](https://panpull.com/sv/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Hoppa över kontot
 

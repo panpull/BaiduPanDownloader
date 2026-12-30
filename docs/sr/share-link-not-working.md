@@ -32,7 +32,7 @@
 
 Ниједна услуга не може да врати дељење које је обрисано, отказано или блокирано. Ако дељење на PanPull не успева, а власнику се нормално отвара, покушајте поново мало касније: узрок може бити привремен.
 
-Више на PanPull блогу: [Baidu дељена веза не ради: шта да проверите](https://panpull.com/sr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Baidu дељена веза не ради: шта да проверите](https://panpull.com/sr/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ и /share/init везе: зашто Baidu тражи да се пријавите](https://panpull.com/sr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

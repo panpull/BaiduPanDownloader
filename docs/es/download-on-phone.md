@@ -34,7 +34,7 @@ Un ZIP se abre con un toque en la app Archivos (iPhone) o en el gestor de archiv
 - **La descarga se corta.** Revisa el espacio y la cobertura, y vuelve a tocar el enlace del correo. Sigue siendo válido 24 horas en un pedido de pago y 1 hora en uno gratuito.
 - **El archivo es demasiado grande para el móvil.** Abre el mismo correo en un ordenador. El enlace no está ligado a un solo dispositivo.
 
-Más en el blog de PanPull: [Cómo descargar un enlace de Baidu en el móvil](https://panpull.com/es/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Más en el blog de PanPull: [Cómo descargar un enlace de Baidu en el móvil](https://panpull.com/es/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Cómo abrir un enlace de Baidu en Mac, Linux, iPhone o iPad sin la aplicación](https://panpull.com/es/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

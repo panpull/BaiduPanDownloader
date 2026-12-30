@@ -34,7 +34,7 @@ Dua perkara lagi yang perlu diketahui sebelum mencuba:
 | --- | --- |
 | Anda perlukan fail daripada satu pautan, sekali sahaja | Langkau akaun. Ikut langkah dalam [Cara muat turun tanpa akaun Baidu](download-without-account.md) |
 | Kod negara anda tiada | Langkau akaun |
-| Anda akan kerap menggunakan Baidu Pan dan kod anda ditawarkan | Daftar. Blog PanPull menterjemah borang berbahasa Cina itu ruang demi ruang: [Daftar Baidu Netdisk di luar China: nombor telefon yang boleh digunakan](https://panpull.com/ms/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Anda akan kerap menggunakan Baidu Pan dan kod anda ditawarkan | Daftar. Blog PanPull menterjemah borang berbahasa Cina itu ruang demi ruang: [Daftar Baidu Netdisk di luar China: nombor telefon yang boleh digunakan](https://panpull.com/ms/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Cara memuat turun daripada pautan pan.baidu.com di Eropah (EU & UK)](https://panpull.com/ms/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Melangkau akaun
 

@@ -32,7 +32,7 @@
 
 कोई भी सेवा हटाया गया, रद्द किया गया या ब्लॉक किया गया शेयर वापस नहीं ला सकती। अगर शेयर PanPull पर विफल होता है लेकिन मालिक के लिए ठीक खुलता है, तो थोड़ी देर बाद फिर कोशिश करें: कारण अस्थायी हो सकता है।
 
-PanPull ब्लॉग पर और जानकारी: [Baidu शेयर लिंक काम नहीं कर रहा: क्या जाँचें](https://panpull.com/hi/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [Baidu शेयर लिंक काम नहीं कर रहा: क्या जाँचें](https://panpull.com/hi/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ और /share/init लिंक: Baidu आपसे लॉग इन करने को क्यों कहता है](https://panpull.com/hi/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial)।
 
 ---
 

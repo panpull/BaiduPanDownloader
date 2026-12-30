@@ -39,7 +39,7 @@ Utanför Kina blir kolumnen för gratiskonto troligen ännu sämre: trafiken må
 
 Priserna förklaras i [Priser och gratis nedladdningar](pricing-and-free-downloads.md).
 
-Bakgrund på PanPulls blogg: [Varför är Baidu Pan så långsamt?](https://panpull.com/sv/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Bakgrund på PanPulls blogg: [Varför är Baidu Pan så långsamt?](https://panpull.com/sv/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Ladda ner stora filer och mappar från en Baidu Pan-länk i webbläsaren](https://panpull.com/sv/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

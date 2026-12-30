@@ -26,6 +26,14 @@ Ghidurile folosesc [PanPull](https://panpull.com/ro?utm_source=github&utm_medium
 | [Prețuri și descărcări gratuite](pricing-and-free-downloads.md) | Cât costă, cu exemple |
 | [Întrebări frecvente](faq.md) | Răspunsuri scurte la întrebările obișnuite |
 
+## Articole despre Baidu Pan și descărcarea fișierelor
+
+- [Cum descarci dintr-un link pan.baidu.com în Europa (UE și Regatul Unit)](https://panpull.com/ro/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Formularul de înregistrare Baidu nu acceptă prefixe telefonice din UE. De ce blochează pan.baidu.com vizitatorii europeni și cum descarci dintr-un link Baidu în browser.
+- [Ce înseamnă ?pwd= într-un link pan.baidu.com? Explicația parolelor pentru linkuri Baidu](https://panpull.com/ro/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Cum funcționează parola de 4 caractere a unui link pan.baidu.com, ce înseamnă ?pwd= la finalul adresei URL și cum rezolvi erorile de parolă.
+- [Descarcă fișiere mari și dosare dintr-un link Baidu Pan direct în browser](https://panpull.com/ro/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — De ce impune pan.baidu.com aplicația desktop pentru fișiere mari și dosare, cum funcționează livrarea ca fișier unic sau ZIP și cum limitează plafoanele costul.
+- [Cum deschizi un link Baidu pe Mac, Linux, iPhone sau iPad fără aplicație](https://panpull.com/ro/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Evită aplicațiile Baidu în chineză pentru desktop și mobil. Verifică un link pan.baidu.com și descarcă fișierele în Safari, Chrome sau Firefox pe macOS, Linux și iOS.
+- [Linkurile pan.baidu.com/s/ și /share/init: de ce îți cere Baidu să te autentifici](https://panpull.com/ro/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Ce înseamnă pan.baidu.com/s/1... și pan.baidu.com/share/init?surl=..., cum deosebești un link valid de unul expirat și cum descarci fără autentificare.
+
 ## De reținut
 
 Folosește aceste ghiduri pentru fișierele tale și pentru fișiere pe care proprietarul a fost de acord să le primești. Nu da nimănui parola Baidu și cookie-urile: niciun site și niciun program nu are nevoie de ele.

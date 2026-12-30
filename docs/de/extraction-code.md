@@ -34,7 +34,7 @@ Probieren Sie keine Codes auf gut Glück aus. Bitten Sie den Eigentümer, Link u
 
 Ein Code öffnet nur die Freigabeseite. Zum Herunterladen brauchen Sie trotzdem eine Baidu-Anmeldung oder einen Dienst, der die Freigabe für Sie herunterlädt. PanPull kann eine geschützte Freigabe ohne ihren Code nicht öffnen und auch keine Freigabe zurückholen, die der Eigentümer gelöscht hat.
 
-Mehr im PanPull-Blog: [Baidu-Zugangscode: wo Sie ihn finden und warum er nicht funktioniert](https://panpull.com/de/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Mehr im PanPull-Blog: [Baidu-Zugangscode: wo Sie ihn finden und warum er nicht funktioniert](https://panpull.com/de/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Was bedeutet ?pwd= in einem pan.baidu.com-Link? Baidu-Link-Passwörter erklärt](https://panpull.com/de/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

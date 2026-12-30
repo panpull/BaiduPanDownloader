@@ -34,7 +34,7 @@ Denemeden önce bilmeniz gereken iki şey daha:
 | --- | --- |
 | Tek bir bağlantıdaki dosyalara bir kez ihtiyacınız var | Hesabı atlayın. [Baidu hesabı olmadan nasıl indirilir](download-without-account.md) rehberindeki adımları izleyin |
 | Ülke kodunuz listede yok | Hesabı atlayın |
-| Baidu Pan’ı düzenli kullanacaksınız ve kodunuz listede | Kaydolun. PanPull blogu Çince formu alan alan çeviriyor: [Çin dışından Baidu Netdisk’e kayıt: hangi telefon numaraları çalışır](https://panpull.com/tr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Baidu Pan’ı düzenli kullanacaksınız ve kodunuz listede | Kaydolun. PanPull blogu Çince formu alan alan çeviriyor: [Çin dışından Baidu Netdisk’e kayıt: hangi telefon numaraları çalışır](https://panpull.com/tr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Avrupa’da (AB ve Birleşik Krallık) pan.baidu.com bağlantısından dosya indirme](https://panpull.com/tr/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Hesabı atlamak
 

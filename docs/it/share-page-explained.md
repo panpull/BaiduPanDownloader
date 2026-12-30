@@ -45,7 +45,7 @@ Quindi la pagina ti lascia guardare, ma non prendere. Per registrarti dall’est
 
 Puoi lasciar perdere la pagina cinese. Copia il link in [PanPull](https://panpull.com/it?utm_source=github&utm_medium=tutorial#link-checker): ti mostra nella tua lingua quanti file contiene la condivisione, quanto pesano in totale e quanto costa il download. Poi scarichi nel browser.
 
-Più dettagli sul blog di PanPull: [Baidu Netdisk in italiano o in inglese? Come usare la pagina di condivisione](https://panpull.com/it/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Più dettagli sul blog di PanPull: [Baidu Netdisk in italiano o in inglese? Come usare la pagina di condivisione](https://panpull.com/it/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Link pan.baidu.com/s/ e /share/init: perché Baidu ti chiede di accedere](https://panpull.com/it/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -34,7 +34,7 @@ ZIP dosyası Dosyalar uygulamasında (iPhone) veya dosya yöneticisinde (Android
 - **İndirme yarıda kesiliyor.** Depolama alanını ve sinyali kontrol edin, sonra e-postadaki bağlantıya bir kez daha dokunun. Bağlantı ücretli siparişte 24 saat, ücretsiz siparişte 1 saat geçerlidir.
 - **Dosya telefon için fazla büyük.** Aynı e-postayı bir bilgisayarda açın. Bağlantı tek bir cihaza bağlı değildir.
 
-PanPull blogunda daha fazlası: [Telefonda Baidu paylaşımı nasıl indirilir](https://panpull.com/tr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+PanPull blogunda daha fazlası: [Telefonda Baidu paylaşımı nasıl indirilir](https://panpull.com/tr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Mac, Linux, iPhone veya iPad’de uygulama olmadan Baidu bağlantısı açma](https://panpull.com/tr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

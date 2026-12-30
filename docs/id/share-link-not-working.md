@@ -32,7 +32,7 @@ Uji tautannya di [pemeriksa tautan PanPull](https://panpull.com/id?utm_source=gi
 
 Tidak ada layanan yang bisa memulihkan file berbagi yang sudah dihapus, dibatalkan, atau diblokir. Jika file berbagi gagal di PanPull tetapi terbuka normal bagi pemiliknya, coba lagi beberapa saat kemudian: penyebabnya mungkin hanya sementara.
 
-Selengkapnya di blog PanPull: [Link berbagi Baidu tidak bisa dibuka: apa yang perlu dicek](https://panpull.com/id/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Selengkapnya di blog PanPull: [Link berbagi Baidu tidak bisa dibuka: apa yang perlu dicek](https://panpull.com/id/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Tautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta Anda masuk](https://panpull.com/id/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

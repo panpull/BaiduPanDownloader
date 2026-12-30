@@ -34,7 +34,7 @@ Tệp ZIP mở được chỉ bằng một lần chạm trong ứng dụng Tệp
 - **Quá trình tải bị ngắt giữa chừng.** Kiểm tra dung lượng trống và sóng, rồi chạm lại vào liên kết trong email. Liên kết còn hiệu lực trong 24 giờ với đơn trả phí và 1 giờ với đơn miễn phí.
 - **Tệp quá lớn so với điện thoại.** Mở cùng email đó trên máy tính. Liên kết không gắn với một thiết bị cụ thể.
 
-Đọc thêm trên blog PanPull: [Cách tải file Baidu trên điện thoại](https://panpull.com/vi/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Đọc thêm trên blog PanPull: [Cách tải file Baidu trên điện thoại](https://panpull.com/vi/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Cách mở liên kết Baidu trên Mac, Linux, iPhone hoặc iPad không cần cài ứng dụng](https://panpull.com/vi/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

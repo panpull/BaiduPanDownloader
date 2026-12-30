@@ -49,7 +49,7 @@ Futtassa le a megosztási linket a [linkellenőrzőn](https://panpull.com/hu?utm
 - Rendelésenként egyszer fizet. Előfizetés nincs.
 - Ha egy fizetős rendelést nem tudunk teljesíteni, visszakapja a pénzét. Lásd a [visszatérítési szabályzatot](https://panpull.com/hu/refund?utm_source=github&utm_medium=tutorial).
 
-Bővebben a PanPull blogján: [Baidu-letöltés árai: így számoljuk ki az árajánlatot](https://panpull.com/hu/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Bővebben a PanPull blogján: [Baidu-letöltés árai: így számoljuk ki az árajánlatot](https://panpull.com/hu/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Nagy fájlok és mappák letöltése Baidu Pan-linkről a böngészőben](https://panpull.com/hu/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

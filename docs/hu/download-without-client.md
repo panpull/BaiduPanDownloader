@@ -44,7 +44,7 @@ Az egyfájlos megosztásból ugyanazt a fájlt kapja. A többfájlos megosztásb
 
 Hagyjon szabadon nagyjából az archívum méretének kétszeresét: egyszer a ZIP-nek, egyszer a tartalmának.
 
-Bővebben a PanPull blogján: [Letöltés a Baidu Panról kliens nélkül: Mac, Linux, munkahelyi gép](https://panpull.com/hu/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Bővebben a PanPull blogján: [Letöltés a Baidu Panról kliens nélkül: Mac, Linux, munkahelyi gép](https://panpull.com/hu/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Baidu-link megnyitása Macen, Linuxon, iPhone-on vagy iPaden alkalmazás nélkül](https://panpull.com/hu/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

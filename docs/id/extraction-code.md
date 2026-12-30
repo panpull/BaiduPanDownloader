@@ -34,7 +34,7 @@ Jangan mencoba kode secara acak. Minta pemiliknya mengirim ulang tautan dan kode
 
 Kode hanya membuka halaman berbagi. Untuk mengunduh, Anda tetap butuh login Baidu, atau layanan yang mengunduh file berbagi itu untuk Anda. PanPull tidak bisa membuka file berbagi yang dilindungi tanpa kodenya, dan tidak bisa memulihkan file berbagi yang sudah dihapus pemiliknya.
 
-Selengkapnya di blog PanPull: [Kode akses Baidu (kode ekstraksi): letaknya di mana dan kenapa ditolak](https://panpull.com/id/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Selengkapnya di blog PanPull: [Kode akses Baidu (kode ekstraksi): letaknya di mana dan kenapa ditolak](https://panpull.com/id/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Apa itu ?pwd= pada tautan pan.baidu.com? Penjelasan kata sandi tautan Baidu](https://panpull.com/id/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

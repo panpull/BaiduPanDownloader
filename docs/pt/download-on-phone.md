@@ -34,7 +34,7 @@ Um ZIP abre com um toque no app Arquivos (iPhone) ou no gerenciador de arquivos 
 - **O download é interrompido.** Verifique o espaço e o sinal e toque mais uma vez no link do e-mail. Ele vale por 24 horas em um pedido pago e por 1 hora em um gratuito.
 - **O arquivo é grande demais para o celular.** Abra o mesmo e-mail em um computador. O link não fica preso a um único aparelho.
 
-Mais no blog do PanPull: [Como baixar um compartilhamento do Baidu no celular](https://panpull.com/pt/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Mais no blog do PanPull: [Como baixar um compartilhamento do Baidu no celular](https://panpull.com/pt/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Como abrir um link do Baidu no Mac, Linux, iPhone ou iPad sem o aplicativo](https://panpull.com/pt/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

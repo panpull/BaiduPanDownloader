@@ -26,6 +26,14 @@
 | [Цене и бесплатна преузимања](pricing-and-free-downloads.md) | Колико кошта, са примерима |
 | [Честа питања](faq.md) | Кратки одговори на уобичајена питања |
 
+## Чланци о услузи Baidu Pan и преузимању датотека
+
+- [Како преузети датотеке са pan.baidu.com везе у Европи (ЕУ и УК)](https://panpull.com/sr/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Baidu образац за регистрацију не прихвата позивне бројеве земаља ЕУ. Зашто pan.baidu.com блокира посетиоце из Европе и како да преузмете датотеке са Baidu везе у прегледачу.
+- [Шта је ?pwd= у pan.baidu.com вези? Објашњење лозинки за Baidu везе](https://panpull.com/sr/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Како ради лозинка од 4 знака на pan.baidu.com вези, шта значи ?pwd= на крају URL адресе и како да решите грешке са лозинком.
+- [Преузимање великих датотека и фасцикли са Baidu Pan везе у прегледачу](https://panpull.com/sr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Зашто pan.baidu.com захтева клијент за рачунар за велике датотеке и фасцикле, како функционише испорука једне датотеке или ZIP архиве и како горње границе цене штите веће поруџбине.
+- [Како отворити Baidu везу на Mac, Linux, iPhone или iPad уређају без апликације](https://panpull.com/sr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Прескочите кинеске Baidu апликације за рачунар и телефон. Проверите pan.baidu.com везу и преузмите датотеке у прегледачима Safari, Chrome или Firefox на системима macOS, Linux и iOS.
+- [pan.baidu.com/s/ и /share/init везе: зашто Baidu тражи да се пријавите](https://panpull.com/sr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Шта значе адресе pan.baidu.com/s/1... и pan.baidu.com/share/init?surl=..., како разликовати важећу везу од истекле и како преузети датотеке без пријаве.
+
 ## Напомена
 
 Користите ова упутства за своје датотеке и за датотеке чији се власник сложио да их добијете. Baidu лозинку и колачиће задржите за себе: ниједном сајту ни програму нису потребни.

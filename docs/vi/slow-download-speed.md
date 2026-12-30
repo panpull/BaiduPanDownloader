@@ -39,7 +39,7 @@ Tốc độ đo được lấy từ một thử nghiệm của trang tin Trung Q
 
 Giá được giải thích trong [Giá và lượt tải miễn phí](pricing-and-free-downloads.md).
 
-Tìm hiểu thêm trên blog PanPull: [Vì sao Baidu Pan tải chậm? Điều gì thật sự thay đổi tốc độ](https://panpull.com/vi/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Tìm hiểu thêm trên blog PanPull: [Vì sao Baidu Pan tải chậm? Điều gì thật sự thay đổi tốc độ](https://panpull.com/vi/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Tải tệp dung lượng lớn và thư mục từ liên kết Baidu Pan ngay trong trình duyệt](https://panpull.com/vi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

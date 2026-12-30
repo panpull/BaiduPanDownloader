@@ -34,7 +34,7 @@ Probeer niet zomaar codes uit. Vraag de eigenaar om de link en de code opnieuw t
 
 Een code opent alleen de deelpagina. Om te downloaden heb je nog steeds een Baidu-login nodig, of een dienst die de deellink voor je downloadt. PanPull kan een beveiligde deellink niet openen zonder de code, en kan ook geen deellink terughalen die de eigenaar heeft verwijderd.
 
-Meer op de PanPull-blog: [Baidu-toegangscode: waar je hem vindt en waarom hij niet werkt](https://panpull.com/nl/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Meer op de PanPull-blog: [Baidu-toegangscode: waar je hem vindt en waarom hij niet werkt](https://panpull.com/nl/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Wat betekent ?pwd= in een pan.baidu.com-link? Wachtwoorden van Baidu-links uitgelegd](https://panpull.com/nl/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

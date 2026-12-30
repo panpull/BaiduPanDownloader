@@ -32,7 +32,7 @@ Przetestuj link w [narzędziu PanPull do sprawdzania linków](https://panpull.co
 
 Żadna usługa nie przywróci udostępnienia, które zostało usunięte, anulowane lub zablokowane. Jeśli udostępnienie nie działa w PanPull, a u właściciela otwiera się bez problemu, spróbuj ponownie nieco później: przyczyna może być chwilowa.
 
-Więcej na blogu PanPull: [Udostępniony link z Baidu nie działa: co sprawdzić](https://panpull.com/pl/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Więcej na blogu PanPull: [Udostępniony link z Baidu nie działa: co sprawdzić](https://panpull.com/pl/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Linki pan.baidu.com/s/ oraz /share/init: dlaczego Baidu wymaga logowania](https://panpull.com/pl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

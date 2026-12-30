@@ -44,7 +44,7 @@ En delning med en fil ger dig den filen. En delning med flera filer ger dig ett 
 
 Se till att ha ungefär dubbelt så mycket ledigt diskutrymme som arkivet är stort: en gång för ZIP-filen, en gång för innehållet.
 
-Mer på PanPulls blogg: [Ladda ner från Baidu Pan utan klienten: Mac, Linux och jobbdatorer](https://panpull.com/sv/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Mer på PanPulls blogg: [Ladda ner från Baidu Pan utan klienten: Mac, Linux och jobbdatorer](https://panpull.com/sv/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Så öppnar du en Baidu-länk på Mac, Linux, iPhone eller iPad utan appen](https://panpull.com/sv/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

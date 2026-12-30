@@ -36,7 +36,7 @@ Dvě další věci, které je dobré vědět předem:
 | --- | --- |
 | Potřebujete jednou soubory z jednoho odkazu | Účet vynechte. Postupujte podle návodu [Jak stahovat bez účtu Baidu](download-without-account.md) |
 | Vaše předvolba chybí | Účet vynechte |
-| Budete Baidu Pan používat pravidelně a vaše předvolba na seznamu je | Zaregistrujte se. Blog PanPull překládá čínský formulář pole po poli: [Registrace do Baidu Netdisk mimo Čínu: která telefonní čísla fungují](https://panpull.com/cs/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Budete Baidu Pan používat pravidelně a vaše předvolba na seznamu je | Zaregistrujte se. Blog PanPull překládá čínský formulář pole po poli: [Registrace do Baidu Netdisk mimo Čínu: která telefonní čísla fungují](https://panpull.com/cs/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Jak stahovat z odkazu pan.baidu.com v Evropě (EU a Spojené království)](https://panpull.com/cs/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Bez účtu
 

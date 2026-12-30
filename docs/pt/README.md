@@ -26,6 +26,14 @@ Os guias usam o [PanPull](https://panpull.com/pt?utm_source=github&utm_medium=tu
 | [Preços e downloads grátis](pricing-and-free-downloads.md) | Quanto custa, com exemplos |
 | [Perguntas frequentes](faq.md) | Respostas curtas para as dúvidas mais comuns |
 
+## Artigos sobre o Baidu Pan
+
+- [Como baixar de um link pan.baidu.com na Europa (UE e Reino Unido)](https://panpull.com/pt/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — O cadastro do Baidu não aceita códigos telefônicos da UE. Entenda por que o pan.baidu.com bloqueia visitantes na Europa e como baixar de um link do Baidu no navegador.
+- [O que é ?pwd= em um link pan.baidu.com? Entenda as senhas de link do Baidu](https://panpull.com/pt/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Como funciona a senha de 4 caracteres em um link pan.baidu.com, o que significa ?pwd= no final da URL e como corrigir erros de senha.
+- [Baixar arquivos grandes e pastas de um link do Baidu Pan no navegador](https://panpull.com/pt/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Por que o pan.baidu.com exige o programa para computador em arquivos grandes e pastas, como funciona a entrega em arquivo único ou ZIP e os tetos de preço.
+- [Como abrir um link do Baidu no Mac, Linux, iPhone ou iPad sem o aplicativo](https://panpull.com/pt/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Dispense os aplicativos em chinês do Baidu para computador e celular. Verifique um link pan.baidu.com e baixe arquivos no Safari, Chrome ou Firefox no macOS, Linux e iOS.
+- [Links pan.baidu.com/s/ e /share/init: por que o Baidu pede para fazer login](https://panpull.com/pt/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — O que significam pan.baidu.com/s/1... e pan.baidu.com/share/init?surl=..., como diferenciar um link válido de um expirado e como baixar sem fazer login.
+
 ## Atenção
 
 Use estes guias para os seus próprios arquivos e para arquivos cujo dono concordou que você fique com eles. Guarde sua senha e seus cookies do Baidu só para você: nenhum site ou programa precisa deles.

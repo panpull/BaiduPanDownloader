@@ -34,7 +34,7 @@ Een ZIP open je met één tik in de app Bestanden (iPhone) of in je bestandsbehe
 - **De download breekt af.** Controleer je opslag en je bereik en tik dan nog een keer op de link in je e-mail. Die blijft 24 uur geldig bij een betaalde bestelling en 1 uur bij een gratis bestelling.
 - **Het bestand is te groot voor je telefoon.** Open dezelfde e-mail op een computer. De link is niet aan één apparaat gebonden.
 
-Meer op de PanPull-blog: [Zo download je een Baidu-deellink op je telefoon](https://panpull.com/nl/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Meer op de PanPull-blog: [Zo download je een Baidu-deellink op je telefoon](https://panpull.com/nl/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Een Baidu-link openen op Mac, Linux, iPhone of iPad zonder de app](https://panpull.com/nl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

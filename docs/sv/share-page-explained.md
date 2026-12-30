@@ -45,7 +45,7 @@ Sidan låter dig alltså titta, men inte ta. Vill du registrera dig från utland
 
 Du kan låta den kinesiska sidan vara. Kopiera länken till [PanPull](https://panpull.com/sv?utm_source=github&utm_medium=tutorial#link-checker): där ser du, på ditt språk, hur många filer delningen innehåller, hur stora de är tillsammans och vad nedladdningen kostar. Sedan laddar du ner i webbläsaren.
 
-Mer detaljer på PanPulls blogg: [Baidu Netdisk utan kinesiska: så använder du delningssidan](https://panpull.com/sv/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Mer detaljer på PanPulls blogg: [Baidu Netdisk utan kinesiska: så använder du delningssidan](https://panpull.com/sv/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [Länkar med pan.baidu.com/s/ och /share/init: varför Baidu ber dig logga in](https://panpull.com/sv/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

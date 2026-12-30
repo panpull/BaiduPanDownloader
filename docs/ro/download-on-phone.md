@@ -34,7 +34,7 @@ O arhivă ZIP se deschide cu o atingere în aplicația Fișiere (iPhone) sau în
 - **Descărcarea se întrerupe.** Verifică spațiul de stocare și semnalul, apoi atinge din nou linkul din e-mail. Rămâne valabil 24 de ore la o comandă cu plată și 1 oră la una gratuită.
 - **Fișierul e prea mare pentru telefon.** Deschide același e-mail pe un calculator. Linkul nu e legat de un singur dispozitiv.
 
-Mai multe pe blogul PanPull: [Cum descarci pe telefon fișierele partajate pe Baidu](https://panpull.com/ro/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Mai multe pe blogul PanPull: [Cum descarci pe telefon fișierele partajate pe Baidu](https://panpull.com/ro/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Cum deschizi un link Baidu pe Mac, Linux, iPhone sau iPad fără aplicație](https://panpull.com/ro/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

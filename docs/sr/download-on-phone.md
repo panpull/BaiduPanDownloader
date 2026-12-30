@@ -34,7 +34,7 @@ ZIP архива се отвара једним додиром у апликац
 - **Преузимање се прекида.** Проверите простор и сигнал, па још једном додирните везу у имејлу. Код плаћене поруџбине веза важи 24 сата, а код бесплатне 1 сат.
 - **Датотека је превелика за телефон.** Отворите исти имејл на рачунару. Веза није везана за један уређај.
 
-Више на PanPull блогу: [Како да преузмете Baidu дељене датотеке на телефону](https://panpull.com/sr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Више на PanPull блогу: [Како да преузмете Baidu дељене датотеке на телефону](https://panpull.com/sr/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Како отворити Baidu везу на Mac, Linux, iPhone или iPad уређају без апликације](https://panpull.com/sr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

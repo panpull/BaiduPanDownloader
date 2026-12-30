@@ -49,7 +49,7 @@ Giá tính đến tháng 11/2026, bằng đô la Mỹ. [Trang giá](https://panp
 - Bạn trả một lần cho mỗi đơn hàng. Không có gói đăng ký định kỳ.
 - Nếu đơn hàng trả phí không thể giao, bạn được hoàn tiền. Xem [chính sách hoàn tiền](https://panpull.com/vi/refund?utm_source=github&utm_medium=tutorial).
 
-Đọc thêm trên blog PanPull: [Giá tải file Baidu: báo giá được tính như thế nào](https://panpull.com/vi/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Đọc thêm trên blog PanPull: [Giá tải file Baidu: báo giá được tính như thế nào](https://panpull.com/vi/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Tải tệp dung lượng lớn và thư mục từ liên kết Baidu Pan ngay trong trình duyệt](https://panpull.com/vi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

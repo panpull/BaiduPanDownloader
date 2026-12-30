@@ -44,7 +44,7 @@
 
 Κρατήστε ελεύθερο χώρο στον δίσκο περίπου διπλάσιο από το μέγεθος του αρχείου: μία φορά για το ZIP και μία για το περιεχόμενό του.
 
-Περισσότερα στο blog του PanPull: [Κατέβασμα από το Baidu Pan χωρίς πρόγραμμα: Mac, Linux, PC εργασίας](https://panpull.com/el/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Περισσότερα στο blog του PanPull: [Κατέβασμα από το Baidu Pan χωρίς πρόγραμμα: Mac, Linux, PC εργασίας](https://panpull.com/el/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Πώς να ανοίξετε σύνδεσμο Baidu σε Mac, Linux, iPhone ή iPad χωρίς την εφαρμογή](https://panpull.com/el/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

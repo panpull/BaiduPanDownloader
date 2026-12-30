@@ -44,7 +44,7 @@ Um compartilhamento com um arquivo entrega esse arquivo. Um compartilhamento com
 
 Deixe livre no disco cerca de duas vezes o tamanho do arquivo compactado: uma para o ZIP e outra para o conteúdo dele.
 
-Mais no blog do PanPull: [Baixar do Baidu Pan sem o cliente: Mac, Linux e computador do trabalho](https://panpull.com/pt/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Mais no blog do PanPull: [Baixar do Baidu Pan sem o cliente: Mac, Linux e computador do trabalho](https://panpull.com/pt/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Como abrir um link do Baidu no Mac, Linux, iPhone ou iPad sem o aplicativo](https://panpull.com/pt/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

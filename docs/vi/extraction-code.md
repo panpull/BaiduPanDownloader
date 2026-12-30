@@ -34,7 +34,7 @@ Một liên kết Baidu Pan thường mới chỉ là một nửa những gì b�
 
 Mã chỉ mở được trang chia sẻ. Muốn tải về, bạn vẫn cần đăng nhập Baidu, hoặc một dịch vụ tải liên kết chia sẻ giúp bạn. PanPull không thể mở liên kết chia sẻ được bảo vệ nếu thiếu mã, và cũng không thể khôi phục liên kết chia sẻ mà chủ sở hữu đã xóa.
 
-Đọc thêm trên blog PanPull: [Mã truy cập Baidu (mã trích xuất): tìm ở đâu và vì sao bị báo sai](https://panpull.com/vi/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Đọc thêm trên blog PanPull: [Mã truy cập Baidu (mã trích xuất): tìm ở đâu và vì sao bị báo sai](https://panpull.com/vi/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [?pwd= trong liên kết pan.baidu.com là gì? Giải thích mật khẩu liên kết Baidu](https://panpull.com/vi/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

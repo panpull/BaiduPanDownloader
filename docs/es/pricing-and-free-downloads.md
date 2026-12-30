@@ -49,7 +49,7 @@ Pasa tu enlace compartido por el [comprobador de enlaces](https://panpull.com/es
 - Pagas una sola vez por pedido. No hay suscripción.
 - Si un pedido pagado no se puede entregar, te devolvemos el dinero. Consulta la [política de reembolsos](https://panpull.com/es/refund?utm_source=github&utm_medium=tutorial).
 
-Más en el blog de PanPull: [Precios de descarga de Baidu: cómo se calcula tu presupuesto](https://panpull.com/es/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Más en el blog de PanPull: [Precios de descarga de Baidu: cómo se calcula tu presupuesto](https://panpull.com/es/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Descargar archivos grandes y carpetas desde un enlace de Baidu Pan en tu navegador](https://panpull.com/es/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

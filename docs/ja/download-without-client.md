@@ -44,7 +44,7 @@
 
 ディスクの空き容量は、アーカイブのサイズの約 2 倍を確保してください。ZIP 本体の分と、中身の分です。
 
-PanPull ブログの関連記事：[百度網盤をクライアントなしでダウンロード：Mac・Linux・会社のパソコン](https://panpull.com/ja/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial)
+PanPull ブログの関連記事：[百度網盤をクライアントなしでダウンロード：Mac・Linux・会社のパソコン](https://panpull.com/ja/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Mac・Linux・iPhone・iPadで専用アプリなしに百度リンクを開く方法](https://panpull.com/ja/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

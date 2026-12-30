@@ -34,7 +34,7 @@ Huwag manghula ng code. Hilingin sa may-ari na ipadala ulit ang link at ang code
 
 Binubuksan lang ng code ang share page. Para mag-download, kailangan pa rin ng Baidu login, o ng serbisyong magda-download ng share para sa iyo. Hindi kayang buksan ng PanPull ang protektadong share nang wala ang code nito, at hindi nito kayang ibalik ang share na binura na ng may-ari.
 
-Higit pa sa PanPull blog: [Baidu extraction code: saan ito makikita at bakit ito ayaw gumana](https://panpull.com/fil/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Higit pa sa PanPull blog: [Baidu extraction code: saan ito makikita at bakit ito ayaw gumana](https://panpull.com/fil/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Ano ang ?pwd= sa pan.baidu.com link? Paliwanag sa password ng Baidu link](https://panpull.com/fil/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

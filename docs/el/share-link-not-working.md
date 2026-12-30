@@ -32,7 +32,7 @@
 
 Καμία υπηρεσία δεν μπορεί να επαναφέρει έναν σύνδεσμο που διαγράφηκε, ακυρώθηκε ή μπλοκαρίστηκε. Αν ένας σύνδεσμος αποτυγχάνει στο PanPull αλλά ανοίγει κανονικά στον κάτοχο, δοκιμάστε ξανά λίγο αργότερα: η αιτία μπορεί να είναι προσωρινή.
 
-Περισσότερα στο blog του PanPull: [Ο σύνδεσμος κοινής χρήσης Baidu δεν λειτουργεί: τι να ελέγξετε](https://panpull.com/el/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Περισσότερα στο blog του PanPull: [Ο σύνδεσμος κοινής χρήσης Baidu δεν λειτουργεί: τι να ελέγξετε](https://panpull.com/el/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Σύνδεσμοι pan.baidu.com/s/ και /share/init: γιατί η Baidu ζητά σύνδεση](https://panpull.com/el/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

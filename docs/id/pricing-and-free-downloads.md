@@ -49,7 +49,7 @@ Masukkan tautan berbagi Anda ke [pemeriksa tautan](https://panpull.com/id?utm_so
 - Anda membayar sekali per pesanan. Tidak ada langganan.
 - Uang Anda dikembalikan jika pesanan berbayar tidak bisa dikirim. Lihat [kebijakan pengembalian dana](https://panpull.com/id/refund?utm_source=github&utm_medium=tutorial).
 
-Selengkapnya di blog PanPull: [Harga download Baidu: bagaimana penawaran harga Anda dihitung](https://panpull.com/id/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+Selengkapnya di blog PanPull: [Harga download Baidu: bagaimana penawaran harga Anda dihitung](https://panpull.com/id/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [Unduh file dan folder besar dari tautan Baidu Pan langsung di browser](https://panpull.com/id/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

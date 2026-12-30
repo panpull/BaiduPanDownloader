@@ -44,7 +44,7 @@ File berbagi berisi satu file memberi Anda file itu. File berbagi berisi beberap
 
 Sediakan ruang disk kosong sekitar dua kali ukuran arsip: sekali untuk ZIP-nya, sekali lagi untuk isinya.
 
-Selengkapnya di blog PanPull: [Download dari Baidu Pan tanpa aplikasi: Mac, Linux, dan PC kantor](https://panpull.com/id/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Selengkapnya di blog PanPull: [Download dari Baidu Pan tanpa aplikasi: Mac, Linux, dan PC kantor](https://panpull.com/id/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cara membuka tautan Baidu di Mac, Linux, iPhone, atau iPad tanpa aplikasi](https://panpull.com/id/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

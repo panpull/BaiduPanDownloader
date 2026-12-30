@@ -34,7 +34,7 @@ ZIP は、ファイルアプリ（iPhone）やファイル管理アプリ（Andr
 - **ダウンロードが途中で止まる。** 空き容量と電波の状態を確認してから、メールのリンクをもう一度タップしてください。リンクは有料の注文なら 24 時間、無料の注文なら 1 時間有効です。
 - **ファイルが大きすぎてスマホに入らない。** 同じメールをパソコンで開いてください。リンクは特定の端末に縛られていません。
 
-PanPull ブログの関連記事：[スマホで百度網盤の共有ファイルをダウンロードする方法](https://panpull.com/ja/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial)
+PanPull ブログの関連記事：[スマホで百度網盤の共有ファイルをダウンロードする方法](https://panpull.com/ja/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Mac・Linux・iPhone・iPadで専用アプリなしに百度リンクを開く方法](https://panpull.com/ja/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

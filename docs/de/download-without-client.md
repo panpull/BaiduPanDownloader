@@ -44,7 +44,7 @@ Eine Freigabe mit einer Datei liefert genau diese Datei. Eine Freigabe mit mehre
 
 Halten Sie etwa doppelt so viel freien Speicherplatz bereit, wie das Archiv groß ist: einmal für das ZIP, einmal für den Inhalt.
 
-Mehr im PanPull-Blog: [Von Baidu Pan ohne Client herunterladen: Mac, Linux, Arbeitsrechner](https://panpull.com/de/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Mehr im PanPull-Blog: [Von Baidu Pan ohne Client herunterladen: Mac, Linux, Arbeitsrechner](https://panpull.com/de/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Baidu-Link auf Mac, Linux, iPhone oder iPad ohne App öffnen](https://panpull.com/de/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

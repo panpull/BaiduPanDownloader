@@ -39,7 +39,7 @@
 
 Ціни пояснено в інструкції [Ціни й безкоштовні завантаження](pricing-and-free-downloads.md).
 
-Докладніше в блозі PanPull: [Чому Baidu Pan так повільно завантажує і що впливає на швидкість](https://panpull.com/uk/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Докладніше в блозі PanPull: [Чому Baidu Pan так повільно завантажує і що впливає на швидкість](https://panpull.com/uk/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Завантаження великих файлів і папок за посиланням Baidu Pan у браузері](https://panpull.com/uk/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

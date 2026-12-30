@@ -34,7 +34,7 @@ En ZIP-fil öppnar du med ett tryck i appen Filer (iPhone) eller i filhanteraren
 - **Nedladdningen avbryts.** Kontrollera lagringsutrymme och mottagning och tryck sedan på länken i mejlet en gång till. Den gäller i 24 timmar för en betald beställning och 1 timme för en gratis.
 - **Filen är för stor för telefonen.** Öppna samma mejl på en dator. Länken är inte knuten till en enda enhet.
 
-Mer på PanPulls blogg: [Så laddar du ner en delning från Baidu i mobilen](https://panpull.com/sv/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Mer på PanPulls blogg: [Så laddar du ner en delning från Baidu i mobilen](https://panpull.com/sv/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Så öppnar du en Baidu-länk på Mac, Linux, iPhone eller iPad utan appen](https://panpull.com/sv/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

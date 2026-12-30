@@ -45,7 +45,7 @@ De pagina laat je dus kijken, maar niets meenemen. Wil je je vanuit het buitenla
 
 Je kunt de Chinese pagina ook links laten liggen. Kopieer de link naar [PanPull](https://panpull.com/nl?utm_source=github&utm_medium=tutorial#link-checker): je ziet dan in je eigen taal hoeveel bestanden de deellink bevat, hoe groot ze samen zijn en wat de download kost. Daarna download je in je browser.
 
-Meer details op de PanPull-blog: [Baidu Netdisk in het Nederlands of Engels? Zo gebruik je de deelpagina](https://panpull.com/nl/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Meer details op de PanPull-blog: [Baidu Netdisk in het Nederlands of Engels? Zo gebruik je de deelpagina](https://panpull.com/nl/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/- en /share/init-links: waarom Baidu vraagt om in te loggen](https://panpull.com/nl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

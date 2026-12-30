@@ -39,7 +39,7 @@ Kínán kívül az ingyenes fiók oszlopánál rosszabbra számítson: a forgalo
 
 Az árakat az [Árak és ingyenes letöltések](pricing-and-free-downloads.md) útmutató magyarázza el.
 
-Háttér a PanPull blogján: [Miért olyan lassú a Baidu Pan?](https://panpull.com/hu/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Háttér a PanPull blogján: [Miért olyan lassú a Baidu Pan?](https://panpull.com/hu/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Nagy fájlok és mappák letöltése Baidu Pan-linkről a böngészőben](https://panpull.com/hu/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

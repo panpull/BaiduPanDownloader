@@ -49,7 +49,7 @@ Baidu खाता हो तो Baidu Pan से डाउनलोड मु�
 - हर ऑर्डर के लिए आप एक बार भुगतान करते हैं। कोई सदस्यता नहीं है।
 - अगर पेड ऑर्डर पूरा नहीं हो पाता, तो आपका पैसा वापस मिलता है। देखें [रिफ़ंड नीति](https://panpull.com/hi/refund?utm_source=github&utm_medium=tutorial)।
 
-PanPull ब्लॉग पर और जानकारी: [Baidu डाउनलोड की कीमत: आपका कोटेशन कैसे तय होता है](https://panpull.com/hi/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial)।
+PanPull ब्लॉग पर और जानकारी: [Baidu डाउनलोड की कीमत: आपका कोटेशन कैसे तय होता है](https://panpull.com/hi/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [अपने ब्राउज़र में Baidu Pan लिंक से बड़ी फ़ाइलें और फ़ोल्डर डाउनलोड करें](https://panpull.com/hi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)।
 
 ---
 

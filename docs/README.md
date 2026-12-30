@@ -26,6 +26,14 @@ The tutorials use [PanPull](https://panpull.com/?utm_source=github&utm_medium=tu
 | [Prices and free downloads](en/pricing-and-free-downloads.md) | What it costs, with examples |
 | [FAQ](en/faq.md) | Short answers to common questions |
 
+## In-depth guides on PanPull
+
+- [How to download from a pan.baidu.com link in Europe (EU & UK)](https://panpull.com/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Baidu's sign-up form accepts no EU country phone codes. Why pan.baidu.com blocks European visitors, and how to download from a Baidu link in your browser.
+- [What is ?pwd= in a pan.baidu.com link? Baidu link passwords explained](https://panpull.com/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — How the 4-character password on a pan.baidu.com link works, what ?pwd= means at the end of the URL, and how to fix password errors.
+- [Download large files and folders from a Baidu Pan link in your browser](https://panpull.com/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Why pan.baidu.com forces its desktop client for big files and folders, how single-file vs ZIP delivery works, and how data-transfer caps keep large orders affordable.
+- [How to open a Baidu link on Mac, Linux, iPhone or iPad without the app](https://panpull.com/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Skip Baidu's Chinese desktop and mobile apps. Check a pan.baidu.com link and download files in Safari, Chrome or Firefox on macOS, Linux and iOS.
+- [pan.baidu.com/s/ and /share/init links: why Baidu asks you to log in](https://panpull.com/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — What pan.baidu.com/s/1... and pan.baidu.com/share/init?surl=... mean, how to tell a valid link from an expired one, and how to download without logging in.
+
 ## Languages
 
 | | | |

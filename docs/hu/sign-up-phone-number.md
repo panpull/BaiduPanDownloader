@@ -36,7 +36,7 @@ Még két dolog, amit érdemes tudni, mielőtt nekivág:
 | --- | --- |
 | Egyetlen link fájljaira van szüksége, egyszer | Hagyja ki a fiókot. Kövesse a [Letöltés Baidu-fiók nélkül](download-without-account.md) útmutató lépéseit |
 | Az országhívószáma hiányzik | Hagyja ki a fiókot |
-| Rendszeresen használni fogja a Baidu Pant, és a hívószáma szerepel | Regisztráljon. A PanPull blogja mezőről mezőre lefordítja a kínai űrlapot: [Baidu Netdisk-regisztráció Kínán kívülről: mely telefonszámok működnek](https://panpull.com/hu/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Rendszeresen használni fogja a Baidu Pant, és a hívószáma szerepel | Regisztráljon. A PanPull blogja mezőről mezőre lefordítja a kínai űrlapot: [Baidu Netdisk-regisztráció Kínán kívülről: mely telefonszámok működnek](https://panpull.com/hu/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Hogyan tölthet le pan.baidu.com-linkről Európában (EU és Egyesült Királyság)](https://panpull.com/hu/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## A fiók kihagyása
 

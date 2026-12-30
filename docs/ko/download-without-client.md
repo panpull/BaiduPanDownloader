@@ -44,7 +44,7 @@
 
 디스크 여유 공간은 압축 파일 크기의 약 두 배를 확보하세요. ZIP 파일용으로 한 번, 압축을 푼 내용물용으로 한 번입니다.
 
-PanPull 블로그에서 더 보기: [클라이언트 없이 바이두 넷디스크 다운로드: Mac, Linux, 회사 PC](https://panpull.com/ko/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial)
+PanPull 블로그에서 더 보기: [클라이언트 없이 바이두 넷디스크 다운로드: Mac, Linux, 회사 PC](https://panpull.com/ko/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Mac, Linux, iPhone, iPad에서 앱 설치 없이 바이두 링크 여는 방법](https://panpull.com/ko/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

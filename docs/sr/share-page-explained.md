@@ -45,7 +45,7 @@
 
 Кинеску страницу можете потпуно да заобиђете. Копирајте везу у [PanPull](https://panpull.com/sr?utm_source=github&utm_medium=tutorial#link-checker): на вашем језику ће вам показати колико датотека има у дељењу, колико су укупно велике и колико кошта преузимање. Затим преузимате у прегледачу.
 
-Више детаља на PanPull блогу: [Baidu Netdisk на српском: како да се снађете на страници дељења](https://panpull.com/sr/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial).
+Више детаља на PanPull блогу: [Baidu Netdisk на српском: како да се снађете на страници дељења](https://panpull.com/sr/blog/baidu-netdisk-in-english?utm_source=github&utm_medium=tutorial) · [pan.baidu.com/s/ и /share/init везе: зашто Baidu тражи да се пријавите](https://panpull.com/sr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

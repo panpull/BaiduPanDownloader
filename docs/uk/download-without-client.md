@@ -44,7 +44,7 @@
 
 Майте на диску вільне місце приблизно вдвічі більше за розмір архіву: для самого ZIP і для його вмісту.
 
-Більше в блозі PanPull: [Як завантажити з Baidu Pan без клієнта: Mac, Linux, робочий ПК](https://panpull.com/uk/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Більше в блозі PanPull: [Як завантажити з Baidu Pan без клієнта: Mac, Linux, робочий ПК](https://panpull.com/uk/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Як відкрити посилання Baidu на Mac, Linux, iPhone або iPad без застосунку](https://panpull.com/uk/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

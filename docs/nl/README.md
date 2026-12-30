@@ -26,6 +26,14 @@ De handleidingen gebruiken [PanPull](https://panpull.com/nl?utm_source=github&ut
 | [Prijzen en gratis downloads](pricing-and-free-downloads.md) | Wat het kost, met voorbeelden |
 | [Veelgestelde vragen](faq.md) | Korte antwoorden op veelgestelde vragen |
 
+## Artikelen over Baidu Pan en downloaden
+
+- [Bestanden downloaden via een pan.baidu.com-link in Europa (EU & VK)](https://panpull.com/nl/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Het registratieformulier van Baidu accepteert geen telefoonnummers uit EU-landen. Waarom pan.baidu.com bezoekers in Europa blokkeert en hoe je via een Baidu-link in je browser downloadt.
+- [Wat betekent ?pwd= in een pan.baidu.com-link? Wachtwoorden van Baidu-links uitgelegd](https://panpull.com/nl/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Hoe het wachtwoord van 4 tekens bij een pan.baidu.com-link werkt, wat ?pwd= aan het einde van de URL betekent en hoe je wachtwoordfouten oplost.
+- [Grote bestanden en mappen van een Baidu Pan-link downloaden in je browser](https://panpull.com/nl/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Waarom pan.baidu.com bij grote bestanden en mappen zijn desktopclient verplicht stelt, hoe levering als los bestand of ZIP werkt en hoe prijsplafonds grote bestellingen betaalbaar houden.
+- [Een Baidu-link openen op Mac, Linux, iPhone of iPad zonder de app](https://panpull.com/nl/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Sla de Chinese desktop- en mobiele apps van Baidu over. Controleer een pan.baidu.com-link en download bestanden in Safari, Chrome of Firefox op macOS, Linux en iOS.
+- [pan.baidu.com/s/- en /share/init-links: waarom Baidu vraagt om in te loggen](https://panpull.com/nl/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Wat pan.baidu.com/s/1... en pan.baidu.com/share/init?surl=... betekenen, hoe je een geldige link onderscheidt van een verlopen link en hoe je downloadt zonder in te loggen.
+
 ## Let op
 
 Gebruik deze handleidingen voor je eigen bestanden en voor bestanden waarvan de eigenaar heeft goedgevonden dat jij ze krijgt. Houd je Baidu-wachtwoord en cookies voor jezelf: geen enkele website of programma heeft ze nodig.

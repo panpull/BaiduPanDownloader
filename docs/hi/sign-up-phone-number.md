@@ -34,7 +34,7 @@ Baidu ऐसे मोबाइल नंबर के बिना खाता
 | --- | --- |
 | आपको एक लिंक की फ़ाइलें एक ही बार चाहिए | खाता छोड़ दें। [Baidu खाते के बिना डाउनलोड कैसे करें](download-without-account.md) के चरण अपनाएँ |
 | आपका कंट्री कोड सूची में नहीं है | खाता छोड़ दें |
-| आप Baidu Pan नियमित रूप से इस्तेमाल करेंगे और आपका कोड उपलब्ध है | साइन अप करें। PanPull ब्लॉग चीनी फ़ॉर्म का हर फ़ील्ड समझाता है: [चीन के बाहर Baidu Netdisk खाता कैसे बनाएँ: कौन-से फ़ोन नंबर चलते हैं](https://panpull.com/hi/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| आप Baidu Pan नियमित रूप से इस्तेमाल करेंगे और आपका कोड उपलब्ध है | साइन अप करें। PanPull ब्लॉग चीनी फ़ॉर्म का हर फ़ील्ड समझाता है: [चीन के बाहर Baidu Netdisk खाता कैसे बनाएँ: कौन-से फ़ोन नंबर चलते हैं](https://panpull.com/hi/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [यूरोप (EU और UK) में pan.baidu.com लिंक से डाउनलोड कैसे करें](https://panpull.com/hi/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## खाते के बिना
 

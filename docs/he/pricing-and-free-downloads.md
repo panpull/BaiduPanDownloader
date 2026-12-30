@@ -49,7 +49,7 @@
 - משלמים פעם אחת לכל הזמנה. אין מינוי.
 - אם הזמנה בתשלום לא סופקה, הכסף חוזר אליכם. ראו את [מדיניות ההחזרים](https://panpull.com/he/refund?utm_source=github&utm_medium=tutorial).
 
-עוד בבלוג של PanPull: [מחירי הורדה מ־Baidu: איך מחושבת הצעת המחיר](https://panpull.com/he/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial).
+עוד בבלוג של PanPull: [מחירי הורדה מ־Baidu: איך מחושבת הצעת המחיר](https://panpull.com/he/blog/understanding-your-download-price?utm_source=github&utm_medium=tutorial) · [הורדת קבצים ותיקיות גדולים מקישור Baidu Pan ישירות בדפדפן](https://panpull.com/he/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial).
 
 ---
 

@@ -39,7 +39,7 @@
 
 料金については[料金と無料ダウンロード](pricing-and-free-downloads.md)で説明しています。
 
-PanPull ブログの解説：[百度網盤のダウンロードが遅いのはなぜ？速度を本当に左右するもの](https://panpull.com/ja/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+PanPull ブログの解説：[百度網盤のダウンロードが遅いのはなぜ？速度を本当に左右するもの](https://panpull.com/ja/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [百度網盤（Baidu Pan）のリンクから大容量ファイルやフォルダをブラウザでダウンロード](https://panpull.com/ja/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

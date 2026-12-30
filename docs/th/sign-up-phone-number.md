@@ -34,7 +34,7 @@ Baidu มีหน้าสมัครสำหรับผู้ใช้ต�
 | --- | --- |
 | คุณต้องการไฟล์จากลิงก์เดียว ครั้งเดียว | ข้ามเรื่องบัญชี ทำตามขั้นตอนใน [วิธีดาวน์โหลดโดยไม่ต้องมีบัญชี Baidu](download-without-account.md) |
 | ไม่มีรหัสประเทศของคุณ | ข้ามเรื่องบัญชี |
-| คุณจะใช้ Baidu Pan เป็นประจำ และมีรหัสของคุณให้เลือก | สมัครเลย บล็อก PanPull แปลแบบฟอร์มภาษาจีนให้ทีละช่อง: [สมัคร Baidu Netdisk นอกประเทศจีน: ใช้เบอร์โทรประเทศไหนได้บ้าง](https://panpull.com/th/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| คุณจะใช้ Baidu Pan เป็นประจำ และมีรหัสของคุณให้เลือก | สมัครเลย บล็อก PanPull แปลแบบฟอร์มภาษาจีนให้ทีละช่อง: [สมัคร Baidu Netdisk นอกประเทศจีน: ใช้เบอร์โทรประเทศไหนได้บ้าง](https://panpull.com/th/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [วิธีดาวน์โหลดไฟล์จากลิงก์ pan.baidu.com ในยุโรป (EU และสหราชอาณาจักร)](https://panpull.com/th/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## ข้ามเรื่องบัญชีไปเลย
 

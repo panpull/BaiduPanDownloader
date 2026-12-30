@@ -36,7 +36,7 @@ Altre due cose da sapere prima di provare:
 | --- | --- |
 | Ti servono i file di un solo link, una volta sola | Fai a meno dell’account. Segui i passaggi di [Come scaricare senza un account Baidu](download-without-account.md) |
 | Il tuo prefisso manca | Fai a meno dell’account |
-| Userai Baidu Pan regolarmente e il tuo prefisso è disponibile | Registrati. Il blog di PanPull traduce il modulo cinese campo per campo: [Registrarsi a Baidu Netdisk fuori dalla Cina: quali numeri funzionano](https://panpull.com/it/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Userai Baidu Pan regolarmente e il tuo prefisso è disponibile | Registrati. Il blog di PanPull traduce il modulo cinese campo per campo: [Registrarsi a Baidu Netdisk fuori dalla Cina: quali numeri funzionano](https://panpull.com/it/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Come scaricare da un link pan.baidu.com in Europa (UE e Regno Unito)](https://panpull.com/it/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Fare a meno dell’account
 

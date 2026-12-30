@@ -26,6 +26,14 @@ Rehberlerde, bir Baidu paylaşımını sizin yerinize indiren bir web sitesi ola
 | [Fiyatlar ve ücretsiz indirmeler](pricing-and-free-downloads.md) | Ne kadar tuttuğu, örneklerle |
 | [SSS](faq.md) | Sık sorulan sorulara kısa yanıtlar |
 
+## Baidu Pan indirme yazıları
+
+- [Avrupa’da (AB ve Birleşik Krallık) pan.baidu.com bağlantısından dosya indirme](https://panpull.com/tr/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Baidu’nun kayıt formu hiçbir AB ülke telefon kodunu kabul etmez. pan.baidu.com Avrupa’daki ziyaretçileri neden engeller ve Baidu bağlantısından tarayıcıda nasıl indirilir?
+- [pan.baidu.com bağlantısındaki ?pwd= nedir? Baidu bağlantı parolaları](https://panpull.com/tr/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — pan.baidu.com bağlantısındaki 4 karakterli parola nasıl çalışır, URL sonundaki ?pwd= ne anlama gelir ve parola hataları nasıl düzeltilir?
+- [Baidu Pan bağlantısından büyük dosya ve klasörleri tarayıcıda indirme](https://panpull.com/tr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — pan.baidu.com büyük dosya ve klasörler için neden masaüstü istemcisini zorunlu tutar, tek dosya ile ZIP teslimatı nasıl çalışır ve fiyat tavanları büyük siparişleri nasıl uygun tutar?
+- [Mac, Linux, iPhone veya iPad’de uygulama olmadan Baidu bağlantısı açma](https://panpull.com/tr/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Baidu’nun Çince masaüstü ve mobil uygulamalarını atlayın. macOS, Linux ve iOS’ta Safari, Chrome veya Firefox ile pan.baidu.com bağlantısını kontrol edip dosyaları indirin.
+- [pan.baidu.com/s/ ve /share/init bağlantıları: Baidu neden giriş yapmanızı ister](https://panpull.com/tr/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — pan.baidu.com/s/1... ve pan.baidu.com/share/init?surl=... ne anlama gelir, geçerli bağlantı süresi dolmuş olandan nasıl ayırt edilir ve giriş yapmadan nasıl indirilir?
+
 ## Lütfen dikkat
 
 Bu rehberleri kendi dosyalarınız ve sahibinin size vermeyi kabul ettiği dosyalar için kullanın. Baidu parolanızı ve çerezlerinizi kimseyle paylaşmayın: hiçbir web sitesinin veya programın bunlara ihtiyacı yoktur.

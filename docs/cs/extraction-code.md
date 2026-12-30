@@ -34,7 +34,7 @@ Nezkoušejte kódy naslepo. Požádejte vlastníka, ať vám odkaz a kód pošle
 
 Kód otevře jen stránku sdílení. Ke stažení je pořád potřeba přihlášení do Baidu, nebo služba, která sdílení stáhne za vás. PanPull neotevře chráněné sdílení bez kódu a nedokáže obnovit sdílení, které vlastník smazal.
 
-Více na blogu PanPull: [Přístupový kód Baidu: kde ho najít a proč nefunguje](https://panpull.com/cs/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+Více na blogu PanPull: [Přístupový kód Baidu: kde ho najít a proč nefunguje](https://panpull.com/cs/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [Co znamená ?pwd= v odkazu pan.baidu.com? Hesla k odkazům Baidu](https://panpull.com/cs/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

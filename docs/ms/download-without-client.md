@@ -44,7 +44,7 @@ Perkongsian dengan satu fail memberi anda fail itu. Perkongsian dengan beberapa 
 
 Sediakan ruang cakera kosong kira-kira dua kali ganda saiz arkib: sekali untuk ZIP, sekali lagi untuk kandungannya.
 
-Lebih lanjut di blog PanPull: [Muat turun dari Baidu Pan tanpa aplikasi: Mac, Linux dan komputer pejabat](https://panpull.com/ms/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Lebih lanjut di blog PanPull: [Muat turun dari Baidu Pan tanpa aplikasi: Mac, Linux dan komputer pejabat](https://panpull.com/ms/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cara membuka pautan Baidu pada Mac, Linux, iPhone atau iPad tanpa aplikasi](https://panpull.com/ms/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

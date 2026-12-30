@@ -39,7 +39,7 @@
 
 Цене су објашњене у упутству [Цене и бесплатна преузимања](pricing-and-free-downloads.md).
 
-Позадина на PanPull блогу: [Зашто је Baidu Pan толико спор и шта заиста утиче на брзину](https://panpull.com/sr/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Позадина на PanPull блогу: [Зашто је Baidu Pan толико спор и шта заиста утиче на брзину](https://panpull.com/sr/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Преузимање великих датотека и фасцикли са Baidu Pan везе у прегледачу](https://panpull.com/sr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

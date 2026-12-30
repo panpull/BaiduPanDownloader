@@ -34,7 +34,7 @@ Do not try codes at random. Ask the owner to send the link and the code again.
 
 A code only opens the share page. Downloading still needs a Baidu login, or a service that downloads the share for you. PanPull cannot open a protected share without its code, and it cannot bring back a share that the owner has deleted.
 
-More on the PanPull blog: [Baidu extraction code checklist](https://panpull.com/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+More on the PanPull blog: [Baidu extraction code checklist](https://panpull.com/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [What is ?pwd= in a pan.baidu.com link? Baidu link passwords explained](https://panpull.com/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

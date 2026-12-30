@@ -44,7 +44,7 @@ Si el enlace contiene un solo archivo, recibes ese archivo. Si contiene varios, 
 
 Deja libre en el disco unas dos veces el tamaño del ZIP: una vez para el ZIP y otra para su contenido.
 
-Más en el blog de PanPull: [Descargar de Baidu Pan sin el cliente: Mac, Linux y equipos del trabajo](https://panpull.com/es/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial).
+Más en el blog de PanPull: [Descargar de Baidu Pan sin el cliente: Mac, Linux y equipos del trabajo](https://panpull.com/es/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [Cómo abrir un enlace de Baidu en Mac, Linux, iPhone o iPad sin la aplicación](https://panpull.com/es/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

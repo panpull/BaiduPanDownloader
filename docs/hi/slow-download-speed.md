@@ -39,7 +39,7 @@
 
 कीमतें [कीमतें और मुफ़्त डाउनलोड](pricing-and-free-downloads.md) में समझाई गई हैं।
 
-PanPull ब्लॉग पर पूरी पृष्ठभूमि: [Baidu Pan इतना धीमा क्यों है?](https://panpull.com/hi/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+PanPull ब्लॉग पर पूरी पृष्ठभूमि: [Baidu Pan इतना धीमा क्यों है?](https://panpull.com/hi/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [अपने ब्राउज़र में Baidu Pan लिंक से बड़ी फ़ाइलें और फ़ोल्डर डाउनलोड करें](https://panpull.com/hi/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

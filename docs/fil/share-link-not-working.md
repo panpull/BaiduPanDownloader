@@ -32,7 +32,7 @@ Subukan ang link sa [link checker ng PanPull](https://panpull.com/fil?utm_source
 
 Walang serbisyong makakapagbalik ng share na binura, kinansela o hinarang. Kung pumapalya ang share sa PanPull pero maayos itong bumubukas para sa may-ari, subukan ulit pagkalipas ng kaunting oras: puwedeng pansamantala lang ang dahilan.
 
-Higit pa sa PanPull blog: [Hindi gumagana ang Baidu share link: ano ang dapat suriin](https://panpull.com/fil/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial).
+Higit pa sa PanPull blog: [Hindi gumagana ang Baidu share link: ano ang dapat suriin](https://panpull.com/fil/blog/baidu-share-unavailable-checklist?utm_source=github&utm_medium=tutorial) · [Mga pan.baidu.com/s/ at /share/init link: bakit pinagla-log in ka ng Baidu](https://panpull.com/fil/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial).
 
 ---
 

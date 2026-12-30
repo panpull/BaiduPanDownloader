@@ -36,7 +36,7 @@ Deux choses encore à savoir avant d’essayer :
 | --- | --- |
 | Vous avez besoin des fichiers d’un seul lien, une seule fois | Passez-vous de compte. Suivez les étapes de [Télécharger sans compte Baidu](download-without-account.md) |
 | Votre indicatif est absent | Passez-vous de compte |
-| Vous utiliserez Baidu Pan régulièrement et votre indicatif est proposé | Inscrivez-vous. Le blog PanPull traduit le formulaire chinois champ par champ : [S’inscrire sur Baidu Netdisk hors de Chine : quels numéros fonctionnent](https://panpull.com/fr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| Vous utiliserez Baidu Pan régulièrement et votre indicatif est proposé | Inscrivez-vous. Le blog PanPull traduit le formulaire chinois champ par champ : [S’inscrire sur Baidu Netdisk hors de Chine : quels numéros fonctionnent](https://panpull.com/fr/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [Comment télécharger depuis un lien pan.baidu.com en Europe (UE et Royaume-Uni)](https://panpull.com/fr/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## Se passer de compte
 

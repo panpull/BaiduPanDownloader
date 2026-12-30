@@ -34,7 +34,7 @@
 
 الرمز يفتح صفحة المشاركة فقط. أما التنزيل فما زال يحتاج إلى تسجيل الدخول إلى Baidu، أو إلى خدمة تنزّل المشاركة نيابةً عنك. ولا يستطيع PanPull فتح مشاركة محمية بدون رمزها، ولا استعادة مشاركة حذفها صاحبها.
 
-المزيد في مدونة PanPull: [رمز الوصول (رمز الاستخراج) في Baidu: أين تجده ولماذا يُرفض](https://panpull.com/ar/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial).
+المزيد في مدونة PanPull: [رمز الوصول (رمز الاستخراج) في Baidu: أين تجده ولماذا يُرفض](https://panpull.com/ar/blog/baidu-share-extraction-code-checklist?utm_source=github&utm_medium=tutorial) · [ما معنى ?pwd= في رابط pan.baidu.com؟ شرح كلمات مرور روابط Baidu](https://panpull.com/ar/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial).
 
 ---
 

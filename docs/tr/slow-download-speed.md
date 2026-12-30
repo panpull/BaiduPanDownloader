@@ -39,7 +39,7 @@ Baidu Pan indirmeniz 100 KB/s civarında görünüyor ve saatlerce süreceğini 
 
 Fiyatlar [Fiyatlar ve ücretsiz indirmeler](pricing-and-free-downloads.md) rehberinde anlatılıyor.
 
-PanPull blogunda arka plan: [Baidu Pan neden bu kadar yavaş? İndirme hızını gerçekten ne değiştirir](https://panpull.com/tr/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+PanPull blogunda arka plan: [Baidu Pan neden bu kadar yavaş? İndirme hızını gerçekten ne değiştirir](https://panpull.com/tr/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Baidu Pan bağlantısından büyük dosya ve klasörleri tarayıcıda indirme](https://panpull.com/tr/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

@@ -36,7 +36,7 @@
 | --- | --- |
 | 링크 하나의 파일이 한 번만 필요함 | 계정은 건너뛰세요. [바이두 계정 없이 다운로드하는 방법](download-without-account.md)의 단계를 따르세요 |
 | 내 국가 번호가 목록에 없음 | 계정은 건너뛰세요 |
-| 바이두 넷디스크를 자주 쓸 예정이고 국가 번호도 있음 | 가입하세요. PanPull 블로그에서 중국어 가입 양식을 항목별로 번역해 두었습니다: [해외에서 바이두 넷디스크 회원가입: 어떤 전화번호로 가능할까](https://panpull.com/ko/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) |
+| 바이두 넷디스크를 자주 쓸 예정이고 국가 번호도 있음 | 가입하세요. PanPull 블로그에서 중국어 가입 양식을 항목별로 번역해 두었습니다: [해외에서 바이두 넷디스크 회원가입: 어떤 전화번호로 가능할까](https://panpull.com/ko/blog/baidu-netdisk-sign-up-outside-china?utm_source=github&utm_medium=tutorial) · [유럽(EU 및 영국)에서 pan.baidu.com 바이두 링크 다운로드 방법](https://panpull.com/ko/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) |
 
 ## 계정 없이 받기
 

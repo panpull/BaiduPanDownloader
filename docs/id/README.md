@@ -26,6 +26,14 @@ Panduan ini memakai [PanPull](https://panpull.com/id?utm_source=github&utm_mediu
 | [Harga dan unduhan gratis](pricing-and-free-downloads.md) | Berapa biayanya, lengkap dengan contoh |
 | [FAQ](faq.md) | Jawaban singkat untuk pertanyaan umum |
 
+## Artikel seputar unduhan Baidu Pan
+
+- [Cara mengunduh dari tautan pan.baidu.com di Eropa (Uni Eropa & Inggris)](https://panpull.com/id/blog/download-pan-baidu-com-link-in-europe?utm_source=github&utm_medium=tutorial) — Formulir pendaftaran Baidu tidak menerima kode telepon negara Uni Eropa. Mengapa pan.baidu.com memblokir pengunjung Eropa dan cara mengunduh dari tautan Baidu di browser.
+- [Apa itu ?pwd= pada tautan pan.baidu.com? Penjelasan kata sandi tautan Baidu](https://panpull.com/id/blog/pan-baidu-com-link-password-pwd?utm_source=github&utm_medium=tutorial) — Cara kerja kata sandi 4 karakter pada tautan pan.baidu.com, arti ?pwd= di akhir URL, dan cara mengatasi kesalahan kata sandi.
+- [Unduh file dan folder besar dari tautan Baidu Pan langsung di browser](https://panpull.com/id/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial) — Mengapa pan.baidu.com memaksa penggunaan klien desktop untuk file dan folder besar, cara kerja pengiriman satu file vs ZIP, dan batas harga transfer data.
+- [Cara membuka tautan Baidu di Mac, Linux, iPhone, atau iPad tanpa aplikasi](https://panpull.com/id/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial) — Lewati aplikasi desktop dan seluler Baidu yang berbahasa Mandarin. Periksa tautan pan.baidu.com dan unduh file lewat Safari, Chrome, atau Firefox di macOS, Linux, dan iOS.
+- [Tautan pan.baidu.com/s/ dan /share/init: mengapa Baidu meminta Anda masuk](https://panpull.com/id/blog/pan-baidu-com-s-link-login-required?utm_source=github&utm_medium=tutorial) — Arti pan.baidu.com/s/1... dan pan.baidu.com/share/init?surl=..., cara membedakan tautan aktif dari yang kedaluwarsa, dan cara mengunduh tanpa masuk akun.
+
 ## Harap diperhatikan
 
 Gunakan panduan ini untuk file milik Anda sendiri dan file yang pemiliknya mengizinkan Anda memilikinya. Jangan berikan kata sandi dan cookie Baidu Anda kepada siapa pun: tidak ada situs web atau program yang membutuhkannya.

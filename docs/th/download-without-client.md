@@ -44,7 +44,7 @@
 
 เผื่อพื้นที่ว่างในดิสก์ไว้ประมาณสองเท่าของขนาดไฟล์ ZIP ส่วนหนึ่งสำหรับไฟล์ ZIP อีกส่วนสำหรับไฟล์ข้างใน
 
-อ่านเพิ่มเติมในบล็อก PanPull: [ดาวน์โหลด Baidu Pan โดยไม่ต้องลงโปรแกรม: Mac, Linux, คอมที่ทำงาน](https://panpull.com/th/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial)
+อ่านเพิ่มเติมในบล็อก PanPull: [ดาวน์โหลด Baidu Pan โดยไม่ต้องลงโปรแกรม: Mac, Linux, คอมที่ทำงาน](https://panpull.com/th/blog/download-baidu-pan-without-client?utm_source=github&utm_medium=tutorial) · [วิธีเปิดลิงก์ Baidu บน Mac, Linux, iPhone หรือ iPad โดยไม่ต้องลงแอป](https://panpull.com/th/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial)
 
 ---
 

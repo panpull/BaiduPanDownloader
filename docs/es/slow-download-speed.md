@@ -39,7 +39,7 @@ Fuera de China, cuenta con que la columna de la cuenta gratuita sea peor: el tr�
 
 Los precios se explican en [Precios y descargas gratis](pricing-and-free-downloads.md).
 
-Contexto en el blog de PanPull: [¿Por qué Baidu Pan es tan lento? Qué influye de verdad en la velocidad](https://panpull.com/es/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial)
+Contexto en el blog de PanPull: [¿Por qué Baidu Pan es tan lento? Qué influye de verdad en la velocidad](https://panpull.com/es/blog/why-is-baidu-pan-so-slow?utm_source=github&utm_medium=tutorial) · [Descargar archivos grandes y carpetas desde un enlace de Baidu Pan en tu navegador](https://panpull.com/es/blog/download-large-files-folders-from-baidu-link?utm_source=github&utm_medium=tutorial)
 
 ---
 

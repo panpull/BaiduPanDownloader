@@ -34,7 +34,7 @@ ZIP bisa dibuka dengan sekali ketuk di aplikasi File (iPhone) atau di pengelola 
 - **Unduhan terputus.** Periksa ruang penyimpanan dan sinyal, lalu ketuk tautan di email sekali lagi. Tautan berlaku 24 jam untuk pesanan berbayar dan 1 jam untuk pesanan gratis.
 - **File terlalu besar untuk HP.** Buka email yang sama di komputer. Tautannya tidak terikat pada satu perangkat.
 
-Selengkapnya di blog PanPull: [Cara download file Baidu di HP](https://panpull.com/id/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Selengkapnya di blog PanPull: [Cara download file Baidu di HP](https://panpull.com/id/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Cara membuka tautan Baidu di Mac, Linux, iPhone, atau iPad tanpa aplikasi](https://panpull.com/id/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 

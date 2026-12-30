@@ -34,7 +34,7 @@ ZIP boleh dibuka dengan sekali ketik dalam aplikasi Fail (iPhone) atau dalam pen
 - **Muat turun terputus.** Semak ruang storan dan isyarat, kemudian ketik pautan dalam e-mel sekali lagi. Pautan itu sah selama 24 jam untuk pesanan berbayar dan 1 jam untuk pesanan percuma.
 - **Fail terlalu besar untuk telefon.** Buka e-mel yang sama di komputer. Pautan itu tidak terikat pada satu peranti.
 
-Lebih lanjut di blog PanPull: [Cara muat turun fail Baidu di telefon](https://panpull.com/ms/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial).
+Lebih lanjut di blog PanPull: [Cara muat turun fail Baidu di telefon](https://panpull.com/ms/blog/download-baidu-share-in-mobile-browser?utm_source=github&utm_medium=tutorial) · [Cara membuka pautan Baidu pada Mac, Linux, iPhone atau iPad tanpa aplikasi](https://panpull.com/ms/blog/open-baidu-link-on-mac-linux-iphone?utm_source=github&utm_medium=tutorial).
 
 ---
 
